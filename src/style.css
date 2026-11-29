@@ -203,3 +203,5 @@ html{font:16px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif
 
 .playerScore{position:absolute;bottom:6px;right:6px;background:#192222;color:#fff;border-radius:4px;padding:3px 5px;font-weight:700;font-size:12px}
 .storeChecks{border:1px solid var(--line);border-radius:6px;display:flex;gap:16px}.storeChecks label{display:flex;align-items:center;gap:5px}.storeChecks input{width:auto}
+
+.syncPanel{margin:1rem 0}.syncPanel>summary{cursor:pointer;font-weight:700;font-size:1.15rem}.syncPanel form{display:grid;gap:.65rem;max-width:52rem}.syncPanel p{margin:.6rem 0}.syncPanel input{display:block;width:min(100%,32rem);margin:.35rem 0;padding:.6rem;border:1px solid var(--line);border-radius:.5rem;background:var(--bg);color:inherit}.syncPanel button{justify-self:start}.syncChoice{margin:.8rem 0;min-width:0}.syncChoice label{display:block;overflow-wrap:anywhere}.syncChoice input{display:inline;width:auto;margin-right:.5em}.syncPanel [hidden]{display:none!important}

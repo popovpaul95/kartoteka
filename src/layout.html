@@ -13,6 +13,7 @@
 <nav aria-label="Разделы"><a href="#allgames" data-nav="allgames">Все игры</a><a href="#exclusives" data-nav="exclusives">Эксклюзивы</a><a href="#best" data-nav="best">Лучшие</a><a href="#calendar" data-nav="calendar">Календарь</a><a href="#consoles" data-nav="consoles">Каталог консолей</a><a href="#collection" data-nav="collection">Моя коллекция</a><a href="#hardware" data-nav="hardware">Техника</a><a id="accountLink" @@ACCOUNT_LINK@@>Личный кабинет</a></nav>
 <button id="theme" class="iconbutton" title="Сменить тему" aria-label="Сменить тему"><svg aria-hidden="true"><use href="#i-theme"/></svg></button></div></header>
 <main class="shell" id="mainContent" tabindex="-1">
+<p id="githubNotice" class="notice" role="status" hidden></p>
 <p id="accountStatus" class="notice" role="status" hidden></p>
 <section id="homeView" aria-labelledby="homeTitle">
 <div class="homeHero">
@@ -52,6 +53,19 @@
 <a id="hOpen" href="#game/@@HEROID@@" class="primary">Об игре <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 <div id="hRail" class="heroRail"><span id="hNumber">01 / 03</span><button id="hPrev" aria-label="Предыдущая игра в фокусе"><svg aria-hidden="true"><use href="#i-left"/></svg></button><button id="hNext" aria-label="Следующая игра в фокусе"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <section id="collectionSummary" hidden></section>
+<details class="panel syncPanel" id="githubSync" hidden>
+ <summary>Синхронизация между устройствами</summary>
+ <p id="syncStatus" role="status" aria-live="polite"></p>
+ <form id="syncConnect">
+  <p>Подключите приватный репозиторий <strong>kartoteka-collection</strong> своего аккаунта GitHub. При первом подключении записи браузера и репозитория объединятся.</p>
+  <p><a href="https://github.com/settings/personal-access-tokens/new?name=Kartoteka&amp;contents=write" target="_blank" rel="noopener noreferrer">Создать ключ для этого устройства ↗</a>. В GitHub выберите <strong>Only select repositories → kartoteka-collection</strong> и разрешение <strong>Contents → Read and write</strong>.</p>
+  <label>Ключ GitHub для этого браузера<input id="syncToken" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+  <button type="submit" class="smallbtn btnaccent">Подключить устройство</button>
+  <p class="quiet">Ключ останется в этом браузере. Когда срок доступа закончится, здесь можно подключить новый ключ.</p>
+ </form>
+ <div class="files" id="syncActions" hidden><button type="button" class="smallbtn" id="syncNow">Синхронизировать сейчас</button><button type="button" class="smallbtn" id="syncReplace">Заменить ключ</button><button type="button" class="smallbtn" id="syncForget">Отключить устройство</button></div>
+ <div id="syncConflicts"></div>
+</details>
 <div class="heading"><div><h2 class="listHeading"><span id="sectionTitle">Каталог игр</span> <span id="count" class="count">@@COUNT@@</span></h2></div><label class="search jsOnly"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="search" name="q" type="search" autocomplete="off" placeholder="Найти игру" aria-label="Поиск по названию"><kbd>/</kbd></label></div>
 <section class="directoryTools" id="exclusiveTools" hidden><label>Платформа <select id="exclusivePlatform"></select></label><span id="exclusiveSource"></span></section>
 <section id="bestTools" hidden aria-label="Настройки рейтинга">

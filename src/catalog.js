@@ -49,7 +49,7 @@ function readState(){try{
  applyCards(memory)
 }catch(e){if(cloud){accountConflict=true;syncNotice('Не удалось открыть все записи кабинета. Сохранение остановлено.');throw e}storeError=true}}
 function toast(t){const el=$('#feedback');el.textContent=t;clearTimeout(toast.timer);toast.timer=setTimeout(()=>{el.textContent=''},4600)}
-function save(next){if(cloud){memory=next;queueLibrary(next);return}const data={format:'NintendoSwitchCollection',version:1,seeded,appliedHardware:[...appliedHardware],hardware,entries:next};try{localStorage.setItem(storageKey,JSON.stringify(data));storeError=false}catch(e){storeError=true}memory=next;if(storeError)toast('Локальное сохранение недоступно. Экспортируйте JSON до закрытия файла.')}
+function save(next){if(cloud){memory=next;queueLibrary(next);return}const data={format:'NintendoSwitchCollection',version:1,seeded,appliedHardware:[...appliedHardware],hardware,entries:next};try{localStorage.setItem(storageKey,JSON.stringify(data));storeError=false}catch(e){storeError=true}memory=next;githubSync.changed();if(storeError&&!githubSync.connected())toast('Локальное сохранение недоступно. Экспортируйте JSON до закрытия файла.')}
 function validate(o){
  if(!o||o.format!=='NintendoSwitchCollection'||o.version!==1||!o.entries||Array.isArray(o.entries)||typeof o.entries!=='object')throw Error('Неподдерживаемый формат файла');
  const entries={},unknown=[];for(const [id,v] of Object.entries(o.entries)){
@@ -115,6 +115,7 @@ function sortGames(rows,how){if(how==='featured')return rows;if(how==='name')ret
  const k={critic:'critic',user:'user',cheap:'minPrice',expensive:'minPrice',recent:'year',old:'year'}[how],sign=['cheap','old'].includes(how)?1:-1;
  return rows.sort((a,b)=>{if(!known(a[k]))return known(b[k])?1:0;if(!known(b[k]))return -1;const d=a[k]-b[k];if(!d&&k==='year')return sign*String(a.date||'').localeCompare(String(b.date||''));return sign*d})}
 function render(){
+ githubSync.show(view);
  if(view==='home'){
   $('#homeOwned').textContent=String(Object.values(memory).filter(r=>owned(r.status)).length);
   $('#homeDevices').textContent=String(Object.keys(hardware).length);
@@ -237,7 +238,7 @@ function wireEditor(g){copyControl(g);
   };
   $('#record').append(rename)
  }
- const f=$('#entry');f.oninput=()=>{f.querySelector('.editorStatus').textContent='Есть несохранённые изменения'};f.onsubmit=e=>{e.preventDefault();const fields=new FormData(f),v=Object.fromEntries(fields);if(fields.has('stores'))v.stores=fields.getAll('stores');['purchasePrice','rating'].forEach(k=>v[k]=v[k]===''?null:Number(v[k]));const n={...memory};if(Object.values(v).some(known))n[g.id]={...v,...(personal.has(g.id)?{card:personal.get(g.id)}:{})};else delete n[g.id];save(n);if(n[g.id]){prepareRussian(gameTranslationSource(g.id,n[g.id]));keepOwnedMedia(g.id);if(needsArticle(g.id))enrichUnknown(g.id,false)};cardState(g.id);f.querySelector('.editorStatus').textContent=storeError?'Запись в памяти. Сохраните копию через экспорт JSON.':cloud?'Сохраняется в кабинете…':'Сохранено на этом устройстве.'}}
+ const f=$('#entry');f.oninput=()=>{f.querySelector('.editorStatus').textContent='Есть несохранённые изменения'};f.onsubmit=e=>{e.preventDefault();const fields=new FormData(f),v=Object.fromEntries(fields);if(fields.has('stores'))v.stores=fields.getAll('stores');['purchasePrice','rating'].forEach(k=>v[k]=v[k]===''?null:Number(v[k]));const n={...memory};if(Object.values(v).some(known))n[g.id]={...v,...(personal.has(g.id)?{card:personal.get(g.id)}:{})};else delete n[g.id];save(n);if(n[g.id]){prepareRussian(gameTranslationSource(g.id,n[g.id]));keepOwnedMedia(g.id);if(needsArticle(g.id))enrichUnknown(g.id,false)};cardState(g.id);f.querySelector('.editorStatus').textContent=githubSync.connected()?'Сохраняется на устройстве…':storeError?'Запись в памяти. Сохраните копию через экспорт JSON.':cloud?'Сохраняется в кабинете…':'Сохранено на этом устройстве.'}}
 function openDetail(g,focus){
  if(memory[g.id]){keepOwnedMedia(g.id);upgradeSavedEdition(g.id)}
  const src=cards.get(g.id).querySelector('img')?.getAttribute('src');const shots=g.screens.filter(s=>images[s.path]);
@@ -348,4 +349,4 @@ async function route(){
  if(nextBest){bestState=nextBest;$('#search').value=bestState.q}
  view=v;$$('[data-nav]').forEach(a=>{a.classList.toggle('on',a.dataset.nav===view);if(a.dataset.nav===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});render();document.title=view==='home'?'Картотека — каталог игр и консолей':views[view]+(view==='best'&&bestState.platform?' · '+exclusivePlatformLabel(bestState.platform):'')+(view==='exclusives'&&exclusivePlatform?' · '+exclusivePlatformLabel(exclusivePlatform):'')+' · Картотека';requestAnimationFrame(()=>window.scrollTo(0,returning?savedScroll:0))
 }
-window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(!cloud&&e.key===storageKey){readState();if(!current)render()}});$('#lookupPlatform').onchange=lookup;$('#manualPurchase').onsubmit=manualPurchase;hero(0);route();checkPortal();if(storeError)toast('Проверьте доступ к локальному хранилищу. Резервная копия доступна в «Моей коллекции».');
+window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(!cloud&&!githubSync.connected()&&e.key===storageKey){readState();if(!current)render()}});$('#lookupPlatform').onchange=lookup;$('#manualPurchase').onsubmit=manualPurchase;hero(0);route();githubSync.start();checkPortal();if(storeError)toast('Проверьте доступ к локальному хранилищу. Резервная копия доступна в «Моей коллекции».');
