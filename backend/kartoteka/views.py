@@ -80,7 +80,7 @@ def account_page(request, message='', status=200, recovery=''):
     linked = set(Identity.objects.filter(owner=request.user).values_list('provider', flat=True)) if request.user.is_authenticated else set()
     options = [(k, v, providers.enabled(k), k in linked) for k, v in providers.NAMES.items()]
     return render(request, 'account.html', {'message': message, 'recovery': recovery, 'options': options,
-                  'steam_enabled': bool(os.getenv('KARTOTEKA_STEAM_KEY'))}, status=status)
+                  'steam_enabled': bool(os.getenv('KARTOTEKA_STEAM_KEY')), 'profile': profile(request.user) if request.user.is_authenticated else None}, status=status)
 
 
 @require_GET
@@ -292,5 +292,14 @@ def steam(request):
                 return account_page(request, 'Размер библиотеки превышает лимит кабинета.', 400)
             validate_library(row.library)
             row.revision += 1
-            row.save(update_fields=['library', 'revision'])
+        row.steam_id = steamid
+        row.steam_synced_at = timezone.now()
+        row.save(update_fields=['steam_id', 'steam_synced_at'] + (['library', 'revision'] if changed else []))
     return account_page(request, f'Игр получено от Steam: {len(items)}. Записей обновлено: {changed}.')
+
+
+@login_required
+@require_POST
+def forget_steam(request):
+    Library.objects.filter(owner=request.user).update(steam_id='', steam_synced_at=None)
+    return account_page(request, 'Привязка Steam снята. Игры сохранены в вашей библиотеке.')

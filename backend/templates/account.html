@@ -10,9 +10,11 @@
 {% if request.user.is_authenticated %}
 <p>Вы вошли как <strong>{% firstof request.user.first_name request.user.username %}</strong>.</p>
 <a class="action" href="/#collection">Открыть мою библиотеку</a>
-<section><h2>Импорт игр из Steam</h2>
-{% if steam_enabled %}<form method="post" action="/account/steam/">{% csrf_token %}<label>SteamID64 своего профиля<input name="steamid" inputmode="numeric" pattern="[0-9]{17}" maxlength="17" required></label><p>Откройте «Доступ к игровой информации» в настройках приватности Steam. Повторный импорт добавит новые игры. Оценки, даты и комментарии сохранятся.</p><button>Синхронизировать со Steam</button></form>
-{% else %}<p>Импорт из Steam будет доступен, когда администратор подключит Steam Web API. Уже сейчас магазин можно отметить в карточке игры для ПК.</p>{% endif %}</section>
+<section><h2>Библиотека Steam</h2>
+{% if profile.steam_synced_at %}<p>Последняя синхронизация: {{ profile.steam_synced_at|date:"d.m.Y H:i" }} UTC.</p>{% endif %}
+{% if steam_enabled %}<form method="post" action="/account/steam/">{% csrf_token %}<label>SteamID64 своего профиля<input name="steamid" value="{{ profile.steam_id }}" inputmode="numeric" pattern="[0-9]{17}" maxlength="17" required></label><p>Откройте «Доступ к игровой информации» в настройках приватности Steam. Повторный импорт добавит новые игры. Оценки, даты и комментарии сохранятся.</p><button>Синхронизировать со Steam</button></form>
+{% else %}<p>Импорт из Steam будет доступен, когда администратор подключит Steam Web API. Уже сейчас магазин можно отметить в карточке игры для ПК.</p>{% endif %}
+{% if profile.steam_id %}<form method="post" action="/account/steam/forget/">{% csrf_token %}<button>Отвязать профиль Steam</button></form>{% endif %}</section>
 {% if request.user.has_usable_password %}
 <details><summary>Сменить пароль</summary><form method="post" action="/account/local/password/">{% csrf_token %}
 <label>Текущий пароль<input type="password" name="current" autocomplete="current-password" maxlength="128" required></label>

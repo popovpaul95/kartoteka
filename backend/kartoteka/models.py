@@ -11,6 +11,8 @@ class Library(models.Model):
     revision = models.PositiveBigIntegerField(default=0)
     library = models.JSONField(default=empty_library)
     recovery = models.CharField(max_length=64, blank=True)
+    steam_id = models.CharField(max_length=17, blank=True)
+    steam_synced_at = models.DateTimeField(null=True, blank=True)
 
 
 class Identity(models.Model):

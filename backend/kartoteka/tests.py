@@ -109,6 +109,11 @@ class Accounts(TestCase):
         self.assertEqual(self.client.post('/account/steam/', {'steamid': '76561198000000000'}).status_code, 400)
         row.refresh_from_db()
         self.assertEqual(row.library['entries'], entries)
+        self.assertEqual(row.steam_id, '76561198000000000')
+        self.assertEqual(self.client.post('/account/steam/forget/').status_code, 200)
+        row.refresh_from_db()
+        self.assertFalse(row.steam_id)
+        self.assertEqual(row.library['entries'], entries)
 
     @patch.dict(os.environ, {'KARTOTEKA_TELEGRAM_CLIENT_ID': '123', 'KARTOTEKA_TELEGRAM_CLIENT_SECRET': 'test'})
     @patch('kartoteka.providers.call')
