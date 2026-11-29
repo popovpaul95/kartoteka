@@ -30,8 +30,8 @@ steam_apps = {}
 media = defaultdict(set)
 release_days = defaultdict(list)
 with ZipFile(sys.argv[1]) as archive, archive.open('Metadata.xml') as stream:
-    platforms = console_platforms(archive)
-    consoles = set(platforms)
+    platforms = sorted(set(console_platforms(archive)) | {'Windows'})
+    ranked_platforms = set(platforms)
     as_of = snapshot_date(archive)
     events = iterparse(stream, events=('start', 'end'))
     _, root = next(events)
@@ -55,7 +55,7 @@ with ZipFile(sys.argv[1]) as archive, archive.open('Metadata.xml') as stream:
             steam_id=get('SteamAppId')
             if get('Platform')=='Windows' and steam_id and steam_id.isdigit() and int(steam_id)>0:
                 steam_apps[key]=int(steam_id)
-            if get('Platform') in consoles:
+            if get('Platform') in ranked_platforms:
                 release_type = get('ReleaseType')
                 published = release_type in ('Released', 'Early Access', 'Homebrew', 'Unlicensed')
                 announced = release_type == 'Unreleased' and release and release > as_of
@@ -96,4 +96,4 @@ temporary.chmod(target.stat().st_mode & 0o777 if target.exists() else 0o644)
 temporary.replace(target)
 write_json(target.parent.parent/'assets/catalog/editions.json', dict(version=1,asOf=as_of,facts=facts,days=release_days,steam=steam_apps))
 write_rankings(platforms, as_of, rows, ratings)
-print(len(rows), 'изданий,', len(ratings), 'консольных изданий с высокой оценкой')
+print(len(rows), 'изданий,', len(ratings), 'изданий с высокой оценкой')

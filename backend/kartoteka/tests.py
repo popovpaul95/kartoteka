@@ -32,6 +32,7 @@ class Accounts(TestCase):
         cookie = self.client.cookies[settings.SESSION_COOKIE_NAME]
         self.assertTrue(cookie['httponly'])
         self.assertEqual(cookie['samesite'], 'Lax')
+        self.assertEqual(self.client.get('/account/')['Referrer-Policy'], 'same-origin')
         visitor = Client()
         payload = {'username': 'first', 'password': 'A replacement password for test 512!', 'recovery': recovery}
         self.assertEqual(visitor.post('/account/local/recover/', payload).status_code, 200)

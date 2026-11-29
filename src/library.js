@@ -93,6 +93,14 @@ function loadLibrary(){
    rows=await new Response(stream).json();
   }
   for(const [key,m] of pressList)if(!m.lb)rows.push(mcRow(key,m));
+  const nativeTitles=new Set(rows.filter(row=>switchPlatforms.has(row[2])).map(row=>normal(row[1])+'|'+row[2]));
+  for(const game of editorialGames){
+   const platforms=game.platform==='Обе'?['Nintendo Switch','Nintendo Switch 2']:['Nintendo '+game.platform];
+   for(const platform of platforms){
+    if(!switchPlatforms.has(platform)||nativeTitles.has(normal(game.title)+'|'+platform))continue;
+    rows.push([game.id,game.title,platform,String(game.year||''),game.publisher||null,game.genres.join(';'),null])
+   }
+  }
   const platforms=Array.from(new Set(rows.map(row=>platformName(row[2])))).sort();
   const select=$('#lookupPlatform'),selected=select.value;
   select.replaceChildren(new Option('Все платформы',''));

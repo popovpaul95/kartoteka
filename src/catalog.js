@@ -75,6 +75,7 @@ $('.skipLink').onclick=e=>{e.preventDefault();$('#mainContent').focus();$('#main
 let view='home',current=null,limit=24,heroIndex=0,savedScroll=0,lastView='home',lastListHash='home',quick='',lightSet=[],lightPos=0;
 const filters={
  platform:['Нативная версия',[['one','Есть версия Switch'],['two','Есть версия Switch 2'],['both','Есть обе версии'],['onlyone','Только Switch'],['onlytwo','Только Switch 2']]],
+ store:['Мой магазин ПК',Object.entries(pcStores)],
  score:['Оценки',[['1','Есть Metascore'],['80','Metascore от 80'],['90','Metascore от 90'],['players','Есть оценка игроков']]],
  genre:['Жанр',Array.from(new Set(games.flatMap(g=>g.genres))).sort((a,b)=>a.localeCompare(b,'ru')).map(x=>[x,x])],
  ru:['Русский язык',[['yes','Есть русский'],['ui','Есть интерфейс'],['sub','Есть субтитры'],['voice','Есть озвучка'],['no','Нет русского'],['unknown','Нет данных']]],
@@ -98,6 +99,7 @@ function matches(g,f,external=false){
  if(view==='collection'&&!memory[g.id])return false;
  if(quick==='physical'&&g.physical!==true||quick==='coop'&&(external?!(g.coop||Number(g.players)>=2):g.coop!==true)||quick==='kids'&&!((g.pegi!=null&&g.pegi<=7)||['CERO A','ESRB E','E - Everyone','EC - Early Childhood'].includes(g.ageLabel))||quick==='upcoming'&&g.status!=='announced')return false;
  if(f.platform.startsWith('p:')?g.platform!==f.platform.slice(2):f.platform&&!(f.platform==='both'?g.platform==='Обе':f.platform==='onlytwo'?g.platform==='Switch 2':f.platform==='onlyone'?g.platform==='Switch':g.platform==='Обе'||g.platform===(f.platform==='one'?'Switch':'Switch 2')))return false;
+ if(f.store&&!memory[g.id]?.stores?.includes(f.store))return false;
  if(f.genre&&!g.genres.includes(f.genre))return false;
  if(f.score&&(f.score==='players'?!known(g.user):!known(g.critic)||g.critic<Number(f.score)))return false;
  if(f.ru&&!(f.ru==='unknown'?g.russian==null:f.ru==='no'?g.russian===false:f.ru==='yes'?g.russian===true:g[{ui:'ruUi',sub:'ruSub',voice:'ruVoice'}[f.ru]]===true))return false;
@@ -122,6 +124,7 @@ function render(){
  const best=view==='best',foreign=exclusive&&!!exclusivePlatform&&!native;
  const mixed=['allgames','collection','best','calendar'].includes(view);
  setFilterFamily(foreign||mixed,mixed?'*':exclusivePlatform);
+ $('#f-store').closest('label').hidden=!mixed;
  $('#directoryControls').hidden=view!=='allgames';
  $('#sort').closest('label').hidden=best||view==='calendar';
  $('#calendarTools').hidden=view!=='calendar';

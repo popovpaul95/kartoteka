@@ -163,7 +163,7 @@ function directoryView(){
 }
 function appendEditionCard(grid,row,fullEdition){
  const id=editionId(row);const art=collectionArt[id],file=art?.file||row[6]||row[10]?.[0],src=localCovers[file]||(validImageFile(file)?'https://images.launchbox-app.com/'+file:null);
- const m=sourceEdition(row[0]),cover=src||mcImage(m);
+ const m=sourceEdition(row[0]),cover=(catalogNative.has(id)&&cards.get(id)?.querySelector('img')?.getAttribute('src'))||src||mcImage(m);
  const el=document.createElement('article');el.className='card';
  el.innerHTML='<a class="cardlink" href="#game/'+id+'"><span class="coverframe">'+(cover?'<img loading="lazy" src="'+esc(cover)+'" alt="'+esc(row[1])+'">':'<span class="noart">'+esc(row[1])+'</span>')+browseScore(row)+'</span><h2 class="cardTitle">'+esc(row[1])+'</h2><div class="mini">'+esc([platformName(row[2]),row[3],owned(memory[id]?.status)?'В коллекции':null].filter(Boolean).join(' · '))+'</div></a>';
  const im=el.querySelector('img');if(im)im.onerror=()=>{

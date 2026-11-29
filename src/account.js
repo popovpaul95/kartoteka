@@ -31,6 +31,10 @@ async function flushLibrary(){
 function queueLibrary(entries){
  pendingLibrary={entries,hardware};if(!accountConflict)syncNotice('Сохраняется в кабинете…');flushLibrary()
 }
+if(!cloud&&$('#accountLink').hidden&&document.documentElement.dataset.hosting==='local'&&
+   (location.protocol==='file:'||['localhost','127.0.0.1'].includes(location.hostname))){
+ $('#accountLink').href='http://127.0.0.1:8770/account/';$('#accountLink').hidden=false
+}
 if(cloud){
  $('#accountLink').hidden=false;$('#accountLink').href='/account/';$('#accountLink').textContent=cloud.label;
  window.addEventListener('beforeunload',e=>{if(writingLibrary||pendingLibrary||accountConflict){e.preventDefault();e.returnValue=''}});

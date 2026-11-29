@@ -24,7 +24,7 @@ CACHE = Path.home() / '.cache' / 'kartoteka'
 STATE = CACHE / 'launchbox.json'
 LIBRARY = ROOT / 'src/library.json.gz'
 DAY = 24 * 3600
-IMPORT_VERSION = 3
+IMPORT_VERSION = 4
 
 def refresh():
     CACHE.mkdir(parents=True, exist_ok=True)

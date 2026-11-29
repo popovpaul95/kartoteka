@@ -35,7 +35,8 @@ function browseScore(row){
  const critic=m?.score??(native?.scorePlatform===row[2]?native.critic:null);
  const stars=rawFacts(row[0])[6];
  return (known(critic)?'<span class="score" title="Metacritic · критики">MC '+critic+'</span>':'')+
-  (known(stars)?'<span class="playerScore" title="Игроки LaunchBox">'+rankScore.format(stars)+' / 5</span>':'')
+  (known(stars)?'<span class="playerScore" title="Игроки LaunchBox">'+rankScore.format(stars)+' / 5</span>':
+   native?.scorePlatform===row[2]&&known(native.user)?'<span class="playerScore" title="Игроки Metacritic">'+esc(native.user)+' / 10</span>':'')
 }
 function browseTools(){
  const f=filterValues(),active=Object.entries(f).filter(([,v])=>v);
