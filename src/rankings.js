@@ -92,7 +92,8 @@ function rankRow(r,position){
 }
 function bestDirectory(){
  const state=bestState,query=normal(state.q),key=state.order==='score'?'score':state.order==='votes'?'votes':'weighted';
- const ranked=rankingData().rows.filter(r=>(!state.platform||r.platform===state.platform)&&r.votes>=state.votes);
+ const accept=directoryPredicate();
+ const ranked=rankingData().rows.filter(r=>(!state.platform||r.platform===state.platform)&&r.votes>=state.votes&&accept(r.id,r.title,r.platform,r.number));
  ranked.sort((a,b)=>b[key]-a[key]||b.score-a.score||b.votes-a.votes||a.title.localeCompare(b.title,'ru')||a.number-b.number);
  const page=[];
  let count=0;

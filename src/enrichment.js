@@ -97,7 +97,7 @@ function lookupControl(id){
 document.addEventListener('click',e=>{const btn=e.target.closest('[data-fetch-article]');if(btn){const id=btn.dataset.fetchArticle;enrichUnknown(id,id.startsWith('hw-'))}});
 let mediaWorker;
 function keepOwnedMedia(id){
- if(!/^https?:$/.test(location.protocol)||!('serviceWorker' in navigator))return;
+ if(cloud||!/^https?:$/.test(location.protocol)||!('serviceWorker' in navigator))return;
  const row=personal.get(id),article=row?.[12]||hardware[id]?.article;
  const files=row?[row[6],...(row[10]||[])].filter(f=>validImageFile(f)&&!localCovers[f]):[];
  const urls=files.map(f=>'https://images.launchbox-app.com/'+f);

@@ -28,7 +28,7 @@ function tentativeDate(m){
 function sourceDate(number){return sourceEdition(number)?.date||rawFacts(number)[0]||null}
 function pressChoices(){return [...new Set([...editorialGames.filter(g=>g.scoreSource&&g.critic>=80).map(g=>g.scorePlatform),...pressList.filter(([,m])=>m.score>=80).map(([,m])=>m.platform)].filter(Boolean))]}
 function pressDirectory(){
- const items=new Map(),state=bestState,today=dayLocal();
+ const items=new Map(),state=bestState,today=dayLocal(),accept=directoryPredicate();
  for(const g of editorialGames){
   if(g.status==='released'&&g.scoreSource&&g.critic>=80)items.set(g.scorePlatform+'|'+g.id,{id:g.id,title:g.title,platform:g.scorePlatform,score:g.critic,url:g.scoreSource})
  }
@@ -37,7 +37,7 @@ function pressDirectory(){
   const id=editionId([m.lb||key,m.title,m.platform]);
   items.set(m.platform+'|'+id,{id,title:m.title,platform:m.platform,score:m.score,url:mcLink(m)})
  }
- const rows=[...items.values()].filter(r=>(!state.platform||state.platform===r.platform)&&normal(r.title).includes(normal(state.q))).sort((a,b)=>b.score-a.score||a.title.localeCompare(b.title,'ru'));
+ const rows=[...items.values()].filter(r=>(!state.platform||state.platform===r.platform)&&normal(r.title).includes(normal(state.q))&&accept(r.id,r.title,r.platform)).sort((a,b)=>b.score-a.score||a.title.localeCompare(b.title,'ru'));
  $('#sectionTitle').textContent='Лучшие игры';$('#count').textContent=String(rows.length);
  $('#directory').innerHTML=rows.length?'<table class="rankTable"><caption class="visuallyHidden">Оценки критиков Metacritic</caption><thead><tr><th>Место</th><th>Игра</th><th>Metascore</th></tr></thead><tbody>'+rows.slice(0,limit).map((r,i)=>'<tr><td>'+String(i+1)+'</td><td><a class="rankGame" href="#game/'+esc(r.id)+'"><span><strong>'+esc(r.title)+'</strong><small>'+esc(platformName(r.platform))+'</small></span></a></td><td>'+link(String(r.score),r.url)+'</td></tr>').join('')+'</tbody></table>':'';
  directoryEnd(rows.length)
@@ -69,7 +69,7 @@ setInterval(()=>{if(!document.hidden)checkPortal()},3600000);
 
 function picker(){
  const text=normal($('#platformQuery').value);
- const rows=directory.platforms.filter(p=>modelNames(p).concat(platformName(p.title)).some(t=>normal(t).includes(text)))
+ const rows=directory.platforms.concat(Object.values(pcStores).map(title=>({title,aliases:[title==='Steam'?'Стим':'Epic Games EGS Эпик']}))).filter(p=>modelNames(p).concat(platformName(p.title)).some(t=>normal(t).includes(text)))
   .sort((a,b)=>platformName(a.title).localeCompare(platformName(b.title),'ru',{numeric:true}));
  $('#platformLinks').innerHTML=rows.length?rows.map(p=>'<button type="button" data-platform="'+esc(p.title)+'">'+esc(exclusivePlatformLabel(p.title))+'</button>').join(''):'<p>Консоль не найдена.</p>'
 }
@@ -122,18 +122,18 @@ function monthGrid(rows){
 }
 function calendarDirectory(){
  refreshModels();
- const platforms=directory.platforms.map(p=>p.title).sort((a,b)=>platformName(a).localeCompare(platformName(b),'ru'));
+ const platforms=[...new Set(['Windows',...directory.platforms.map(p=>p.title)])].sort((a,b)=>platformName(a).localeCompare(platformName(b),'ru'));
  const select=$('#calPlatform');if(select.length!==platforms.length+1)select.replaceChildren(new Option('Все платформы',''),...platforms.map(p=>new Option(exclusivePlatformLabel(p),p)));
  select.value=calPlatform;$('#calMonth').value=calMonth;
  $('#sectionTitle').textContent='Календарь релизов';
  $('#calStamp').textContent='Даты по платформам · LaunchBox от '+ruDate(editionSnapshot.asOf)+' · Metacritic от '+ruDate(pressSnapshot.asOf);
- const q=normal($('#search').value),events=new Map(),native=new Map();
+ const q=normal($('#search').value),events=new Map(),native=new Map(),accept=directoryPredicate();
  for(const g of editorialGames){
   const p=g.platform==='Switch'?'Nintendo Switch':g.platform==='Switch 2'?'Nintendo Switch 2':null;
   if(p&&g.date&&/^\d{4}-\d{2}-\d{2}$/.test(g.date))native.set(p+'|'+g.id,{id:g.id,title:g.title,platform:p,date:g.date,url:g.releaseSource||g.source,source:g.dateRegion||'Источник'})
  }
  function add(id,title,platform,date,url,source,tentative=false){
-  if(!date?.startsWith(calMonth+'-')||calPlatform&&platform!==calPlatform||q&&!normal(title).includes(q))return;
+  if(!date?.startsWith(calMonth+'-')||calPlatform&&platform!==calPlatform||q&&!normal(title).includes(q)||!accept(id,title,platform))return;
   events.set(platform+'|'+id,{id,title,platform,date,url,source,tentative})
  }
  for(const [date,rows] of Object.entries(editionSnapshot.days)){
@@ -208,7 +208,7 @@ function editionLayout(g,row,cover,focus){
  const discRows=directory.discs.editions[m?.lb||number]||[];
  const discPanel=discRows.length?'<details><summary>Диски по регионам · '+discRows.length+'</summary><ul>'+discRows.map(([region,serial,ru,label])=>'<li>'+esc(label)+(serial?' · '+esc(serial):'')+' · '+(ru===true?'есть русский':ru===false?'русский не указан в списке языков':'языки не указаны')+'</li>').join('')+'</ul>'+link('Сведения о дисках · Redump',directory.discs.sources[row[2]])+'</details>':'';
  const links=[['spec','Об издании'],['purchase','Где купить'],['reviews','Обзоры'],['record','Моя запись']];
- const sources=(launchboxId?link('Издание в LaunchBox',ratingSource(launchboxId)):'')+(m?link('Издание в Metacritic',mcLink(m)):'')+exclusivitySource(g.id)+(g.artSource?link('Источник изображения',g.artSource):'');
+ const sources=storeLinks(row)+(launchboxId?link('Издание в LaunchBox',ratingSource(launchboxId)):'')+(m?link('Издание в Metacritic',mcLink(m)):'')+exclusivitySource(g.id)+(g.artSource?link('Источник изображения',g.artSource):'');
  $('#detail').innerHTML='<a class="back" href="#'+esc(lastListHash)+'">'+(lastListHash==='home'?'← На главную':'← Назад к списку')+'</a><div class="detailrow editionDetail">'+cover+
  '<div class="detailIntro"><div class="detailhead"><div class="detailKicker">'+esc(platform)+' · '+esc(g.year||'Издание')+'</div><h1>'+esc(g.title)+'</h1><div class="detailsub">'+esc([g.genres.slice(0,2).join(' / '),g.publisher].filter(Boolean).join(' · '))+'</div></div>'+
  '<div class="metricrow">'+metric('Metascore',meta)+metric('Игроки · LaunchBox',community?rankScore.format(community)+' / 5':null)+'</div></div></div><div class="detailnav">'+links.map(([id,t])=>'<a href="#game/'+esc(g.id)+'/'+id+'">'+t+'</a>').join('')+'</div>'+
@@ -235,7 +235,7 @@ function setFilterFamily(external,platform){
  if(filterFamily===key)return;
  filterFamily=key;
  const foreignGenre=new Set();
- if(external)for(const row of exclusiveIndex.lists[platform]?.games||[])for(const name of genreList(rawFacts(row[0])[4]))foreignGenre.add(name);
+ if(external&&platform!=='*')for(const row of exclusiveIndex.lists[platform]?.games||[])for(const name of genreList(rawFacts(row[0])[4]))foreignGenre.add(name);
  const options={
   genre:external?[...foreignGenre].sort((a,b)=>a.localeCompare(b,'ru')).map(x=>[x,x]):filters.genre[1],
   ru:external?[['yes','Русский подтверждён на диске'],['unknown','Нет подтверждения']]:filters.ru[1],
@@ -244,14 +244,19 @@ function setFilterFamily(external,platform){
   kids:external?[['esrb:EC','ESRB EC'],['esrb:E','ESRB E'],['esrb:E10+','ESRB E10+'],['esrb:T','ESRB T'],['esrb:M','ESRB M'],['esrb:AO','ESRB AO']]:filters.kids[1],
   hours:external?[...filters.hours[1],['unknown','Нет данных']]:filters.hours[1]
  };
+ if(platform==='*'&&external){
+  options.genre=allGenreOptions();
+  for(const name of ['ru','physical','kids','hours'])options[name]=[...new Map([...filters[name][1],...options[name]]).entries()];
+  options.ru=options.ru.map(([v,t])=>[v,v==='yes'?'Есть русский':t])
+ }
  for(const [field,values] of Object.entries(options)){
   const select=$('#f-'+field);select.replaceChildren(new Option('Все варианты',''),...values.map(([v,t])=>new Option(t,v)))
  }
  const hours=$('#f-hours');
- hours.disabled=external;hours.parentElement.title=external?'Для этих изданий пока нет подтверждённых значений HowLongToBeat':'';
- if(external)hours.options[0].textContent='Нет сведений о длительности';
+ hours.disabled=external&&platform!=='*';hours.parentElement.title=external?'Для этих изданий пока нет подтверждённых значений HowLongToBeat':'';
+ if(hours.disabled)hours.options[0].textContent='Нет сведений о длительности';
  $('#f-coop').parentElement.firstChild.textContent=external?'Совместная игра · тип подключения не указан':filters.coop[0];
  const sort=$('#sort');
  sort.options[0].textContent=external?'По списку источника':'Выбор редакции';
- for(const opt of sort.options)opt.hidden=external&&['cheap','expensive'].includes(opt.value);
+ for(const opt of sort.options)opt.hidden=external&&platform!=='*'&&['cheap','expensive'].includes(opt.value);
 }

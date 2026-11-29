@@ -20,6 +20,7 @@ TARGET = ROOT / 'assets/catalog/metacritic.json'
 CACHE = Path.home() / '.cache/kartoteka/metacritic-pages-v3'
 # Короткое имя в browse, идентификатор платформы Metacritic, справочник LaunchBox, параметр critic-reviews.
 SYSTEMS = [
+ ('pc',19,'Windows','pc'),
  ('ps3',113,'Sony Playstation 3','playstation-3'), ('xbox-360',111,'Microsoft Xbox 360','xbox-360'),
  ('ps5',128,'Sony Playstation 5','playstation-5'), ('ps4',120,'Sony Playstation 4','playstation-4'),
  ('xbox-series-x',129,'Microsoft Xbox Series X/S','xbox-series-x'), ('xbox-one',121,'Microsoft Xbox One','xbox-one'),
@@ -32,7 +33,7 @@ SYSTEMS = [
  ('wii-u',118,'Nintendo Wii U','wii-u'), ('nintendo-switch',124,'Nintendo Switch','nintendo-switch'),
  ('nintendo-switch-2',154,'Nintendo Switch 2','nintendo-switch-2'),
 ]
-MODERN = {113,111,128,120,129,121,124,154}
+MODERN = {19,113,111,128,120,129,121,124,154}
 TODAY = date.today().isoformat()
 
 

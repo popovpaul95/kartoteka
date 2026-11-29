@@ -98,8 +98,14 @@ function allGamesHash(platform='', query='', sort='featured'){
  if(sort!=='featured')params.set('sort',sort);
  return params.size?'allgames?'+params:'allgames'
 }
+function savedBrowseHash(){
+ const base=allGamesHash(catalogPlatform,$('#search').value,catalogSort),params=new URLSearchParams(base.split('?')[1]);
+ for(const [k,v] of Object.entries(filterValues()))if(k!=='platform'&&v)params.set(k,v);
+ if(quick)params.set('quick',quick);
+ return 'allgames'+(params.size?'?'+params:'')
+}
 function saveGameFilters(){
- history.replaceState(history.state,'','#'+allGamesHash(catalogPlatform,$('#search').value,catalogSort))
+ history.replaceState(history.state,'','#'+savedBrowseHash())
 }
 const featuredEditions=Object.keys(initialEntries).filter(k=>k.startsWith('lb-'));
 function directoryView(){
@@ -113,6 +119,8 @@ function directoryView(){
   $('#count').textContent=rows.length;
   const p=models.get(expandedModel);
   root.innerHTML=(p?'<section id="modelDetail" class="panel"><button type="button" class="smallbtn modelClose">Закрыть карточку</button><h2>'+esc(modelTitle(p))+'</h2>'+(modelImage(p)?'<figure><img src="'+esc(modelImage(p))+'" alt="'+esc(modelTitle(p))+'"></figure>':'')+modelInfo(p)+modelAddButtons(p)+'</section>':'')+'<div class="grid">'+rows.slice(0,limit).map(p=>'<article class="card"><button type="button" data-model="'+p.id+'" class="hardwareCard">'+(modelImage(p)?'<img loading="lazy" src="'+esc(modelImage(p))+'" alt="">':'')+'<h2 class="cardTitle">'+esc(modelTitle(p))+'</h2><div class="mini">'+esc(modelCategory(p))+(p.japanTitle?' · '+esc(p.japanTitle):'')+(ownedModel(p)?' · В коллекции':'')+'</div></button></article>').join('')+'</div>';
+  const shops=Object.values(pcStores).filter(name=>normal(name).includes(q));
+  if(shops.length)root.insertAdjacentHTML('afterbegin','<section class="panel"><h2>Магазины ПК</h2><div class="links">'+shops.map(name=>'<a class="smallbtn" href="#'+esc(allGamesHash(name))+'">'+esc(name)+'</a>').join('')+'</div></section>');
   if(p){
    const platform=gamePlatformFor(p);
    if(platform){
@@ -137,20 +145,19 @@ function directoryView(){
  root.innerHTML='<p role="status">Открываем справочник игр…</p>';$('#count').textContent='…';$('#more').hidden=true;
  loadLibrary().then(list=>{
   if(token!==catalogVersion||view!==v||current)return;
-  const platforms=Array.from(new Set(list.map(e=>e.row[2]))).sort();
-  let rows=list.filter(e=>(!q||e.key.includes(q))&&(!catalogPlatform||e.row[2]===catalogPlatform));
-  if(catalogSort==='name')rows.sort((a,b)=>a.row[1].localeCompare(b.row[1],'ru'));
-  else if(catalogSort==='critic')rows.sort((a,b)=>(sourceEdition(b.row[0])?.score??-1)-(sourceEdition(a.row[0])?.score??-1));
-  else if(catalogSort==='recent')rows.sort((a,b)=>(sourceDate(b.row[0])||String(b.row[3]||'')).localeCompare(sourceDate(a.row[0])||String(a.row[3]||'')));
-  else if(!q&&!catalogPlatform){
-   const featured=new Set(featuredEditions);rows=[...rows.filter(e=>featured.has('lb-'+e.row[0])),...rows.filter(e=>!featured.has('lb-'+e.row[0]))]
-  }else if(q){rows.sort((a,b)=>Number(b.key===q)-Number(a.key===q)||Number(b.key.startsWith(q))-Number(a.key.startsWith(q)))}
-  $('#count').textContent=rows.length;
-  root.innerHTML='<div class="directoryTools"><label>Платформа <select id="directoryPlatform"><option value="">Все платформы</option>'+platforms.map(n=>'<option value="'+esc(n)+'">'+esc(platformName(n))+'</option>').join('')+'</select></label><label>Порядок <select id="directorySort"><option value="featured">По умолчанию</option><option value="name">Название А–Я</option><option value="recent">Сначала новые</option><option value="critic">Metascore ↓</option></select></label></div><div class="grid"></div>';
-  const filter=$('#directoryPlatform'),sort=$('#directorySort');filter.value=catalogPlatform;sort.value=catalogSort;
-  filter.onchange=()=>{catalogPlatform=filter.value;saveGameFilters();limit=24;render()};sort.onchange=()=>{catalogSort=sort.value;saveGameFilters();limit=24;render()};
-  const grid=root.querySelector('.grid');
-  for(const {row} of rows.slice(0,limit))appendEditionCard(grid,row,true);
+  const filter=$('#directoryPlatform');
+  if(filter.source!==list){
+   const platforms=[...new Set(list.map(e=>e.row[2]))].sort();
+   filter.replaceChildren(new Option('Все платформы',''),...Object.values(pcStores).map(p=>new Option(p,p)),...platforms.filter(p=>!storeKey(p)).map(p=>new Option(platformName(p),p)));filter.source=list
+  }
+  filter.value=catalogPlatform;
+  filter.onchange=()=>{catalogPlatform=filter.value;saveGameFilters();limit=24;render()};
+  const extras=[...personal].filter(([id,r])=>r[0]===null&&memory[id]).map(([,r])=>r);
+  const rows=browseGames(extras.length?list.concat(extras.map(row=>({row,key:normal(row[1])}))):list,q);
+  root.innerHTML='<div class="grid"></div>';const grid=root.firstChild;
+  if(storeKey(catalogPlatform))root.insertAdjacentHTML('afterbegin','<p><a href="#allgames?platform=Windows">Найти другую игру для ПК</a> и отметить магазин в разделе «Моя запись».</p>');
+  for(const row of rows.slice(0,limit))appendEditionCard(grid,row,true);
+  $('#count').textContent=String(rows.length);
   directoryEnd(rows.length)
  }).catch(()=>{if(view===v&&token===catalogVersion){root.textContent='Не удалось открыть справочник.';$('#count').textContent='0'}})
 }
@@ -158,7 +165,7 @@ function appendEditionCard(grid,row,fullEdition){
  const id=editionId(row);const art=collectionArt[id],file=art?.file||row[6]||row[10]?.[0],src=localCovers[file]||(validImageFile(file)?'https://images.launchbox-app.com/'+file:null);
  const m=sourceEdition(row[0]),cover=src||mcImage(m);
  const el=document.createElement('article');el.className='card';
- el.innerHTML='<a class="cardlink" href="#game/'+id+'"><span class="coverframe">'+(cover?'<img loading="lazy" src="'+esc(cover)+'" alt="'+esc(row[1])+'">':'<span class="noart">'+esc(row[1])+'</span>')+(m?.score?'<span class="score" title="Metascore · '+esc(platformName(row[2]))+'">'+m.score+'</span>':'')+'</span><h2 class="cardTitle">'+esc(row[1])+'</h2><div class="mini">'+esc([platformName(row[2]),row[3],owned(memory[id]?.status)?'В коллекции':null].filter(Boolean).join(' · '))+'</div></a>';
+ el.innerHTML='<a class="cardlink" href="#game/'+id+'"><span class="coverframe">'+(cover?'<img loading="lazy" src="'+esc(cover)+'" alt="'+esc(row[1])+'">':'<span class="noart">'+esc(row[1])+'</span>')+browseScore(row)+'</span><h2 class="cardTitle">'+esc(row[1])+'</h2><div class="mini">'+esc([platformName(row[2]),row[3],owned(memory[id]?.status)?'В коллекции':null].filter(Boolean).join(' · '))+'</div></a>';
  const im=el.querySelector('img');if(im)im.onerror=()=>{
   const fallback=document.createElement('span');fallback.className='noart';fallback.textContent=row[1];im.replaceWith(fallback)
  };
@@ -175,6 +182,7 @@ for(const g of games){
 function editionId(row){
  const saved=typeof row[0]==='number'&&pressKeysByLb.get(row[0]);
  if(saved&&memory[saved])return saved;
+ if(row[0]===null){for(const [id,own] of personal)if(own===row)return id}
  return switchTitles.get(normal(row[1])+'|'+platformName(row[2]))||(typeof row[0]==='string'?row[0]:'lb-'+row[0])}
 function editionDescription(g,row){
  const note=directory.editions[g.id],press=sourceEdition(row[0]);

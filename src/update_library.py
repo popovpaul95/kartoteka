@@ -26,6 +26,7 @@ covers = {}
 shots = {}
 ratings = {}
 facts = {}
+steam_apps = {}
 media = defaultdict(set)
 release_days = defaultdict(list)
 with ZipFile(sys.argv[1]) as archive, archive.open('Metadata.xml') as stream:
@@ -40,18 +41,21 @@ with ZipFile(sys.argv[1]) as archive, archive.open('Metadata.xml') as stream:
         get = node.findtext
         key = get('DatabaseID')
         if node.tag == 'Game' and key and get('Name') and get('Platform'):
+            release = get('ReleaseDate')
+            if release:
+                try: release = date.fromisoformat(release).isoformat()
+                except ValueError: release = None
+            try:
+                stars = float(get('CommunityRating') or 0)
+                votes = max(0,int(get('CommunityRatingCount') or 0))
+            except ValueError:
+                stars, votes = 0, 0
+            facts[key] = [release,get('ReleaseType'),get('Cooperative')=='true' if get('Cooperative') in ('true','false') else None,
+                          get('MaxPlayers'),get('Genres'),get('ESRB'),stars if 0<stars<=5 and votes>0 else None,votes or None,None]
+            steam_id=get('SteamAppId')
+            if get('Platform')=='Windows' and steam_id and steam_id.isdigit() and int(steam_id)>0:
+                steam_apps[key]=int(steam_id)
             if get('Platform') in consoles:
-                release = get('ReleaseDate')
-                if release:
-                    try: release = date.fromisoformat(release).isoformat()
-                    except ValueError: release = None
-                try:
-                    stars = float(get('CommunityRating') or 0)
-                    votes = max(0,int(get('CommunityRatingCount') or 0))
-                except ValueError:
-                    stars, votes = 0, 0
-                facts[key] = [release,get('ReleaseType'),get('Cooperative')=='true' if get('Cooperative') in ('true','false') else None,
-                              get('MaxPlayers'),get('Genres'),get('ESRB'),stars if 0<stars<=5 and votes>0 else None,votes or None,None]
                 release_type = get('ReleaseType')
                 published = release_type in ('Released', 'Early Access', 'Homebrew', 'Unlicensed')
                 announced = release_type == 'Unreleased' and release and release > as_of
@@ -90,6 +94,6 @@ with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as stream:
 temporary = Path(stream.name)
 temporary.chmod(target.stat().st_mode & 0o777 if target.exists() else 0o644)
 temporary.replace(target)
-write_json(target.parent.parent/'assets/catalog/editions.json', dict(version=1,asOf=as_of,facts=facts,days=release_days))
+write_json(target.parent.parent/'assets/catalog/editions.json', dict(version=1,asOf=as_of,facts=facts,days=release_days,steam=steam_apps))
 write_rankings(platforms, as_of, rows, ratings)
 print(len(rows), 'изданий,', len(ratings), 'консольных изданий с высокой оценкой')

@@ -39,6 +39,7 @@ function installCard(id,row){
  const g={id,title,platform:platformName(platform),year,publisher,genres:(genres||'').split(';').map(s=>s.trim()).filter(Boolean).map(name=>genreNamesRu[name]||name),screens:[],mediaTypes:[],reviewSearch:{},coverKind:'box',source:typeof number==='number'?ratingSource(number):sourceEdition(number)?mcLink(sourceEdition(number)):null};
  const el=document.createElement('article');el.className='card';el.dataset.id=id;
  el.innerHTML='<a class="cardlink" href="#game/'+id+'"><span class="coverframe"><span class="noart"><b>'+esc(title)+'</b></span></span><h3>'+esc(title)+'</h3><div class="mini">'+esc([g.platform,year].filter(Boolean).join(' · '))+'</div></a><button class="savecard">'+icon('bookmark')+'</button><span class="cardstate"></span>';
+ el.querySelector('.coverframe').insertAdjacentHTML('beforeend',browseScore(row));
  const art=collectionArt[id];
  const screenshot=row[10]?.[0];
  const wikiImage=wikiPhoto(row[12]);
@@ -95,7 +96,7 @@ function loadLibrary(){
   const platforms=Array.from(new Set(rows.map(row=>platformName(row[2])))).sort();
   const select=$('#lookupPlatform'),selected=select.value;
   select.replaceChildren(new Option('Все платформы',''));
-  for(const p of platforms)select.add(new Option(p,p));
+  for(const p of [...Object.values(pcStores),...platforms])select.add(new Option(p,p));
   select.value=selected;libraryLoadedAt=Date.now();
   return rows.map(row=>({row,key:normal(row[1])}))
  })().catch(err=>{libraryPromise=null;throw err});
@@ -133,7 +134,7 @@ function lookup(){
    const wanted=$('#lookupPlatform').value;
    const hits=[];
    const add=(id,title,platform,year,row,key)=>{
-    if(wanted&&platform!==wanted||!key.includes(q))return;
+    if((storeKey(wanted)?!isWindows(platform):wanted&&platform!==wanted)||!key.includes(q))return;
     hits.push({id,title,platform,year,row,rank:key===q?0:key.startsWith(q)?1:2})
    };
    for(const g of games)add(g.id,g.title,g.platform,g.year,null,normal(g.title));
@@ -150,25 +151,25 @@ function lookup(){
    for(const h of hits.slice(0,30)){
     const b=document.createElement('button');b.className='smallbtn';b.type='button';
     b.textContent=[h.title,plat(h.platform),h.year,owned(memory[h.id]?.status)?'В коллекции':'Добавить'].filter(Boolean).join(' · ');
-    b.onclick=()=>addPurchase(h.id,h.row);area.append(b)
+    b.onclick=()=>addPurchase(h.id,h.row,storeKey(wanted));area.append(b)
    }
   }catch(e){if(revision===generation)$('#lookupStatus').textContent='Справочник недоступен. Можно создать карточку вручную.'}
  },150)
 }
-function addPurchase(id,row){
+function addPurchase(id,row,store){
  if(row)installCard(id,row);
  const old=memory[id]||{};
- if(!owned(old.status))save({...memory,[id]:{...old,status:'owned',...(personal.has(id)?{card:personal.get(id)}:{})}});
+ if(!owned(old.status)||store&&!old.stores?.includes(store))save({...memory,[id]:{...old,status:owned(old.status)?old.status:'owned',...(store?{stores:[...new Set([...(old.stores||[]),store])]}:{}),...(personal.has(id)?{card:personal.get(id)}:{})}});
  prepareRussian(gameTranslationSource(id,memory[id]));keepOwnedMedia(id);location.hash='game/'+id+'/record';if(needsArticle(id))enrichUnknown(id,false)
 }
 async function manualPurchase(event){
  event.preventDefault();
- const title=$('#manualTitle').value.trim(),platform=$('#manualPlatform').value.trim();if(!title||!platform)return;
+ const title=$('#manualTitle').value.trim(),choice=$('#manualPlatform').value.trim(),store=storeKey(choice),platform=store?'Windows':choice;if(!title||!platform)return;
  const g=games.find(g=>normal(g.title)===normal(title)&&normal(g.platform)===normal(platform));
- if(g)return addPurchase(g.id,null);
+ if(g)return addPurchase(g.id,null,store);
  try{
   const rows=await loadLibrary();const match=rows.find(e=>e.key===normal(title)&&[e.row[2],platformName(e.row[2])].some(p=>normal(p)===normal(platform)));
-  if(match)return addPurchase(editionId(match.row),byId.has(editionId(match.row))?null:match.row)
+  if(match)return addPurchase(editionId(match.row),byId.has(editionId(match.row))?null:match.row,store)
  }catch{/* Пользователь может внести запись без справочника. */}
- const id='user-'+crypto.randomUUID();addPurchase(id,[null,title,platform,null,null,null,null])
+ const id='user-'+crypto.randomUUID();addPurchase(id,[null,title,platform,null,null,null,null],store)
 }

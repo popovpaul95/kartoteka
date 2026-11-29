@@ -18,6 +18,11 @@ const views={home:'Главная',calendar:'Календарь релизов',
 /* LIBRARY */
 const storageKey='kartoteka.collection.v1'; let memory={}, storeError=false, appliedHardware=new Set();
 function readState(){try{
+ if(cloud){
+  const {entries,unknown}=validate({format:'NintendoSwitchCollection',version:1,entries:cloud.library.entries});
+  if(unknown.length)throw Error('В библиотеке есть неизвестные записи');
+  hardware=validateHardware(cloud.library.hardware);memory=entries;applyCards(memory);return
+ }
  const raw=JSON.parse(localStorage.getItem(storageKey)||'null');
  const prior=raw?validate(raw).entries:{};
  hardware=validateHardware(raw?.hardware);
@@ -42,9 +47,9 @@ function readState(){try{
  }
  if(changed)save(memory);
  applyCards(memory)
-}catch(e){storeError=true}}
+}catch(e){if(cloud){accountConflict=true;syncNotice('Не удалось открыть все записи кабинета. Сохранение остановлено.');throw e}storeError=true}}
 function toast(t){const el=$('#feedback');el.textContent=t;clearTimeout(toast.timer);toast.timer=setTimeout(()=>{el.textContent=''},4600)}
-function save(next){const data={format:'NintendoSwitchCollection',version:1,seeded,appliedHardware:[...appliedHardware],hardware,entries:next};try{localStorage.setItem(storageKey,JSON.stringify(data));storeError=false}catch(e){storeError=true}memory=next;if(storeError)toast('Локальное сохранение недоступно. Экспортируйте JSON до закрытия файла.')}
+function save(next){if(cloud){memory=next;queueLibrary(next);return}const data={format:'NintendoSwitchCollection',version:1,seeded,appliedHardware:[...appliedHardware],hardware,entries:next};try{localStorage.setItem(storageKey,JSON.stringify(data));storeError=false}catch(e){storeError=true}memory=next;if(storeError)toast('Локальное сохранение недоступно. Экспортируйте JSON до закрытия файла.')}
 function validate(o){
  if(!o||o.format!=='NintendoSwitchCollection'||o.version!==1||!o.entries||Array.isArray(o.entries)||typeof o.entries!=='object')throw Error('Неподдерживаемый формат файла');
  const entries={},unknown=[];for(const [id,v] of Object.entries(o.entries)){
@@ -54,7 +59,8 @@ function validate(o){
   const rec={status:v.status};for(const [k,max] of [['purchasePrice',1e9],['rating',10]]){const n=v[k];if(known(n)&&(typeof n!=='number'||!Number.isFinite(n)||n<0||n>max))throw Error('Некорректное число');rec[k]=known(n)?n:null}
   const d=v.purchaseDate||'';if(d&&(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!Number.isFinite(Date.parse(d))||new Date(d).toISOString().slice(0,10)!==d))throw Error('Некорректная дата');
   if(v.note!=null&&(typeof v.note!=='string'||v.note.length>16000))throw Error('Некорректный комментарий');
-  entries[id]={...(v.card?{card:v.card}:personal.has(id)?{card:personal.get(id)}:{}),...rec,purchaseDate:d,note:v.note||''}
+  if(v.stores!==undefined&&(!Array.isArray(v.stores)||v.stores.some(x=>!Object.hasOwn(pcStores,x))))throw Error('Неизвестный магазин');
+  entries[id]={...(v.stores?.length?{stores:[...new Set(v.stores)]}:{}),...(v.card?{card:v.card}:personal.has(id)?{card:personal.get(id)}:{}),...rec,purchaseDate:d,note:v.note||''}
  }return{entries,unknown}
 }
 readState();try{const t=localStorage.getItem('kartoteka.theme');if(['light','dark'].includes(t))document.documentElement.dataset.theme=t}catch(e){}
@@ -69,6 +75,7 @@ $('.skipLink').onclick=e=>{e.preventDefault();$('#mainContent').focus();$('#main
 let view='home',current=null,limit=24,heroIndex=0,savedScroll=0,lastView='home',lastListHash='home',quick='',lightSet=[],lightPos=0;
 const filters={
  platform:['Нативная версия',[['one','Есть версия Switch'],['two','Есть версия Switch 2'],['both','Есть обе версии'],['onlyone','Только Switch'],['onlytwo','Только Switch 2']]],
+ score:['Оценки',[['1','Есть Metascore'],['80','Metascore от 80'],['90','Metascore от 90'],['players','Есть оценка игроков']]],
  genre:['Жанр',Array.from(new Set(games.flatMap(g=>g.genres))).sort((a,b)=>a.localeCompare(b,'ru')).map(x=>[x,x])],
  ru:['Русский язык',[['yes','Есть русский'],['ui','Есть интерфейс'],['sub','Есть субтитры'],['voice','Есть озвучка'],['no','Нет русского'],['unknown','Нет данных']]],
  physical:['Формат издания',[['yes','Есть коробка'],['full','Полный картридж'],['key','Game-Key Card'],['code','Код в коробке'],['digital','Только цифровое'],['unknown','Нет данных']]],
@@ -81,20 +88,21 @@ const filters={
 $('#filters').innerHTML=Object.entries(filters).map(([k,[label,opts]])=>'<label>'+esc(label)+'<select id="f-'+k+'"><option value="">Все варианты</option>'+opts.map(([v,t])=>'<option value="'+esc(v)+'">'+esc(t)+'</option>').join('')+'</select></label>').join('');
 const picks=[['','Все игры'],['physical','В коробке'],['coop','Вдвоём'],['kids','Для детей'],['upcoming','Анонсы']];
 function chips(){ $('#chips').innerHTML=picks.map(([v,t])=>'<button data-quick="'+v+'" class="'+(v===quick?'on':'')+'" aria-pressed="'+(v===quick)+'">'+t+'</button>').join('') }
-$('#chips').onclick=e=>{const b=e.target.closest('[data-quick]');if(b){quick=b.dataset.quick;limit=24;render()}};
+$('#chips').onclick=e=>{const b=e.target.closest('[data-quick]');if(b){quick=b.dataset.quick;limit=24;if(view==='allgames')saveGameFilters();render()}};
 function filterValues(){return Object.fromEntries(Object.keys(filters).map(k=>[k,$('#f-'+k).value]))}
 function matches(g,f,external=false){
  const s=memory[g.id]?.status;
  if(!external&&view==='exclusives'&&!nativeSelections.get(exclusivePlatform)?.has(g.id))return false;
  if(!external&&personal.has(g.id)&&view!=='collection')return false;
- if(view==='best'&&(g.status!=='released'||!(g.critic>=80)||!g.scoreSource||bestState.platform&&g.scorePlatform!==bestState.platform))return false;
+
  if(view==='collection'&&!memory[g.id])return false;
  if(quick==='physical'&&g.physical!==true||quick==='coop'&&(external?!(g.coop||Number(g.players)>=2):g.coop!==true)||quick==='kids'&&!((g.pegi!=null&&g.pegi<=7)||['CERO A','ESRB E','E - Everyone','EC - Early Childhood'].includes(g.ageLabel))||quick==='upcoming'&&g.status!=='announced')return false;
  if(f.platform.startsWith('p:')?g.platform!==f.platform.slice(2):f.platform&&!(f.platform==='both'?g.platform==='Обе':f.platform==='onlytwo'?g.platform==='Switch 2':f.platform==='onlyone'?g.platform==='Switch':g.platform==='Обе'||g.platform===(f.platform==='one'?'Switch':'Switch 2')))return false;
  if(f.genre&&!g.genres.includes(f.genre))return false;
+ if(f.score&&(f.score==='players'?!known(g.user):!known(g.critic)||g.critic<Number(f.score)))return false;
  if(f.ru&&!(f.ru==='unknown'?g.russian==null:f.ru==='no'?g.russian===false:f.ru==='yes'?g.russian===true:g[{ui:'ruUi',sub:'ruSub',voice:'ruVoice'}[f.ru]]===true))return false;
  if(f.physical&&!(f.physical==='yes'?g.physical===true:f.physical==='unknown'?g.physical==null:f.physical==='digital'?g.physical===false:g.mediaTypes.includes(f.physical)))return false;
- if(f.coop&&!(f.coop==='multi'?(external?Number(g.players)>=2:g.localMulti===true):g.coop===(f.coop==='yes')))return false;
+ if(f.coop&&!(f.coop==='multi'?(g.localMulti===true||external&&Number(g.players)>=2):g.coop===(f.coop==='yes')))return false;
  if(f.kids&&!(f.kids.startsWith('esrb:')?g.ageLabel?.split(' - ')[0]===f.kids.slice(5):g.pegi!=null&&g.pegi<=Number(f.kids)))return false;
  if(f.hours&&(f.hours==='unknown'?known(g.hours):!known(g.hours)||!(f.hours==='short'?g.hours<10:f.hours==='mid'?g.hours>=10&&g.hours<=30:g.hours>30)))return false;
  if(f.collection&&!(f.collection==='any'?!!memory[g.id]:f.collection==='unmarked'?!memory[g.id]:f.collection==='own'?owned(s):s===f.collection))return false;
@@ -112,7 +120,10 @@ function render(){
  }
  const exclusive=view==='exclusives',native=exclusive&&switchPlatforms.has(exclusivePlatform);
  const best=view==='best',foreign=exclusive&&!!exclusivePlatform&&!native;
- setFilterFamily(foreign,exclusivePlatform);
+ const mixed=['allgames','collection','best','calendar'].includes(view);
+ setFilterFamily(foreign||mixed,mixed?'*':exclusivePlatform);
+ $('#directoryControls').hidden=view!=='allgames';
+ $('#sort').closest('label').hidden=best||view==='calendar';
  $('#calendarTools').hidden=view!=='calendar';
  const directoryPage=['allgames','consoles'].includes(view)||exclusive&&!native||best||view==='calendar';
  const heading=$('.listHeading'),tag=['catalog','collection'].includes(view)?'H2':'H1';
@@ -124,15 +135,16 @@ function render(){
  if(best)bestControls();
  $('#exclusiveTools').hidden=!exclusive;
  $('#count').hidden=false;
- $('#f-platform').closest('label').hidden=exclusive||best;
+ $('#f-platform').closest('label').hidden=exclusive||best||view==='allgames'||view==='calendar';
  if(exclusive)exclusiveControls();
  $('#directory').hidden=!directoryPage;
  $('#search').placeholder=exclusive&&!exclusivePlatform?'Найти платформу':['hardware','consoles'].includes(view)?'Найти устройство':'Найти игру';
  $('#search').setAttribute('aria-label',$('#search').placeholder);
  if(directoryPage){
   for(const id of ['equipment','collectionSummary','empty','lookup','hero','applied','grid'])$('#'+id).hidden=true;
-  if(!foreign)$('#filters').hidden=true;
-  $('.tools').hidden=!foreign;
+  if(!foreign&&!mixed)$('#filters').hidden=true;
+  $('.tools').hidden=!foreign&&!mixed;
+  if(mixed)browseTools();
   if(foreign){externalFilters();return}
   if(exclusive)exclusiveDirectory();else if(best){if(bestState.source==='press')pressDirectory();else bestDirectory()}else if(view==='calendar')calendarDirectory();else directoryView();
   return
@@ -150,10 +162,10 @@ function render(){
   const p=platformName(row[2]),v='p:'+p;
   if(!existing.has(v)){existing.add(v);select.add(new Option(p,v))}
  }
- const f=filterValues(),q=normal($('#search').value);let rows=sortGames(games.filter(g=>(!q||(normal(g.title).includes(q)||normal(g.japaneseTitle).includes(q)))&&matches(g,f)),$('#sort').value);
- const n=Object.values(f).filter(Boolean).length;$('#filterCount').textContent=n||'';const applied=[q?'Поиск':null,...Object.entries(f).filter(([,v])=>v).map(([k,v])=>(v.startsWith('p:')?v.slice(2):filters[k][1].find(p=>p[0]===v)?.[1])),quick?picks.find(x=>x[0]===quick)[1]:null].filter(Boolean);
+ const f=filterValues(),q=normal($('#search').value);let rows=sortGames(games.filter(g=>(!q||(normal(g.title).includes(q)||normal(g.japaneseTitle).includes(q)))&&matches(view==='collection'?collectionProfile(g):g,f,view==='collection')).map(g=>view==='collection'?collectionProfile(g):g),$('#sort').value);
+ const n=Object.values(f).filter(Boolean).length;$('#filterCount').textContent=n||'';const applied=[q?'Поиск':null,...Object.entries(f).filter(([,v])=>v).map(([k,v])=>($('#f-'+k).selectedOptions[0]?.text)),quick?picks.find(x=>x[0]===quick)[1]:null].filter(Boolean);
  $('#applied').hidden=!applied.length;$('#applied').innerHTML='<span>'+applied.map(esc).join(' · ')+'</span><button id="reset">Сбросить</button>';$('#reset').onclick=()=>{clearFilters();if(view==='best'){bestState={...bestState,q:''};history.replaceState(history.state,'','#'+bestHash())}render()};
- chips();$('#count').textContent=rows.length;$('#sectionTitle').textContent=native?'Эксклюзивы · '+exclusivePlatform:views[view];$('#hero').hidden=view!=='catalog';
+ if(view==='collection')browseTools();else chips();$('#count').textContent=rows.length;$('#sectionTitle').textContent=native?'Эксклюзивы · '+exclusivePlatform:views[view];$('#hero').hidden=view!=='catalog';
  const frag=document.createDocumentFragment();for(const g of rows.slice(0,limit)){cardState(g.id);const card=cards.get(g.id),h=card.querySelector('h2,h3'),level=tag==='H1'?'h2':'h3';
   if(h.localName!==level){const title=document.createElement(level);title.textContent=h.textContent;h.replaceWith(title)}
   frag.append(card)}$('#grid').replaceChildren(frag);$('#more').hidden=rows.length<=limit;$('#more').textContent='Показать ещё '+Math.min(24,rows.length-limit);$('#empty').hidden=rows.length>0;
@@ -161,7 +173,7 @@ function render(){
  lookup();$('#collectionSummary').hidden=view!=='collection';if(view==='collection')collectionSummary()
 }
 function clearFilters(){Object.keys(filters).forEach(k=>$('#f-'+k).value='');$('#search').value='';quick='';limit=24}
-$('#filters').onchange=$('#sort').onchange=()=>{limit=24;render()};
+$('#filters').onchange=$('#sort').onchange=()=>{limit=24;if(view==='allgames'){catalogSort=$('#sort').value;saveGameFilters()}render()};
 $('#homeSearch').onsubmit=e=>{
  e.preventDefault();location.hash=allGamesHash('',$('#homeQuery').value.trim())
 };
@@ -195,13 +207,13 @@ function collectionSummary(){
   const russianDescriptions=await exportRussian(entries,devices);
   download('Nintendo_My_Collection.json','application/json',JSON.stringify({format:'NintendoSwitchCollection',version:1,exportedAt:new Date().toISOString(),entries,hardware:devices,russianDescriptions},null,2))
  };
- $('#exportCSV').onclick=()=>{const rows=[['Игра','Платформа','Статус','Цена покупки, ₽','Дата покупки','Личная оценка','Комментарий'],...records.map(([id,r])=>[byId.get(id).title,plat(byId.get(id).platform),statusNames[r.status]||'',r.purchasePrice,r.purchaseDate,r.rating,r.note])];download('Nintendo_My_Collection.csv','text/csv;charset=utf-8','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v??'').replace(/^[=+@\-\t\r]/,m=>"'"+m).replace(/"/g,'""')+'"').join(';')).join('\r\n'))};
+ $('#exportCSV').onclick=()=>{const rows=[['Игра','Платформа','Статус','Цена покупки, ₽','Дата покупки','Личная оценка','Комментарий','Магазины ПК'],...records.map(([id,r])=>[byId.get(id).title,plat(byId.get(id).platform),statusNames[r.status]||'',r.purchasePrice,r.purchaseDate,r.rating,r.note,(r.stores||[]).map(k=>pcStores[k]).join(', ')])];download('Nintendo_My_Collection.csv','text/csv;charset=utf-8','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v??'').replace(/^[=+@\-\t\r]/,m=>"'"+m).replace(/"/g,'""')+'"').join(';')).join('\r\n'))};
  function importText(text){const input=JSON.parse(text.replace(/^\ufeff/,''));const r=validate(input);hardware={...hardware,...validateHardware(input.hardware)};applyCards(r.entries);importRussian(input.russianDescriptions,r.entries,validateHardware(input.hardware));save({...memory,...r.entries});render();$('#importResult').textContent='Импортировано записей: '+Object.keys(r.entries).length+'. Игр вне каталога: '+r.unknown.length+'. Техника: '+Object.keys(input.hardware||{}).length+'.'}
  $('#pasteImport').onclick=()=>{try{importText($('#pasteText').value)}catch(err){$('#importResult').textContent='Файл не импортирован. '+err.message}};
  $('#importJSON').onclick=()=>$('#infile').click();$('#infile').onchange=async e=>{const file=e.target.files[0];if(!file)return;let contents;try{if(file.size>20e6)throw Error('Файл слишком большой');contents=await file.text();importText(contents)}catch(err){$('#importResult').textContent='Файл не импортирован. '+(contents===undefined?'Можно вставить текст резервной копии в поле выше. ': '')+err.message;if(contents===undefined)$('#pasteBox').open=true}finally{if($('#infile'))$('#infile').value=''}};
 }
 function download(name,type,data){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
-function editor(g){const r=memory[g.id]||{};return section('record','Моя запись',storageNotice()+'<form id="entry" class="editor"><label class="wide">Статус<select name="status"><option value="">Без статуса</option>'+Object.entries(statusNames).map(([k,n])=>'<option value="'+k+'" '+(r.status===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label><label>Цена покупки, ₽<input name="purchasePrice" type="number" inputmode="decimal" min="0" max="1000000000" step=".01" value="'+esc(r.purchasePrice)+'"></label><label>Дата покупки<input type="date" name="purchaseDate" value="'+esc(r.purchaseDate)+'"></label><label class="wide">Личная оценка из 10<input type="number" inputmode="decimal" name="rating" min="0" max="10" step=".1" value="'+esc(r.rating)+'"></label><label class="wide">Комментарий<textarea name="note" maxlength="16000" placeholder="Регион картриджа, состояние коробки, впечатления…">'+esc(r.note)+'</textarea></label><div class="wide"><button class="smallbtn btnaccent" type="submit">Сохранить запись</button></div><span class="wide editorStatus" role="status"></span></form>')}
+function editor(g){const r=memory[g.id]||{};return section('record','Моя запись',storageNotice()+'<form id="entry" class="editor">'+storeEditor(g)+'<label class="wide">Статус<select name="status"><option value="">Без статуса</option>'+Object.entries(statusNames).map(([k,n])=>'<option value="'+k+'" '+(r.status===k?'selected':'')+'>'+n+'</option>').join('')+'</select></label><label>Цена покупки, ₽<input name="purchasePrice" type="number" inputmode="decimal" min="0" max="1000000000" step=".01" value="'+esc(r.purchasePrice)+'"></label><label>Дата покупки<input type="date" name="purchaseDate" value="'+esc(r.purchaseDate)+'"></label><label class="wide">Личная оценка из 10<input type="number" inputmode="decimal" name="rating" min="0" max="10" step=".1" value="'+esc(r.rating)+'"></label><label class="wide">Комментарий<textarea name="note" maxlength="16000" placeholder="Регион картриджа, состояние коробки, впечатления…">'+esc(r.note)+'</textarea></label><div class="wide"><button class="smallbtn btnaccent" type="submit">Сохранить запись</button></div><span class="wide editorStatus" role="status"></span></form>')}
 function copyControl(g){
   const copy=document.createElement('button');copy.className='smallbtn';copy.textContent='Добавить другой экземпляр';
   copy.onclick=()=>{
@@ -222,7 +234,7 @@ function wireEditor(g){copyControl(g);
   };
   $('#record').append(rename)
  }
- const f=$('#entry');f.oninput=()=>{f.querySelector('.editorStatus').textContent='Есть несохранённые изменения'};f.onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f));['purchasePrice','rating'].forEach(k=>v[k]=v[k]===''?null:Number(v[k]));const n={...memory};if(Object.values(v).some(known))n[g.id]={...v,...(personal.has(g.id)?{card:personal.get(g.id)}:{})};else delete n[g.id];save(n);if(n[g.id]){prepareRussian(gameTranslationSource(g.id,n[g.id]));keepOwnedMedia(g.id);if(needsArticle(g.id))enrichUnknown(g.id,false)};cardState(g.id);f.querySelector('.editorStatus').textContent=storeError?'Запись в памяти. Сохраните копию через экспорт JSON.':'Сохранено на этом устройстве.'}}
+ const f=$('#entry');f.oninput=()=>{f.querySelector('.editorStatus').textContent='Есть несохранённые изменения'};f.onsubmit=e=>{e.preventDefault();const fields=new FormData(f),v=Object.fromEntries(fields);if(fields.has('stores'))v.stores=fields.getAll('stores');['purchasePrice','rating'].forEach(k=>v[k]=v[k]===''?null:Number(v[k]));const n={...memory};if(Object.values(v).some(known))n[g.id]={...v,...(personal.has(g.id)?{card:personal.get(g.id)}:{})};else delete n[g.id];save(n);if(n[g.id]){prepareRussian(gameTranslationSource(g.id,n[g.id]));keepOwnedMedia(g.id);if(needsArticle(g.id))enrichUnknown(g.id,false)};cardState(g.id);f.querySelector('.editorStatus').textContent=storeError?'Запись в памяти. Сохраните копию через экспорт JSON.':cloud?'Сохраняется в кабинете…':'Сохранено на этом устройстве.'}}
 function openDetail(g,focus){
  if(memory[g.id]){keepOwnedMedia(g.id);upgradeSavedEdition(g.id)}
  const src=cards.get(g.id).querySelector('img')?.getAttribute('src');const shots=g.screens.filter(s=>images[s.path]);
@@ -273,7 +285,7 @@ async function route(){
   finally{if($('#feedback').textContent===pending)$('#feedback').textContent=''}
   if(location.hash!==hash)return;
   if(!byId.has(parts[1])){
-   const from=view==='best'?bestHash():view==='exclusives'?exclusiveHash(exclusivePlatform):view==='allgames'?allGamesHash(catalogPlatform,$('#search').value,catalogSort):view;
+   const from=view==='best'?bestHash():view==='exclusives'?exclusiveHash(exclusivePlatform):view==='allgames'?savedBrowseHash():view;
    current=null;$('#homeView').hidden=true;$('#libraryView').hidden=true;$('#detail').hidden=false;
    $('#detail').innerHTML='<a class="back" href="#'+esc(from)+'">← Назад к списку</a><section class="panel"><h1>'+(failed?'Не удалось открыть справочник':'Издание отсутствует в справочнике')+'</h1>'+(failed?'<button type="button" class="smallbtn">Попробовать ещё раз</button>':'')+'</section>';
    if(failed)$('#detail button').onclick=route;
@@ -304,7 +316,7 @@ async function route(){
     history.replaceState({...history.state,calendarOrigin:{game:g.id,list:lastListHash}},'')
    }
    if(view==='allgames'){
-    lastListHash=catalogOrigin?.game===g.id?catalogOrigin.list:allGamesHash(catalogPlatform,$('#search').value,catalogSort);
+    lastListHash=catalogOrigin?.game===g.id?catalogOrigin.list:savedBrowseHash();
     history.replaceState({...history.state,catalogOrigin:{game:g.id,list:lastListHash}},'')
    }
    if(view==='best')history.replaceState({...history.state,bestOrigin:{game:g.id,list:lastListHash}},'');
@@ -323,11 +335,14 @@ async function route(){
  if(view!==v||platformChanged||bestChanged){expandedModel=null;clearFilters();$('#sort').value=v==='best'?'critic':'featured';$('#filters').hidden=true;$('#filterToggle').setAttribute('aria-expanded','false')}
  if(v==='allgames'){
   const params=new URLSearchParams(hash.split('?').slice(1).join('?'));
-  catalogPlatform=params.get('platform')||'';catalogSort=['recent','name','critic'].includes(params.get('sort'))?params.get('sort'):'featured';
+  catalogPlatform=params.get('platform')||'';catalogSort=['recent','old','cheap','expensive','name','user','critic'].includes(params.get('sort'))?params.get('sort'):'featured';
+  setFilterFamily(true,'*');$('#sort').value=catalogSort;
+  for(const k of Object.keys(filters)){if(k!=='platform')$('#f-'+k).value=params.get(k)||''}
+  quick=picks.some(([k])=>k===params.get('quick'))?params.get('quick'):'';
   $('#search').value=params.get('q')||''
  }
  if(v==='calendar')readCalendar(hash);
  if(nextBest){bestState=nextBest;$('#search').value=bestState.q}
  view=v;$$('[data-nav]').forEach(a=>{a.classList.toggle('on',a.dataset.nav===view);if(a.dataset.nav===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});render();document.title=view==='home'?'Картотека — каталог игр и консолей':views[view]+(view==='best'&&bestState.platform?' · '+exclusivePlatformLabel(bestState.platform):'')+(view==='exclusives'&&exclusivePlatform?' · '+exclusivePlatformLabel(exclusivePlatform):'')+' · Картотека';requestAnimationFrame(()=>window.scrollTo(0,returning?savedScroll:0))
 }
-window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(e.key===storageKey){readState();if(!current)render()}});$('#lookupPlatform').onchange=lookup;$('#manualPurchase').onsubmit=manualPurchase;hero(0);route();checkPortal();if(storeError)toast('Проверьте доступ к локальному хранилищу. Резервная копия доступна в «Моей коллекции».');
+window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(!cloud&&e.key===storageKey){readState();if(!current)render()}});$('#lookupPlatform').onchange=lookup;$('#manualPurchase').onsubmit=manualPurchase;hero(0);route();checkPortal();if(storeError)toast('Проверьте доступ к локальному хранилищу. Резервная копия доступна в «Моей коллекции».');

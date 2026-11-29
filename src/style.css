@@ -200,3 +200,6 @@ html{font:16px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif
 .monthDays a.selectedDate{color:var(--bg);background:var(--text)}.monthDays a.selectedDate small{color:inherit}
 .monthReset{display:inline-block;font-size:14px;margin-top:12px}.releaseAgenda .releaseDay:first-child{margin-top:0}
 @media(max-width:750px){.releaseCalendar{grid-template-columns:minmax(0,1fr);gap:20px}.monthSheet{position:static}.monthDays a,.monthDays .noRelease{min-height:34px}}
+
+.playerScore{position:absolute;bottom:6px;right:6px;background:#192222;color:#fff;border-radius:4px;padding:3px 5px;font-weight:700;font-size:12px}
+.storeChecks{border:1px solid var(--line);border-radius:6px;display:flex;gap:16px}.storeChecks label{display:flex;align-items:center;gap:5px}.storeChecks input{width:auto}

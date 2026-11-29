@@ -4,6 +4,7 @@ const translating=new Map();
 const workerCalls=new Map();
 let translationDB,workerPromise,requestNumber=0,paragraphNumber=0;
 function openTranslationDB(){
+ if(cloud)return Promise.resolve(null);
  if(!translationDB)translationDB=new Promise((resolve,reject)=>{
   const req=indexedDB.open('kartoteka.en-ru.full.v1',1);
   req.onupgradeneeded=()=>req.result.createObjectStore('texts');

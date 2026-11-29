@@ -1,6 +1,6 @@
 """Сборка автономного HTML. python3 src/build.py из корня распакованного архива."""
 from pathlib import Path
-import base64,html,json,sys
+import base64,html,json,sys,os,re
 from functools import lru_cache
 from urllib.parse import urlencode
 src=Path(__file__).resolve().parent
@@ -51,6 +51,10 @@ web='--web' in sys.argv
 if web and ('--linked' not in sys.argv or '--personal' in sys.argv):
  raise ValueError('Для веб-публикации требуется общая связанная сборка')
 vals['HOSTING']='pages' if web else 'local'
+origin=os.environ.get('KARTOTEKA_ACCOUNT_ORIGIN','').rstrip('/')
+if origin and not re.fullmatch(r'https://[a-zA-Z0-9.-]+(?::[0-9]+)?',origin):
+ raise ValueError('Для кабинета нужен HTTPS origin')
+vals['ACCOUNT_LINK']='href="'+esc(origin+'/account/')+'"' if origin else 'hidden'
 snapshot='' if web else base64.b64encode((src/'library.json.gz').read_bytes()).decode('ascii')
 if '--linked' in sys.argv and not web:
  # Browsers restrict fetch from file://. Load this snapshot only when needed.
@@ -94,6 +98,6 @@ vals['RATINGS']=serialize(json.loads((src.parent/'assets/catalog/ratings.json').
 vals['EXCLUSIVES']=serialize(json.loads((src.parent/'assets/catalog/exclusives.json').read_text()))
 vals['TRANSLATOR']='' if '--linked' in sys.argv else (src.parent/'assets/translation/en-ru-v1.js').read_text().replace('</script',r'<\/script')
 vals['DIRECTORY']=serialize(dict(discs=json.loads((src/'disc_editions.json').read_text()),russianDescriptions=json.loads((src/'descriptions_ru.json').read_text()),platforms=platforms,devices=json.loads((src/'device_profiles.json').read_text()),editions=json.loads((src/'edition_notes.json').read_text())))
-vals['JS']=vals['JS'].replace('/* LIBRARY */',(src/'library.js').read_text()+'\n'+(src/'hardware.js').read_text()+'\n'+(src/'discover.js').read_text()+'\n'+(src/'enrichment.js').read_text()+'\n'+(src/'translation.js').read_text()+'\n'+(src/'exclusives.js').read_text()+'\n'+(src/'rankings.js').read_text()+'\n'+(src/'portal.js').read_text())
+vals['JS']=vals['JS'].replace('/* LIBRARY */',(src/'library.js').read_text()+'\n'+(src/'hardware.js').read_text()+'\n'+(src/'discover.js').read_text()+'\n'+(src/'enrichment.js').read_text()+'\n'+(src/'translation.js').read_text()+'\n'+(src/'exclusives.js').read_text()+'\n'+(src/'rankings.js').read_text()+'\n'+(src/'portal.js').read_text()+'\n'+(src/'browse.js').read_text()+'\n'+(src/'account.js').read_text())
 import re
 target.write_text(re.sub(r'@@([A-Z]+)@@',lambda m:vals[m[1]],tmpl),encoding='utf-8')

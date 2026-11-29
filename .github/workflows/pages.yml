@@ -50,6 +50,7 @@ jobs:
         run: python -u src/serve.py --sync-once
       - name: Собрать и проверить выпуск
         env:
+          KARTOTEKA_ACCOUNT_ORIGIN: ${{ vars.KARTOTEKA_ACCOUNT_ORIGIN }}
           MODE: ${{ inputs.seed == true && 'seed' || 'refresh' }}
         run: |
           python deploy/pages.py build _site --mode "$MODE"
