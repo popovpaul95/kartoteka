@@ -1,0 +1,11 @@
+Bergamot Translator — Mozilla Public License 2.0.
+Движок Mozilla Bergamot v0.6.0, пакет Firefox Translations 3.0.
+https://github.com/mozilla/translations
+https://github.com/mozilla-firefox/firefox/tree/48d55cf7ec80093903e2ef7f58b61a84a22ef716/toolkit/components/translations/bergamot-translator
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-wasm/records
+
+Модель Mozilla Firefox Translations, English → Russian, base, student_base_AYqN3ysXRp2EGkEqeaA5Rg.
+https://github.com/mozilla/firefox-translations-models/tree/e7957fc407441a5e3e35bbcbf9d60d9b35764618/models/base/enru
+https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/db/models.json
+Полный текст лицензии в LICENSE.txt. Движок и веса упакованы без изменения содержимого.
+Сборка пакета — src/prepare_translation.py, код воркера — src/translation-worker.js.

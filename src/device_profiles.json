@@ -1,0 +1,379 @@
+{
+ "hw-model-sega-dreamcast": {
+  "title": "Sega Dreamcast",
+  "manufacturer": "Sega",
+  "description": "Домашняя консоль Sega с приводом GD-ROM. В контроллер вставляется карта памяти VMU с собственным экраном.",
+  "kind": "Консоль",
+  "source": "https://retromania-shop.com/en-nl/products/console-sega-dreamcast-hkt-3030"
+ },
+ "hw-model-nintendo-ds-lite": {
+  "title": "Nintendo DS Lite",
+  "manufacturer": "Nintendo",
+  "description": "Складная портативная консоль с двумя экранами. Нижний экран поддерживает стилус, а дополнительный слот принимает картриджи Game Boy Advance.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-ds-lite-ice-blue-console-jp",
+  "platformId": "lbp-26",
+  "aliases": [
+   "DS Lite",
+   "NDSL"
+  ]
+ },
+ "hw-model-xbox-360-s-slim": {
+  "title": "Xbox 360 S (Slim)",
+  "manufacturer": "Microsoft",
+  "description": "Компактная ревизия Xbox 360 со встроенным Wi-Fi и круглой кнопкой питания.",
+  "kind": "Консоль",
+  "source": "https://news.xbox.com/en-us/2010/06/14/announcing-the-new-xbox-360/",
+  "aliases": [
+   "Xbox 360 S",
+   "Xbox 360 Slim",
+   "Xbox 360 Слим"
+  ],
+  "platformId": "lbp-19"
+ },
+ "hw-model-super-famicom": {
+  "title": "Super Famicom",
+  "manufacturer": "Nintendo",
+  "description": "Японская 16-битная домашняя консоль Nintendo. Игры выпускались на картриджах, а контроллер получил четыре лицевые кнопки и две плечевые.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-super-famicom-console"
+ },
+ "hw-model-bandai-swancrystal": {
+  "title": "Bandai SwanCrystal",
+  "manufacturer": "Bandai",
+  "description": "Последняя модель семейства WonderSwan. У портативной консоли цветной экран, а расположение кнопок позволяет играть горизонтально и вертикально.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/bandai-swancrystal-violet-blue-console"
+ },
+ "hw-model-game-boy-color": {
+  "title": "Game Boy Color",
+  "manufacturer": "Nintendo",
+  "description": "Цветная карманная консоль для картриджей Game Boy Color и классического Game Boy. Разные игры используют цвет и обратную совместимость по-разному.",
+  "kind": "Консоль",
+  "source": "https://item.rakuten.co.jp/clothoid/20160719-54/"
+ },
+ "hw-model-game-boy": {
+  "title": "Game Boy",
+  "manufacturer": "Nintendo",
+  "description": "Портативная картриджная система с монохромным экраном, крестовиной и двумя основными кнопками. Для локальной связи между устройствами используется кабель Game Link.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-off-white-console-jp"
+ },
+ "hw-model-game-boy-pocket": {
+  "title": "Game Boy Pocket",
+  "manufacturer": "Nintendo",
+  "description": "Уменьшенная модель Game Boy с монохромным экраном. Использует картриджи оригинальной системы и питается от двух батареек AAA.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-pocket-red-console-jp"
+ },
+ "hw-model-nintendo-switch-fifa": {
+  "title": "Nintendo Switch первой ревизии — комплект с FIFA",
+  "manufacturer": "Nintendo",
+  "description": "Первая ревизия гибридной Nintendo Switch в комплекте с FIFA. Консоль работает в портативном режиме и подключается к телевизору через док-станцию. Год издания FIFA не установлен.",
+  "kind": "Консоль",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+  "platformId": "lbp-211"
+ },
+ "hw-model-bandai-wonderswan": {
+  "title": "Bandai WonderSwan",
+  "manufacturer": "Bandai",
+  "description": "Монохромная портативная консоль с картриджами и двумя группами направляющих кнопок. Игры могли использовать горизонтальную или вертикальную ориентацию.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/bandai-wonderswan-pearl-white-console"
+ },
+ "hw-model-modretro-chromatic": {
+  "title": "ModRetro Chromatic",
+  "manufacturer": "ModRetro",
+  "description": "Портативная система для физических картриджей Chromatic, Game Boy и Game Boy Color. Аппаратное воспроизведение построено на FPGA.",
+  "kind": "Консоль",
+  "source": "https://www.ebay.com/itm/296945978230"
+ },
+ "hw-model-playstation-3": {
+  "title": "PlayStation 3",
+  "manufacturer": "Sony",
+  "description": "Домашняя PlayStation с приводом Blu-ray. Для игр используются диски PS3 и цифровые издания, для управления — беспроводные контроллеры.",
+  "kind": "Консоль",
+  "source": "https://www.nin-nin-game.com/en/japanese-import-sony-playstation-3-softs-and-systems/29048-playstation-3-slim-250gb-charcoal-black-cech-2000b-used-good-condition-en.html"
+ },
+ "hw-model-stadia-controller": {
+  "title": "Stadia Controller",
+  "manufacturer": "Google",
+  "description": "Геймпад облачной игровой системы Stadia. Контроллер имеет разъём USB-C. Поддержка Bluetooth зависит от установленной прошивки.",
+  "kind": "Аксессуар",
+  "source": "https://www.ebay.de/p/15037149591"
+ },
+ "hw-model-meta-quest-3": {
+  "title": "Meta Quest 3",
+  "manufacturer": "Meta",
+  "description": "Автономная VR-гарнитура с цветным сквозным изображением. Отслеживает положение головы и контроллеров, поддерживает игры виртуальной и смешанной реальности.",
+  "kind": "VR",
+  "source": "https://www.rentio.jp/matome/2024/02/meta-quest-3-how-to-use/"
+ },
+ "hw-model-playstation-portal": {
+  "title": "PlayStation Portal",
+  "manufacturer": "Sony",
+  "description": "Портативное устройство для удалённой игры с PS5. Экран расположен между двумя половинами контроллера с адаптивными курками и тактильной отдачей.",
+  "kind": "Аксессуар",
+  "source": "https://www.moyo.ua/ua/ustroystvo_dlya_distantsionnoy_igry_playstation_portal_midnight_black_1000045051_/628982.html"
+ },
+ "hw-model-playdate": {
+  "title": "Playdate",
+  "manufacturer": "Panic",
+  "description": "Карманная консоль с монохромным экраном. В играх рукоятка на боку работает как дополнительный аналоговый орган управления.",
+  "kind": "Консоль",
+  "source": "https://stockx.com/panic-playdate-handheld-console"
+ },
+ "hw-model-av-famicom": {
+  "title": "AV Famicom",
+  "manufacturer": "Nintendo",
+  "description": "Обновлённая японская Famicom с композитным видеовыходом и отсоединяемыми контроллерами. Игры загружаются с картриджей Famicom.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-famicom-toploader-console"
+ },
+ "hw-model-wonderswan-color-pearl-pink": {
+  "title": "WonderSwan Color — Pearl Pink",
+  "manufacturer": "Bandai",
+  "description": "Цветная модель WonderSwan в розовом корпусе Pearl Pink. Использует картриджи семейства WonderSwan.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/bandai-wonderswan-color-pearl-pink-console"
+ },
+ "hw-model-game-watch-the-legend-of-zelda": {
+  "title": "Game & Watch: The Legend of Zelda",
+  "manufacturer": "Nintendo",
+  "description": "Юбилейная портативная Game & Watch с играми серии The Legend of Zelda и часами. Игры встроены в устройство.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-and-watch-the-legend-of-zelda-35th-anniversary-eu"
+ },
+ "hw-model-game-gear-micro-yellow": {
+  "title": "Game Gear Micro — Yellow",
+  "manufacturer": "Sega",
+  "description": "Жёлтая версия миниатюрной Game Gear Micro. У этой расцветки свой набор встроенных игр, включая игры серии Shining Force Gaiden.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/sega-game-gear-micro-yellow-console"
+ },
+ "hw-model-anbernic-rg406h": {
+  "title": "Anbernic RG406H",
+  "manufacturer": "Anbernic",
+  "description": "Горизонтальная портативная система на Android с экраном формата 4:3, двумя аналоговыми стиками и физическими кнопками.",
+  "kind": "Консоль",
+  "source": "https://www.mercari.com/us/item/m90255174241/"
+ },
+ "hw-model-playstation-classic": {
+  "title": "PlayStation Classic",
+  "manufacturer": "Sony",
+  "description": "Миниатюрная версия первой PlayStation со встроенной библиотекой игр. Подключается к телевизору через HDMI.",
+  "kind": "Консоль",
+  "source": "https://chromabox.fr/blog/unboxing-playstation-classic-et-comparaison-visuelle.html"
+ },
+ "hw-model-sup": {
+  "title": "SUP — портативная консоль",
+  "manufacturer": "",
+  "description": "Карманная игровая система SUP в красном корпусе. В качестве справочного изображения показана упаковка варианта 400 в 1.",
+  "kind": "Консоль",
+  "source": "https://shop.pinknblu.com/products/1829/400-in-1-sup-game-box"
+ },
+ "hw-model-dc8d88f41e": {
+  "title": "Карманная игра «Синий трактор»",
+  "manufacturer": "",
+  "description": "Электронная игра с LCD-экраном и кнопками с русскими подписями. На упаковке заявлены десять уровней сложности.",
+  "kind": "Консоль",
+  "source": "https://www.sima-land.ru/9333229/elektronnaya-logicheskaya-igra-siniy-traktor/"
+ },
+ "hw-model-sony-ps-one": {
+  "title": "Sony PS one",
+  "manufacturer": "Sony",
+  "description": "Компактная версия первой PlayStation. Использует игровые компакт-диски, проводные контроллеры и карты памяти PlayStation.",
+  "kind": "Консоль",
+  "source": "https://www.ebay.co.uk/itm/126499144328"
+ },
+ "hw-model-sony-psp": {
+  "title": "Sony PSP — чёрная",
+  "manufacturer": "Sony",
+  "description": "Портативная PlayStation семейства PSP. У показанной в карточке модели PSP go экран сдвигается вверх и открывает кнопки управления.",
+  "kind": "Консоль",
+  "source": "https://www.ebay.com/itm/376021939721"
+ },
+ "hw-model-playstation-5": {
+  "title": "PlayStation 5 с дисководом",
+  "manufacturer": "Sony",
+  "description": "Домашняя PlayStation 5 с приводом для игровых дисков.",
+  "kind": "Консоль",
+  "source": "https://www.skroutz.ro/s/55844364/Sony-PlayStation-5-Pro-2TB.html"
+ },
+ "hw-model-playstation-4-pro": {
+  "title": "PlayStation 4 Pro",
+  "manufacturer": "Sony",
+  "description": "Более производительная версия PS4. Поддерживает библиотеку PS4, а отдельные игры предлагают повышенное разрешение или улучшенную частоту кадров.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-4-pro-console"
+ },
+ "hw-model-dualsense": {
+  "title": "DualSense",
+  "manufacturer": "Sony",
+  "description": "Беспроводной контроллер PlayStation 5. В совместимых играх адаптивные курки меняют сопротивление, а тактильная отдача передаёт детали происходящего.",
+  "kind": "Аксессуар",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-5-dualsense-controller-eu"
+ },
+ "hw-model-xbox-series-x": {
+  "title": "Xbox Series X",
+  "manufacturer": "Microsoft",
+  "description": "Домашняя система семейства Xbox Series.",
+  "kind": "Консоль",
+  "source": "https://www.1a.lv/p/spelu-konsole-microsoft-xbox-series-x-1-tb/9lsz"
+ },
+ "hw-model-playstation-vr-vr-worlds": {
+  "title": "PlayStation VR — комплект VR Worlds",
+  "manufacturer": "Sony",
+  "description": "VR-гарнитура первого поколения для PlayStation. Для отслеживания используется PlayStation Camera. На упаковке указана подборка PlayStation VR Worlds.",
+  "kind": "VR",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-4-playstation-vr-worlds-bundle"
+ },
+ "hw-model-game-boy-advance-sp": {
+  "title": "Game Boy Advance SP",
+  "manufacturer": "Nintendo",
+  "description": "Складная версия Game Boy Advance со встроенным аккумулятором. Поддерживает картриджи Game Boy Advance, Game Boy и Game Boy Color.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-advance-sp-cobalt-console-jp"
+ },
+ "hw-model-md-max": {
+  "title": "MD Max",
+  "manufacturer": "",
+  "description": "Портативная игровая система MD Max со встроенным цветным экраном. На лицевой стороне архивной упаковки указана диагональ 2,7 дюйма.",
+  "kind": "Консоль",
+  "source": "https://www.oocities.org/pocketarcade/md_max"
+ },
+ "hw-model-sega-game-gear": {
+  "title": "Sega Game Gear",
+  "manufacturer": "Sega",
+  "description": "Портативная консоль Sega с цветным экраном и сменными картриджами. Экран и органы управления размещены в горизонтальном корпусе.",
+  "kind": "Консоль",
+  "source": "https://consolevariations.com/collectibles/sega-game-gear-console-jp"
+ },
+ "hw-model-steam-deck": {
+  "title": "Steam Deck",
+  "manufacturer": "Valve",
+  "description": "Портативный игровой ПК Valve со SteamOS. Игры из библиотеки Steam можно запускать на встроенном экране или подключить внешний монитор через USB-C. Для управления есть стики, два трекпада и гироскоп.",
+  "kind": "Консоль",
+  "aliases": [
+   "Valve Steam Deck",
+   "Стим Дек",
+   "Steam Deck LCD",
+   "Steam Deck OLED"
+  ],
+  "source": "https://www.steamdeck.com/ru/tech"
+ },
+ "hw-model-nintendo-dsi": {
+  "title": "Nintendo DSi",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-26",
+  "description": "Два экрана, две камеры и слот для SD-карты. Нижний экран сенсорный. Помимо картриджей DS, для этой модели выпускались игры DSiWare.",
+  "aliases": [
+   "DSi",
+   "NDSi"
+  ],
+  "source": "https://www.nintendo.co.jp/ds/series/dsi/index.html"
+ },
+ "hw-model-nintendo-dsi-xl": {
+  "title": "Nintendo DSi XL",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-26",
+  "description": "Увеличенная версия DSi с двумя экранами по 4,2 дюйма. В Японии продавалась под названием Nintendo DSi LL.",
+  "aliases": [
+   "Nintendo DSi LL",
+   "DSi LL",
+   "DSi XL",
+   "NDSi XL"
+  ],
+  "source": "https://www.nintendo.co.jp/ds/dsiLL/spec.html",
+  "japanTitle": "Nintendo DSi LL"
+ },
+ "hw-model-nintendo-3ds-xl": {
+  "title": "Nintendo 3DS XL",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-24",
+  "description": "Увеличенная версия исходной 3DS. Верхний экран поддерживает стереоскопическое 3D. В Японии модель называлась Nintendo 3DS LL.",
+  "aliases": [
+   "3DS XL",
+   "3DS LL",
+   "Nintendo 3DS LL"
+  ],
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/3dsll/index.html",
+  "japanTitle": "Nintendo 3DS LL"
+ },
+ "hw-model-nintendo-2ds": {
+  "title": "Nintendo 2DS",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-24",
+  "description": "Оба экрана расположены на цельном корпусе без шарнира. Игры семейства 3DS выводятся в 2D, нижний экран поддерживает стилус.",
+  "aliases": [
+   "2DS"
+  ],
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/2ds/index.html"
+ },
+ "hw-model-new-nintendo-3ds": {
+  "title": "New Nintendo 3DS",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-24",
+  "description": "Компактная модель со сменными лицевыми панелями. По сравнению с исходной 3DS у неё более быстрый процессор, дополнительный стик C и кнопки ZL и ZR.",
+  "aliases": [
+   "New 3DS",
+   "N3DS",
+   "Nintendo New 3DS"
+  ],
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/new3ds/index.html"
+ },
+ "hw-model-new-nintendo-3ds-xl": {
+  "title": "New Nintendo 3DS XL",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-24",
+  "description": "Крупная модель со стереоскопическим экраном, стиком C и кнопками ZL и ZR. Японское название этой версии — New Nintendo 3DS LL.",
+  "aliases": [
+   "New 3DS XL",
+   "New 3DS LL",
+   "New Nintendo 3DS LL",
+   "Nintendo New 3DS LL",
+   "N3DS XL"
+  ],
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/new3dsll/index.html",
+  "japanTitle": "New Nintendo 3DS LL"
+ },
+ "hw-model-new-nintendo-2ds-xl": {
+  "title": "New Nintendo 2DS XL",
+  "kind": "Консоль",
+  "manufacturer": "Nintendo",
+  "platformId": "lbp-24",
+  "description": "Складная модель с большими экранами, стиком C и кнопками ZL и ZR. Воспроизводит игры семейства New Nintendo 3DS в 2D. В Японии выпускалась как New Nintendo 2DS LL.",
+  "aliases": [
+   "New 2DS XL",
+   "New 2DS LL",
+   "New Nintendo 2DS LL",
+   "Nintendo 2DS XL",
+   "Nintendo 2DS LL",
+   "2DS XL",
+   "2DS LL"
+  ],
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/new2dsll/index.html",
+  "japanTitle": "New Nintendo 2DS LL"
+ },
+ "hw-model-xbox-360-fat": {
+  "title": "Xbox 360 (Fat)",
+  "kind": "Консоль",
+  "manufacturer": "Microsoft",
+  "aliases": [
+   "Xbox 360 Fat",
+   "Xbox 360 Phat",
+   "Xbox 360 Original",
+   "Xbox 360 фат",
+   "Xbox 360 фатка"
+  ],
+  "platformId": "lbp-19",
+  "description": "Первоначальная версия Xbox 360 в крупном корпусе с вогнутыми боковинами. Жёсткий диск для этой модели крепится снаружи. Существовали разные цвета корпуса и комплектации.",
+  "source": "https://news.xbox.com/en-us/2016/04/20/xbox-360-celebrating-10-years/"
+ }
+}

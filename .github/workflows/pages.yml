@@ -1,0 +1,109 @@
+name: Картотека · публикация
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: 'Первая публикация из проверенного снимка'
+        type: boolean
+        default: false
+
+permissions: {}
+concurrency:
+  group: kartoteka-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.2.0
+      - name: Загрузить последний проверенный снимок
+        env:
+          SEED: ${{ inputs.seed }}
+        run: |
+          set -euo pipefail
+          previous=$(git ls-remote --heads origin refs/heads/catalog-state)
+          if [[ -n "$previous" ]]; then
+            [[ "$SEED" != true ]] || { echo "Первый снимок уже опубликован"; exit 1; }
+            git fetch --depth=1 origin refs/heads/catalog-state
+            git show FETCH_HEAD:metacritic.jsonl > "$RUNNER_TEMP/history.jsonl"
+            python deploy/pages.py restore "$RUNNER_TEMP/history.jsonl"
+          fi
+      - uses: actions/cache@v4
+        if: inputs.seed != true
+        with:
+          path: ~/.cache/kartoteka/exclusive-categories
+          key: kartoteka-wiki-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: kartoteka-wiki-v1-
+      - name: Проверить LaunchBox и Metacritic
+        if: inputs.seed != true
+        run: python -u src/serve.py --sync-once
+      - name: Собрать и проверить выпуск
+        env:
+          MODE: ${{ inputs.seed == true && 'seed' || 'refresh' }}
+        run: |
+          python deploy/pages.py build _site --mode "$MODE"
+          mkdir -p "$RUNNER_TEMP/journal"
+          python deploy/pages.py save "$RUNNER_TEMP/journal/metacritic.jsonl"
+          cp _site/assets/catalog/publication.json "$RUNNER_TEMP/journal/publication.json"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: catalog-state
+          path: ${{ runner.temp }}/journal
+          retention-days: 3
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+  journal:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: catalog-state
+          path: snapshot
+      - name: Сохранить состояние следующего запуска
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git init -q -b catalog-state journal
+          cd journal
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          previous=$(git ls-remote --heads origin refs/heads/catalog-state)
+          if [[ -n "$previous" ]]; then
+            git fetch --depth=1 origin refs/heads/catalog-state
+            git reset --hard FETCH_HEAD
+          fi
+          cp ../snapshot/metacritic.jsonl ../snapshot/publication.json .
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add metacritic.jsonl publication.json
+          git diff --cached --quiet || git commit -qm "Проверка каталога $GITHUB_RUN_ID"
+          git push origin HEAD:refs/heads/catalog-state
+  deploy:
+    needs: journal
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Опубликовать проверенную сборку
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,2374 @@
+[
+ {
+  "id": "lbp-1",
+  "title": "3DO Interactive Multiplayer",
+  "aliases": [
+   "3DO",
+   "Panasonic 3DO Interactive Multiplayer",
+   "Panasonic 3DO"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Panasonic Corporation, Sanyo Electric Co., Ltd., GoldStar",
+   "Developer": "The 3DO Company",
+   "Cpu": "32-bit RISC ARM60 @ 12.5 MHz",
+   "Memory": "2 MB main RAM and 1 MB video RAM",
+   "Media": "CD-ROM",
+   "Display": "320x240 and 640x480",
+   "ReleaseDate": "1993-10-04T00:00:00+00:00"
+  },
+  "overview": "The 3DO Interactive Multiplayer (often called simply 3DO) is a video game console originally produced by Panasonic in 1993. Further renditions of the hardware were released in 1994 by Sanyo and Goldstar. The consoles were manufactured according to specifications created by The 3DO Company, and were originally designed by Dave Needle and RJ Mical of New Technology Group. The system was conceived by entrepreneur and Electronic Arts founder Trip Hawkins.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/1-3do-interactive-multiplayer",
+  "file": "assets/platforms/lbp-1.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/1e62345f-2dc3-4aa7-a560-33dc37bff6f2.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-6",
+  "title": "Atari 2600",
+  "aliases": [
+   "Atari",
+   "2600"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Atari, Inc.",
+   "Developer": "Atari, Inc.",
+   "Cpu": "8-bit MOS Technology 6507 @ 1.19 MHz",
+   "Memory": "128 bytes",
+   "Media": "ROM Cartridge",
+   "Display": "160 x 192",
+   "ReleaseDate": "1977-09-11T00:00:00+00:00"
+  },
+  "overview": "The Atari Video Computer System (VCS), later named the Atari 2600, is a second generation (1976–1992) home video game console developed and distributed by Atari, Inc. It was released on September 11, 1977 in North America at a retail price of $199. The console was later released in Europe (1978) and Japan (1983 - as the Atari 2800). The Atari 2600 popularized the use of microprocessor-based hardware and games contained on ROM cartridges. The console was discontinued on January 1, 1992. Rereleased as the Atari 2600+. This item is currently available from Atari for pre-order and will ship in December 2023.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/6-atari-2600",
+  "file": "assets/platforms/lbp-6.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/2463f8e6-8765-464f-b7b3-a9640c158d6f.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-7",
+  "title": "Atari 5200",
+  "aliases": [
+   "5200 SuperSystem",
+   "SuperSystem",
+   "Atari 5200 SuperSystem",
+   "Atari SuperSystem",
+   "5200"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Atari, Inc.",
+   "Developer": "Atari, Inc.",
+   "Cpu": "8-bit MOS Technology 6502C @ 1.79 MHz",
+   "Memory": "16 KB",
+   "Media": "ROM Cartridge",
+   "Display": "320x192",
+   "ReleaseDate": "1982-11-01T00:00:00+00:00"
+  },
+  "overview": "The Atari 5200 SuperSystem, commonly known as the Atari 5200, is a second generation (1976–1992) video game console developed and distributed by Atari, Inc. It was released in November 1982 in North America at a retail price of $269. It was not released outside North America. The 5200's internal hardware was almost identical to Atari's 8-bit computers however it came with an innovative controller featuring a 360-degree non-centering joystick with a numeric keypad, start, pause, and reset buttons. The console was discontinued on May 21, 1984.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/7-atari-5200",
+  "file": "assets/platforms/lbp-7.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/36a0cd69-320b-46e4-b4e4-1a7e72094bd9.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-8",
+  "title": "Atari 7800",
+  "aliases": [
+   "Atari 7800 ProSystem",
+   "Atari ProSystem",
+   "7800 ProSystem",
+   "7800",
+   "ProSystem"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Atari Corporation",
+   "Developer": "Atari Corporation",
+   "Cpu": "8-bit Atari SALLY 6502 (\"6502C\") @ 1.79 MHz",
+   "Memory": "4 KB",
+   "Media": "ROM Cartridge",
+   "Display": "320x192",
+   "ReleaseDate": "1986-05-01T00:00:00+00:00"
+  },
+  "overview": "The Atari 7800 Pro System, commonly known as the Atari 7800, is a third generation (1983-2003) video game console developed and distributed by Atari Corporation. It was released in May 1986 in North America at a retail price of $79.95. The console was later released in Europe (1987). The 7800 is considered one of the first backward-compatible consoles as it could play Atari 2600 games without the use of additional modules. The console was discontinued on January 1, 1992.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/8-atari-7800",
+  "file": "assets/platforms/lbp-8.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/cad42053-485a-4ace-8038-bdfca718a839.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-9",
+  "title": "Atari Jaguar",
+  "aliases": [
+   "Jaguar"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "IBM",
+   "Developer": "Atari Corporation",
+   "Cpu": "Motorola 68000 @ 13.29 MHz",
+   "Memory": "2 MB DRAM",
+   "Media": "ROM cartridge",
+   "Display": "320x224p, 360x224p, 640x224p, 720x224p, 320x448i, 360x448i, 640x448i, 720x448i",
+   "ReleaseDate": "1993-11-23T00:00:00+00:00"
+  },
+  "overview": "The Atari Jaguar is a fifth generation (1993–2005) video game console developed and distributed by Atari Corporation. It was released in November 1993 in North America at a retail price of $249.99. The console was later released in Europe (1994), Australia (1994), and Japan (1994). The Jaguar was marketed as being the first 64-bit video game console; however this claim was widely criticized.  The console was discontinued in early 1996, possibly at the time of the company's sale on April 8, 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/9-atari-jaguar",
+  "file": "assets/platforms/lbp-9.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/e87f0bc0-d1aa-4e95-9c1f-4431543d39c2.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-216",
+  "title": "GameWave",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {},
+  "overview": "Delete this platform as it's the SAME platform as https://gamesdb.launchbox-app.com/platforms/games/172-game-wave-family-entertainment-system",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/216-gamewave",
+  "file": "assets/platforms/lbp-216.webp",
+  "imageSource": "https://media.gamemedium.com/Game-Wave-Console-wControllers-FR-md.jpg",
+  "imagePage": "https://gamemedium.com/console/game-wave-family-entertainment-system"
+ },
+ {
+  "id": "lbp-229",
+  "title": "Pioneer LaserActive",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Pioneer Corporation",
+   "Developer": "Pioneer Corporation",
+   "Media": "LaserDisc (LD-ROM), CD, Additonal Media allowed with PAC Modules",
+   "ReleaseDate": "1993-08-20T12:00:00+00:00"
+  },
+  "overview": "The LaserActive is a CD and LaserDisk player with the ability to run additional games by attaching expansion modules known as \"PACs\" onto it. PACs allowed for Sega Genesis, PC Engine, and Karoke games to be played on it. ",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/229-pioneer-laseractive",
+  "file": "assets/platforms/lbp-229.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Pioneer-LaserActive-Set-FL.jpg/330px-Pioneer-LaserActive-Set-FL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-11",
+  "title": "Atari Lynx",
+  "aliases": [
+   "Lynx"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Atari Corporation",
+   "Developer": "Atari Corporation, Epyx, Inc.",
+   "Cpu": "WDC 65SC02 (Mikey) @ 4 MHz",
+   "Memory": "64 KB",
+   "Media": "Cartridge",
+   "Display": "160 x 102",
+   "ReleaseDate": "1989-09-01T00:00:00+00:00"
+  },
+  "overview": "The Atari Lynx, usually just referred to as Lynx, is a fourth generation (1987-2004) handheld video game console developed in partnership with Epyx, Inc. and distributed by the Atari Corporation. It was released in September 1989 in North America at a retail price of $149.95. The handheld was also released in Europe (1990) and Japan (1990). The Lynx was the world's first handheld electronic game with a color LCD screen. The console was discontinued in early 1996, possibly at the time of the company's sale on April 8, 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/11-atari-lynx",
+  "file": "assets/platforms/lbp-11.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/e043932e-b44b-41f3-b8d8-e7d539a14ee8.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-12",
+  "title": "Atari XEGS",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Atari",
+   "Developer": "Atari",
+   "Cpu": "Custom MOS Technology 6502C",
+   "Memory": "64 KB RAM",
+   "Media": "ROM Cartridge",
+   "Display": "320 x 192",
+   "ReleaseDate": "1987-11-01T00:00:00+00:00"
+  },
+  "overview": "The Atari XE Video Game System, commonly known as the Atari XEGS, is a third generation (1983-2003) video game console developed and distributed by Atari Corporation. It was released in November 1987 in North America at a retail price of $199.99. The console was not released outside North America. The XEGS was able to operate as either a stand-alone console or full computer with the addition of its specially designed keyboard. The console was discontinued on January 1, 1992. This was the last 8-Bit system released by Atari.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/12-atari-xegs",
+  "file": "assets/platforms/lbp-12.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/ba5627bb-86fb-4623-8b0c-a748fe70f8bb.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-13",
+  "title": "ColecoVision",
+  "aliases": [
+   "Coleco Vision",
+   "Coleco"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Coleco Industries, Inc.",
+   "Developer": "Coleco Industries, Inc.",
+   "Cpu": "8-bit NEC uPD780C @ 3.58 MHz",
+   "Memory": "1 KB main RAM, 16 KB Video RAM",
+   "Media": "Cartridge",
+   "Display": "256x192",
+   "ReleaseDate": "1982-08-01T00:00:00+00:00"
+  },
+  "overview": "The ColecoVision is a second generation (1976–1992) home video game console developed and distributed by Coleco Industries. It was released in August 1982 in North America at a retail price of $175. The console was later released in Europe (1983). The ColecoVision offered a closer experience to arcade games than its competitors at the time. The console was discontinued in mid-1985.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/13-colecovision",
+  "file": "assets/platforms/lbp-13.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/c08a5600-a720-4ac0-a1a9-68ace182b78b.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-15",
+  "title": "Mattel Intellivision",
+  "aliases": [
+   "Intellivision"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Mattel Electronics",
+   "Developer": "Mattel Electronics",
+   "Cpu": "16-bit GI CP1610 @ 894.886 KHz",
+   "Memory": "944 Bytes main RAM, 512 Bytes video RAM",
+   "Media": "Cartridge",
+   "Display": "159x96, (159x192 on TV with scanline doubling)",
+   "ReleaseDate": "1979-12-03T00:00:00+00:00"
+  },
+  "overview": "The Mattel Intellivision is a second generation (1976–1992) home video game console developed and distributed by Mattel Electronics. It was released in summer 1979 in North America at a retail price of $299. The console was later released in Europe (1981), South America (1982), and Japan (1982). The Intellivision was the first home console to use a tile based playfield and was the first game console to provide real-time human voices in the middle of gameplay, courtesy of the IntelliVoice module. The console was discontinued in early-1990.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/15-mattel-intellivision",
+  "file": "assets/platforms/lbp-15.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/4a4af29a-5729-4537-a098-cf4c5f999a31.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-18",
+  "title": "Microsoft Xbox",
+  "aliases": [
+   "MS Xbox",
+   "MS X-box",
+   "Microsoft X-box",
+   "Xbox",
+   "X-box"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Flextronics International Ltd.",
+   "Developer": "Microsoft Corporation",
+   "Cpu": "Intel Pentium III KC @ 733 MHz",
+   "Memory": "64 MB DDR SDRAM",
+   "Media": "DVD-ROM",
+   "Display": "NTSC: 480i, 480p, 720p, 1080i / PAL: 576i, 576p, 720p, 1080i",
+   "ReleaseDate": "2001-11-15T00:00:00+00:00"
+  },
+  "overview": "The Microsoft Xbox is a sixth generation (1998–2013) home video game console developed and distributed by Microsoft. It was released on November 15, 2001 in North America at a retail price of $299.99. The console was later released in Europe (2002), Japan (2002), and Australia (2002). The Xbox was the first game console to have a built in hard disk. The console was discontinued on March 2, 2009.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/18-microsoft-xbox",
+  "file": "assets/platforms/lbp-18.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/463f9e14-c700-4a2a-98db-15abeb92df9d.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-19",
+  "title": "Microsoft Xbox 360",
+  "aliases": [
+   "Xbox 360",
+   "MS Xbox 360",
+   "360"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Flextronics International Ltd., Foxconn Technology Group, Celestica Inc., Wistron Corporation",
+   "Developer": "Microsoft Corporation",
+   "Cpu": "IBM PowerPC \"Xenon\" @ 3.2 GHz",
+   "Memory": "512 MB RAM, 10 MB VRAM",
+   "Media": "Dual-Layer DVD-ROM",
+   "Display": "NTSC: 480i, 480p, 720p, 1080i, 1080p / PAL: 576i, 576p, 720p, 1080i, 1080p",
+   "ReleaseDate": "2005-11-22T00:00:00+00:00"
+  },
+  "overview": "The Microsoft Xbox 360 is a seventh generation (2005–2017) home video game console developed and distributed by Microsoft. It was released on November 22, 2005 in North America at a retail price of $299.99 or $399.99, depending on the model. The console was later released in Europe (2005), Japan (2005), South America (2006), and Australia (2006). The Xbox 360 was known for its graphical power at the time, as well as defining controller free gameplay via the Kinect device. The console was discontinued on April 20, 2017.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/19-microsoft-xbox-360",
+  "file": "assets/platforms/lbp-19.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/1bfcdb90-33d1-4ff9-9b60-d3ee6bc391af.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-20",
+  "title": "Microsoft Xbox One",
+  "aliases": [
+   "Xbox One"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Microsoft",
+   "Developer": "Microsoft",
+   "Cpu": "AMD Jaguar APU @ 1.75 GHz (One/One S) / AMD Jaguar APU @ 2.3 GHz (One X)",
+   "Memory": "8 GB (One/One S) / 12 GB RAM (One X)",
+   "Media": "CD, DVD, Blu-Ray, Ultra HD Blu-Ray (One X)",
+   "Display": "480p, 720p 1080p, 1440p (One X), 4K (One X)",
+   "ReleaseDate": "2013-11-22T00:00:00+00:00"
+  },
+  "overview": "The Microsoft Xbox One is an eighth generation (2012-present) home video game console developed and distributed by Microsoft. It was released on November 22, 2013 in North America at a retail price of $499.99. The console was simultaneously released in Europe (2013), South America (2013), Australia (2013) and later Japan (2014). The Xbox One is marketed as an all-in-one entertainment system, providing games, movies, music, and web browsing from the console. As of this date, the console is still in production.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/20-microsoft-xbox-one",
+  "file": "assets/platforms/lbp-20.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5698ea3e-d5ba-4069-9c3a-c2923087ee1b.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-21",
+  "title": "SNK Neo Geo Pocket",
+  "aliases": [
+   "NGP",
+   "NeoGeo Pocket",
+   "Neo Geo Pocket",
+   "SNK Neo-Geo Pocket"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "SNK",
+   "Developer": "SNK",
+   "Cpu": "Toshiba TLCS-900/H @ 6.14 MHz",
+   "Memory": "12 KB RAM",
+   "Media": "Cartridge",
+   "Display": "160x152p",
+   "ReleaseDate": "1998-12-31T00:00:00+00:00"
+  },
+  "overview": "The Neo Geo Pocket is a monochrome handheld game console released by SNK. It was the company's first handheld system and is part of the Neo Geo family. It debuted in Japan in late 1998 but never saw a western release, being exclusive to Japan and smaller Asian markets such as Hong Kong.  The Neo Geo Pocket is considered to be an unsuccessful console. Lower than expected sales resulted in its discontinuation in 1999, and was immediately succeeded by the Neo Geo Pocket Color, a full color device allowing the system to compete more easily with the dominant Game Boy Color handheld, and which also saw a western release. Though the system enjoyed only a short life, there were some significant games released on the system such as Samurai Shodown, and King of Fighters R-1.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/21-snk-neo-geo-pocket",
+  "file": "assets/platforms/lbp-21.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Neo-Geo-Pocket-Anthra-Left.jpg/330px-Neo-Geo-Pocket-Anthra-Left.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-22",
+  "title": "SNK Neo Geo Pocket Color",
+  "aliases": [
+   "Neo Geo Pocket",
+   "NeoGeo Pocket Color",
+   "NeoGeo Color",
+   "SNK Neo-Geo Pocket Color",
+   "NGPC",
+   "Neo Geo Pocket Color"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "SNK",
+   "Developer": "SNK",
+   "Cpu": "Toshiba TLCS-900/H @ 6.14 MHz, Zilog Z80 @ 3 MHz (sound)",
+   "Memory": "12 KB (900H) and 4 KB (Z80 and 900H)",
+   "Media": "Cartridge",
+   "Display": "160x152 (256x256 virtual screen)",
+   "ReleaseDate": "1999-03-16T00:00:00+00:00"
+  },
+  "overview": "The Neo Geo Pocket Color (also stylized as NEOGEOPOCKET COLOR, often abbreviated NGPC), is a 16-bit color handheld video game console manufactured by SNK. It is a successor to SNK's monochrome Neo Geo Pocket handheld which debuted in 1998 in Japan, with the Color being fully backward compatible. The Neo Geo Pocket Color was released on March 16, 1999 in Japan, August 6, 1999 in North America, and on October 1, 1999 in Europe, entering markets all dominated by Nintendo.  After a good sales start in both the U.S. and Japan with 14 launch titles (a record at the time) subsequent low retail support in the U.S., lack of communication with third-party developers by SNK's American management, the craze about Nintendo's Pokémon franchise, anticipation of the 32-bit Game Boy Advance, as well as strong competition from Bandai's WonderSwan in Japan, led to a sales decline in both regions.  Meanwhile, SNK had been in financial trouble for at least a year; the company soon collapsed, and was purchased by American pachinko manufacturer Aruze in January 2000. However, Aruze didn't support SNK's video game business enough, leading to SNK's original founder and several other employees to leave and form a new company, BrezzaSoft. Eventually on June 13, 2000, Aruze decided to quit the North American and European markets, marking the end of SNK's worldwide operations and the discontinuation of Neo Geo hardware and software there. The Neo Geo Pocket Color (and other SNK/Neo Geo products) did however, last until 2001 in Japan. It was SNK's last video game console, as the company went bankrupt on October 22, 2001.  Despite its failure the Neo Geo Pocket Color has been regarded as an influential system. Many highly acclaimed games were released for the system, such as SNK vs. Capcom: The Match of the Millennium, King of Fighters R-2, and other quality arcade titles derived from SNK's MVS and AES. It also featured an arcade-style microswitched 'clicky stick' joystick, which was praised for its accuracy and being well-suited for fighting games. The system's display and 40-hour battery life were also well received.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/22-snk-neo-geo-pocket-color",
+  "file": "assets/platforms/lbp-22.webp",
+  "imageSource": "https://cdn.shopify.com/s/files/1/0318/2649/collections/NeoGeo-Pocket-Color_726e90f4-cb9e-4f90-a14d-99c279e0be58.jpg?v=1536831649",
+  "imagePage": "https://solarisjapan.com/collections/neo-geo-pocket"
+ },
+ {
+  "id": "lbp-23",
+  "title": "SNK Neo Geo AES",
+  "aliases": [
+   "Neo Geo Advanced Entertainment System",
+   "SNK Neo-Geo MVS",
+   "AES",
+   "Neo Geo AES",
+   "NeoGeo Advanced Entertainment System",
+   "NeoGeo",
+   "Advanced Entertainment System",
+   "Multi Video System",
+   "NeoGeo MVS",
+   "NeoGeo AES",
+   "Neo Geo",
+   "SNK NeoGeo",
+   "NeoGeo Multi Video System",
+   "Neo Geo MVS",
+   "MVS",
+   "SNK Neo-Geo AES",
+   "Neo Geo Multi Video System"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "SNK",
+   "Developer": "SNK",
+   "Cpu": "Motorola 68000 @ 12 MHz, Zilog Z80 @ 4 MHz",
+   "Memory": "64 KB main + 2 KB sound and 68 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "320x224",
+   "ReleaseDate": "1990-01-31T00:00:00+00:00"
+  },
+  "overview": "The Advanced Entertainment System (AES), originally known just as the Neo Geo, is the first video game console in the family. The hardware features comparatively colorful 2D graphics. The hardware was in part designed by Alpha Denshi (later ADK).  Initially, the home system was only available for rent to commercial establishments, such as hotel chains, bars and restaurants, and other venues. When customer response indicated that some gamers were willing to buy a US$650 console, SNK expanded sales and marketing into the home console market. The Neo Geo console was officially launched on 31 January 1990 in Osaka, Japan. The AES is identical to its arcade counterpart, the MVS, so arcade games released for the home market are nearly identical conversions.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/23-snk-neo-geo-aes",
+  "file": "assets/platforms/lbp-23.webp",
+  "imageSource": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/q80AAOSwR61nwBd-/%24_57.JPG?set_id=880000500F",
+  "imagePage": "https://www.ebay.com/itm/315370000121"
+ },
+ {
+  "id": "lbp-24",
+  "title": "Nintendo 3DS",
+  "aliases": [
+   "3DS"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo, Foxconn",
+   "Developer": "Nintendo RED",
+   "Cpu": "ARM11MPcore @ 268 MHz, ARM946E-S @ 134 MHz",
+   "Memory": "128 MB FCRAM, 6 MB VRAM",
+   "Media": "3DS & DS Game Cards, SD/SDHC, Digital",
+   "Display": "Top 400x240 per eye, Bottom (touch) 320x240",
+   "ReleaseDate": "2011-02-26T00:00:00+00:00"
+  },
+  "overview": "The Nintendo 3DS, abbreviated to 3DS, is a portable game console produced by Nintendo. It is capable of displaying stereoscopic 3D effects without the use of 3D glasses or additional accessories. Nintendo announced the device in March 2010 and officially unveiled it at E3 2010 on June 15, 2010. The console succeeds the Nintendo DS, featuring backward compatibility with older Nintendo DS and Nintendo DSi video games.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/24-nintendo-3ds",
+  "file": "assets/platforms/lbp-24.webp",
+  "imageSource": "https://www.nintendo.co.jp/hardware/3dsseries/img/series_06-img.jpg",
+  "imagePage": "https://www.nintendo.co.jp/hardware/3dsseries/index.html"
+ },
+ {
+  "id": "lbp-25",
+  "title": "Nintendo 64",
+  "aliases": [
+   "N64",
+   "Nintendo N64"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo, Foxconn",
+   "Developer": "Nintendo IRD",
+   "Cpu": "64-bit NEC VR4300",
+   "Memory": "4 MB RDRAM expandable to 8 MB",
+   "Media": "ROM Cartridge, Magnetic disc R/W (with 64DD)",
+   "Display": "Up to 480i (576i PAL region), also widescreen",
+   "ReleaseDate": "1996-06-23T00:00:00+00:00"
+  },
+  "overview": "Named for its 64-bit central processing unit, it was released in June 1996 in Japan, September 1996 in North America, March 1997 in Europe and Australia, September 1997 in France and December 1997 in Brazil.\n\nAs part of the fifth generation of gaming, the N64 competed primarily with the PlayStation and the Sega Saturn. The Nintendo 64 was launched with three games: Super Mario 64 and Pilotwings 64, released worldwide; and Saikyo Habu Shogi, released only in Japan.\n\nWhile the N64 was succeeded by Nintendo's MiniDVD-based GameCube in November 2001, N64 consoles remained available until the system was retired in late 2003.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/25-nintendo-64",
+  "file": "assets/platforms/lbp-25.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/50289ed4-0106-4e41-8dcd-874c200ed520.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-27",
+  "title": "Nintendo Entertainment System",
+  "aliases": [
+   "Nintendo NES",
+   "Nintendo Entertainment System (NES)",
+   "NES",
+   "Famicom",
+   "NES/Famicom",
+   "FC",
+   "Nintendo"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo Co., Ltd.",
+   "Developer": "Nintendo R&D2",
+   "Cpu": "8-bit Ricoh 2A03 @ 1.79 MHz (NTSC) or 8-bit Ricoh 2A07 @ 1.66 MHz (PAL)",
+   "Memory": "2 KB RAM, 2 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "NTSC: 256x224p / PAL: 256x240p",
+   "ReleaseDate": "1983-07-15T00:00:00+00:00"
+  },
+  "overview": "The Nintendo Entertainment System is an 8-bit video game console that was released by Nintendo in North America during 1985, in Europe during 1986 and Australia in 1987. In most of Asia, including Japan (where it was first launched in 1983), China, Vietnam, Singapore, the Middle East and Hong Kong, it was released as the Family Computer, commonly shortened as either the romanized contraction Famicom, or abbreviated to FC. In South Korea, it was known as the Hyundai Comboy, and was distributed by Hynix which then was known as Hyundai Electronics.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/27-nintendo-entertainment-system",
+  "file": "assets/platforms/lbp-27.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/b1c55048-acf5-4993-a1ad-3bcceccfe83b.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-28",
+  "title": "Nintendo Game Boy",
+  "aliases": [
+   "GameBoy",
+   "Super GameBoy",
+   "Nintendo GB",
+   "Nintendo GameBoy",
+   "Game Boy",
+   "Nintendo Super Game Boy",
+   "GB",
+   "Super Game Boy",
+   "NGB",
+   "Nintendo Super Gameboy"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "Sharp LR35902 @ 4.19 MHz",
+   "Memory": "8 KB SRAM and 8 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "160x144",
+   "ReleaseDate": "1989-04-21T00:00:00+00:00"
+  },
+  "overview": "The Game Boy is an 8-bit handheld video game console developed and manufactured by Nintendo. It was released in Japan on April 21, 1989, in North America in August 1989, and in Europe in 1990. In Southern Asia, it is known as the \"Tata Game Boy\" It is the first handheld console in the Game Boy line. It was created by Gunpei Yokoi and Nintendo's Research and Development — the same staff who had designed the Game & Watch series as well as several popular games for the NES.  The Game Boy was Nintendo's second handheld system following the Game & Watch series introduced in 1980, and it combined features from both the Nintendo Entertainment System and Game and Watch. It was also the first handheld game to use video game cartridges since Milton Bradley's Microvision handheld console. It was originally bundled with the puzzle game Tetris.  Despite many other, technologically superior handheld consoles introduced during its lifetime, the Game Boy was a tremendous success. The Game Boy and Game Boy Color combined have sold 118.69 million units worldwide. Upon its release in the United States, it sold its entire shipment of one million units within weeks.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/28-nintendo-game-boy",
+  "file": "assets/platforms/lbp-28.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/64fe5ad8-11e3-4a9e-830a-e4ae9135b5b0.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-29",
+  "title": "Nintendo Game Boy Advance",
+  "aliases": [
+   "Nintendo GameBoy Advance",
+   "Game Boy Advance",
+   "Nintendo GBA",
+   "GameBoy Advance",
+   "GBA"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "ARM7TDMI @16.78 MHz and Sharp LR35902 @ 4.19 MHz",
+   "Memory": "32 KB + 96 KB VRAM (CPU), 256 KB DRAM (ex CPU)",
+   "Media": "ROM cartridge",
+   "Display": "240x160",
+   "ReleaseDate": "2001-06-11T00:00:00+00:00"
+  },
+  "overview": "The Game Boy Advance (abbreviated as GBA) is a 32-bit handheld video game console developed, manufactured and marketed by Nintendo as the successor to the Game Boy Color. It was released in Japan on March 21, 2001, in North America on June 11, 2001, in Australia and Europe on June 22, 2001, and in mainland China on June 8, 2004 (iQue Player). Nintendo's competitors in the handheld market at the time were the Neo Geo Pocket Color, WonderSwan, GP32, Tapwave Zodiac, and the N-Gage. Despite the competitors' best efforts, Nintendo maintained a majority market share with the Game Boy Advance.  As of June 30, 2010, the Game Boy Advance series has sold 81.51 million units worldwide. Its successor, the Nintendo DS, was released in November 2004 and is also compatible with Game Boy Advance software.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/29-nintendo-game-boy-advance",
+  "file": "assets/platforms/lbp-29.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/ce43a8f2-609b-4000-83ce-048cdaed8bd9.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-30",
+  "title": "Nintendo Game Boy Color",
+  "aliases": [
+   "Game Boy Color",
+   "Nintendo GBC",
+   "Nintendo GameBoy Color",
+   "GameBoy Color",
+   "GBC"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "Sharp LR35902 @ 8.38 MHz",
+   "Memory": "32 KB plus 16 KB VRAM",
+   "Media": "Cartridge",
+   "Display": "160x144",
+   "ReleaseDate": "1998-10-21T00:00:00+00:00"
+  },
+  "overview": "The Game Boy Color, (abbreviated as GBC) is a handheld game console manufactured by Nintendo, which was released on October 21, 1998 in Japan and was released in November of the same year in international markets. It is the successor of the Game Boy.  The Game Boy Color, as suggested by the name, features a color screen, but no backlight. It is slightly thicker and taller than the Game Boy Pocket, which is a redesigned Game Boy released in 1996. As with the original Game Boy, it has a custom 8-bit processor somewhat related to a Zilog Z80 central processing unit (CPU). The original name - with its American English spelling of \"color\" - remained unchanged even in markets where \"colour\" was the accepted English spelling.  The Game Boy Color's primary competitors were the much more advanced Neo Geo Pocket by SNK and the WonderSwan by Bandai (both released in Japan only), though the Game Boy Color outsold these by a wide margin. The Game Boy and Game Boy Color combined have sold 118.69 million units worldwide. It was discontinued in 2003, shortly after the release of the Game Boy Advance SP.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/30-nintendo-game-boy-color",
+  "file": "assets/platforms/lbp-30.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5d6e6b6b-75eb-4403-be41-fa7d63f3f93e.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-31",
+  "title": "Nintendo GameCube",
+  "aliases": [
+   "GCN",
+   "Game Cube",
+   "Nintendo Game Cube",
+   "NGC",
+   "GameCube"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo / Foxconn",
+   "Developer": "Nintendo",
+   "Cpu": "IBM PowerPC 750CXe \"Gekko\" @ 485 MHz",
+   "Memory": "24 MB RAM, 3 MB VRAM, 16 MB Audio RAM",
+   "Media": "miniDVD-ROM",
+   "Display": "240p, 480i, 480p",
+   "ReleaseDate": "2001-11-18T00:00:00+00:00"
+  },
+  "overview": "The Nintendo GameCube was the first Nintendo console to use optical discs as its primary storage medium. In contrast with the GameCube's contemporary competitors, Sony's PlayStation 2, Sega's Dreamcast and Microsoft's Xbox, the GameCube uses mini DVD-based discs instead of full-size DVDs. Partially as a result of this, it does not have the DVD-Video playback functionality of these systems, nor the audio CD playback ability of other consoles that use full-size optical discs.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/31-nintendo-gamecube",
+  "file": "assets/platforms/lbp-31.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/552c4d91-53dd-45ab-8ce1-003675726ddd.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-32",
+  "title": "Nintendo Virtual Boy",
+  "aliases": [
+   "Nintendo VirtualBoy",
+   "Virtual Boy",
+   "NVB",
+   "VirtualBoy"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "NEC V810 32-bit RISC",
+   "Memory": "1 MB DRAM and 512 KB P-SRAM",
+   "Media": "Cartridge",
+   "Display": "384x224",
+   "ReleaseDate": "1995-07-21T00:00:00+00:00"
+  },
+  "overview": "The Virtual Boy is a 32-bit table-top video game console developed and manufactured by Nintendo. Released in 1995, it was marketed as the first console capable of displaying stereoscopic 3D. The player uses the console in a manner similar to a head-mounted display, placing their head against the eyepiece to see a red monochrome display. The games use a parallax effect to create the illusion of depth. Sales failed to meet targets, and by early 1996, Nintendo ceased distribution and game development after shipping 1.26 million units and releasing 22 games.  Development of the Virtual Boy lasted four years, and began originally under the project name of VR32. Nintendo entered a licensing agreement to utilize a 3D LED eyepiece technology originally developed by U.S.-based company Reflection Technology. It also built a factory in China to be used exclusively for Virtual Boy manufacturing. Over the course of development, the console technology was down-scaled due to high costs and potential health concerns. Furthermore, an increasing amount of company resources were being re-allocated to Nintendo 64 development. Lead Nintendo game designer, Shigeru Miyamoto, had little involvement with the Virtual Boy software. The console was pushed to market in an unfinished state in 1995 to focus on Nintendo 64 development.  The Virtual Boy was panned by critics and was a commercial failure. Its failure has been cited as due to its high price, monochrome display, unimpressive 3D effect, lack of true portability, health concerns, and low quality games. Its negative reception was unaffected by continued price drops. 3D technology in video game consoles re-emerged in later years to more success, including in Nintendo's own 3DS handheld console. The Virtual Boy is Nintendo's second lowest-selling platform after the 64DD.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/32-nintendo-virtual-boy",
+  "file": "assets/platforms/lbp-32.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/52a5b218-5c23-4662-b601-03176a565673.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-63",
+  "title": "Tiger Game.com",
+  "aliases": [
+   "Game.com",
+   "Tiger Game com",
+   "TGame com"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Tiger Electronics",
+   "Developer": "Tiger Electronics",
+   "Cpu": "Sharp SM8521 @ 5.5 MHz",
+   "Memory": "1 MB RAM",
+   "Media": "ROM cartridge",
+   "Display": "200x160 4 shade grayscale",
+   "ReleaseDate": "1997-09-01T00:00:00+00:00"
+  },
+  "overview": "The Game.com is a fifth-generation handheld game console released by Tiger Electronics in August 1997. A smaller version, the Game.com Pocket Pro, was released in mid-1999. The first version of the Game.com can be connected to a 14.4 kbit/s modem for Internet connectivity, hence its name referencing the top level domain .com. It was the first video game console to include a touchscreen and the first handheld console to include Internet connectivity. The Game.com sold less than 300,000 units and was discontinued in 2000 because of poor sales. While the Game.com was a commercial failure, similar features were later used with great success by Nintendo in their DS handheld console. The Game.com was the first to include basic PDA-functions, the first to allow two game carts to be inserted at once, and the first handheld to allow internet access.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/63-tiger-gamecom",
+  "file": "assets/platforms/lbp-63.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tiger-Game-Com-FL.jpg/330px-Tiger-Game-Com-FL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-33",
+  "title": "Nintendo Wii",
+  "aliases": [
+   "Wii"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Foxconn",
+   "Developer": "Nintendo",
+   "Cpu": "IBM PowerPC 750CL \"Broadway\" @ 729 MHz",
+   "Memory": "64 MB RAM, 24 MB VRAM",
+   "Media": "DVD-ROM, Download",
+   "Display": "480i, 480p",
+   "ReleaseDate": "2006-12-02T00:00:00+00:00"
+  },
+  "overview": "The Wii is a home video game console released by Nintendo on November 19, 2006. As a seventh-generation console, the Wii competes with Microsoft's Xbox 360 and Sony's PlayStation 3. Nintendo states that its console targets a broader demographic than that of the two others. As of the first quarter of 2012, the Wii leads its generation over PlayStation 3 and Xbox 360 in worldwide sales, with more than 101 million units sold; in December 2009, the console broke the sales record for a single month in the United States. The Wii introduced the Wii Remote controller, which can be used as a handheld pointing device and which detects movement in three dimensions. Another notable feature of the console is the now-defunct WiiConnect24, which enabled it to receive messages and updates over the Internet while in standby mode. Like other seventh-generation consoles, it features a game download service, called \"Virtual Console\", which features emulated games from past systems. It succeeded the Nintendo GameCube, and early models are fully backwards-compatible with all GameCube games and most accessories. Nintendo first spoke of the console at the 2004 E3 press conference and later unveiled it at the 2005 E3. Nintendo CEO Satoru Iwata revealed a prototype of the controller at the September 2005 Tokyo Game Show. At E3 2006, the console won the first of several awards. By December 8, 2006, it had completed its launch in the four key markets. In late 2011, Nintendo released a reconfigured model, the \"Wii Family Edition\", which lacks Nintendo GameCube compatibility; this model was not released in Japan. The Wii Mini, Nintendo's first major console redesign since the compact SNES, succeeded the standard Wii model and was released first in Canada on December 7, 2012. The Wii Mini can only play Wii optical discs, as it omits GameCube compatibility and all networking capabilities. The Wii's successor, the Wii U, was released on November 18, 2012. On October 20, 2013, Nintendo confirmed it had discontinued production of the Wii in Japan and Europe, although the Wii Mini is still in production and available in Europe.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/33-nintendo-wii",
+  "file": "assets/platforms/lbp-33.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/6e5f4b7f-423f-42ce-9d2e-b7ca51fc0243.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-34",
+  "title": "Nintendo Wii U",
+  "aliases": [
+   "WiiU",
+   "Wii U"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo, Foxconn, Mitsumi",
+   "Developer": "Nintendo",
+   "Cpu": "IBM PowerPC 750CL \"Espresso\" @ 1.24 GHz",
+   "Memory": "2 GB DDR3",
+   "Media": "Wii U Optical Disc (25 GB), Wii Optical Disc (4.7 GB/8.54 GB)",
+   "Display": "480p, 720p, 1080i, 1080p",
+   "ReleaseDate": "2012-11-18T00:00:00+00:00"
+  },
+  "overview": "The Nintendo Wii U is an eighth generation (2012–present) home video game console developed and distributed by Nintendo. It was released on November 18, 2012 in North America at a retail price of $299. The console was later released in Europe (2012), Japan (2012), South America (2012), and Australia (2012). The Wii U was much like its predecessor the Wii, but with the added GamePad, which allowed games to be played on its screen instead of the TV, or was utilized for interesting multi-player game mechanics in some games. The console was discontinued in January 2017.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/34-nintendo-wii-u",
+  "file": "assets/platforms/lbp-34.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/9c655550-0086-4d45-bcbe-fa0e5285afa4.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-35",
+  "title": "Ouya",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Ouya, Inc.",
+   "Developer": "Ouya, Inc.",
+   "Cpu": "1.7 GHz Quad-Core ARM Cortex-A9",
+   "Memory": "1 GiB DDR3 SDRAM",
+   "Display": "HDMI 1080p, 720p",
+   "ReleaseDate": "2012-12-28T00:00:00+00:00"
+  },
+  "overview": "The Ouya, stylized OUYA, is a microconsole running its own version of the Android operating system, developed by Ouya Inc. Julie Uhrman founded the project in 2012. She brought in designer Yves Béhar to collaborate on the design of the project, and Muffi Al-Ghadiali as product manager to put together the engineering team. Development was funded via Kickstarter, raising $8.5 million and becoming the website's fifth-highest earning project in its history.\n\nUnits started to ship to Kickstarter backers on March 28, 2013. The console was released to the general public on June 25, 2013, and features an exclusive Ouya store for applications and games designed specifically for the Ouya platform, of which the majority are casual games targeted at or used by a mass audience of casual gamers. Out of the box, Ouya supports media apps such as TwitchTV and XBMC media player. It runs a modified version of Android 4.1 Jelly Bean, and is open to rooting without voiding the warranty (developer models ordered during the Kickstarter campaign for $699 or $1,337 come pre-rooted). The console's hardware design allows it to be easily opened up, requiring only a standard screwdriver for easy modding and possible hardware addons.\n\nAll systems can be used as development kits, allowing any Ouya owner to also be a developer, without the need for licensing fees. All games were initially required to have some kind of free-to-play aspect, whether that be completely free, has a free trial, or has purchasable upgrades, levels, or other in-game items. This requirement has since been removed. The Ouya was released during the eighth generation of video game consoles, competing against the PlayStation 4, Xbox One, and Wii U.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/35-ouya",
+  "file": "assets/platforms/lbp-35.webp",
+  "imageSource": "https://www.slashgear.com/img/gallery/10-iconic-discontinued-gadgets-from-the-2010s-and-why-we-miss-them/ouya-game-console-1749792184.jpg",
+  "imagePage": "https://www.slashgear.com/1885182/discontinued-tech-gadgets-2010s-why-we-miss/"
+ },
+ {
+  "id": "lbp-37",
+  "title": "Philips CD-i",
+  "aliases": [
+   "CD-i",
+   "Philips CD-i (Compact Disc Interactive)",
+   "Compact Disc Interactive",
+   "Philips Compact Disc Interactive",
+   "Philips"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Philips",
+   "Developer": "Philips",
+   "Cpu": "Philips SCC68070",
+   "Memory": "1 MB main RAM",
+   "Media": "CD-ROM",
+   "Display": "384x280 (min), 768x560 (max)",
+   "ReleaseDate": "1991-12-03T00:00:00+00:00"
+  },
+  "overview": "The Philips CD-i (Compact Disc Interactive) is an interactive multimedia CD player developed and marketed by Royal Philips Electronics N.V. This category of device was created to provide more functionality than an audio CD player or game console, but at a lower price than a personal computer with CD-ROM drive at the time. The cost savings were due to the lack of a hard drive, floppy drive, keyboard, mouse, monitor (a standard television was used), and less operating system software. In addition to games, educational and multimedia reference titles were produced, such as interactive encyclopedias, museum tours, etc. before public Internet access was widespread. Competitors included the Tandy VIS and Commodore CDTV.\n\nSeen as a game console, the CD-i format proved to be a commercial failure. The company lost nearly one billion dollars on the entire project. The failure of the CD-i caused Philips to leave the video game industry after it was discontinued.\n\nThe CD-i is also one of the earliest consoles to implement internet features, including subscriptions, web browsing, downloading, e-mail, and online play. This was facilitated by the use of an additional hardware modem that Philips released in 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/37-philips-cd-i",
+  "file": "assets/platforms/lbp-37.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a0/CDIlogo.svg/330px-CDIlogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-38",
+  "title": "Sega 32X",
+  "aliases": [
+   "32X"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Two Hitachi SH2 32-bit RISC processors with a clock speed of 23 MHz",
+   "Memory": "256 Kilobytes of random-access memory (RAM)",
+   "Media": "Cartridges",
+   "Display": "Input/output is supplied to a television set via a provided A/V cable that supplies composite video and stereo audio, or through an RF modulator",
+   "ReleaseDate": "1994-06-01T00:00:00+00:00"
+  },
+  "overview": "The Sega 32X is an add-on for the Sega Genesis video game console. Codenamed \"Project Mars\", the 32X was designed to expand the power of the Genesis and serve as a transitional console into the 32-bit era until the release of the Sega Saturn. Independent of the Genesis, the 32X uses its own ROM cartridges and has its own library of games. The add-on was distributed under the name Super 32X (????32X?) in Japan, Sega Genesis 32X in North America, Sega Mega Drive 32X in the PAL region, and Sega Mega 32X in Brazil.\n\nUnveiled by Sega at June 1994's Consumer Electronics Show, the 32X was presented as a low-cost option for consumers looking to play 32-bit games. Developed in response to the Atari Jaguar and concerns that the Saturn would not make it to market by the end of 1994, the product was first conceived as an entirely new console. At the suggestion of Sega of America executive Joe Miller and his team, the console was converted into an add-on to the existing Genesis and made more powerful. The final design contained two 32-bit central processing unit chips and a 3D graphics processor. To bring the new add-on to market by its scheduled release date of November 1994, development of the new system and its games were rushed. The console failed to attract third-party video game developers and consumers because of the announcement of the Sega Saturn's simultaneous release in Japan. Sega's efforts to rush the 32X to market cut into available time for game development, resulting in a weak library of forty titles that could not fully utilize the add-on's hardware, including Genesis ports. By the end of 1994, the 32X had sold 665,000 units. After price reductions in 1995, it was discontinued in 1996 as Sega turned its focus to the Saturn.\n\nThe 32X is considered a commercial failure. Reception after the add-on's unveiling and launch was positive, highlighting the low price of the system and power expansion to the Genesis. Later reviews, both contemporary and retrospective, for the 32X have been mostly negative because of its shallow game library, poor market timing and the resulting market fragmentation for the Genesis.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/38-sega-32x",
+  "file": "assets/platforms/lbp-38.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sega-Genesis-Model2-32X.jpg/330px-Sega-Genesis-Model2-32X.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-39",
+  "title": "Sega CD",
+  "aliases": [
+   "CD"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "MC68000 @ 12.5 MHz",
+   "Memory": "856 KB",
+   "Media": "CD-ROM, CD+G",
+   "Display": "320 x 224",
+   "ReleaseDate": "1991-12-12T00:00:00+00:00"
+  },
+  "overview": "The Sega CD, released as the Mega-CD in most regions outside North America, is a CD-ROM accessory for the Sega Genesis video game console designed and produced by Sega as part of the fourth generation of video game consoles. The add-on was released on December 12, 1991 in Japan, October 15, 1992 in North America, and 1993 in Europe. The Sega CD lets the user play CD-based games and adds extra hardware functionality, such as a faster central processing unit and graphic enhancements. It can also play audio CDs and CD+G discs.Seeking to create an add-on device for the Genesis, Sega developed the unit to read compact discs as its storage medium. The main benefit of CD technology was greater storage capacity, which allowed for games to be nearly 320 times larger than their Genesis cartridge counterparts. This benefit manifested in the form of full motion video (FMV) games like the controversial Night Trap, which became a focus of the 1993 Congressional hearings on issues of video game violence and ratings. Sega of Japan partnered with JVC to design the add-on and refused to consult with Sega of America until the project was completed. Sega of America assembled parts from various \"dummy\" units to obtain a working prototype. While the add-on became known for several well-received games such as Sonic the Hedgehog CD and Lunar: Eternal Blue, its game library contained a large number of Genesis ports and FMV titles. The Sega CD was redesigned a number of times, including once by Sega and several times by licensed third-party developers.By the end of 1994, the add-on had sold approximately 2.7 million units worldwide, compared to 29 million units for the Genesis sold by that time. In 1995, Sega began shifting its focus towards its new console, the Sega Saturn, over the Genesis and Sega CD. The Sega CD was officially discontinued in 1996. Retrospective reception to the add-on is mixed, praising the Sega CD for its individual offerings and additions to the Genesis' functions, but offering criticism to the game library for its depth issues, high price of the unit, and how the add-on was supported by Sega.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/39-sega-cd",
+  "file": "assets/platforms/lbp-39.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sega-CD-Model1-Set.jpg/330px-Sega-CD-Model1-Set.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-40",
+  "title": "Sega Dreamcast",
+  "aliases": [
+   "Dreamcast"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Hitachi SH-4 @ 200 MHz",
+   "Memory": "16 MB main RAM, 8 MB video RAM",
+   "Media": "1.2 GB GD-ROM",
+   "Display": "Up to 640x480",
+   "ReleaseDate": "1998-11-27T00:00:00+00:00"
+  },
+  "overview": "Dreamcast is the fifth and last tabletop video game console produced by Sega. Belonging to the sixth generation of video game consoles, it is the direct successor to Sega Saturn and competed with Sony's PlayStation 2. It was released on November 27, 1998 in Japan, September 9, 1999 in North America, October 14, 1999 in Europe and November 30, 1999 in Oceania.\n\nDesigned with a cost-cutting policy, the hardware used a 32-bit CPU with Hitachi SH-4 processor, a 128-bit NEC PowerVR2 graphics processor and GD-ROM reader, a special optical disc format. The console had an operating system based on Microsoft's Windows CE, and was the first on the market to have an integrated modem for Internet browsing and online gaming. The Visual Memory Unit (VMU) memory card incorporated an LCD screen and could be used as a portable mini-console in some games.\n\nThe Dreamcast's life cycle was marked by Sega's financial crisis and the loss of market share it had experienced to PlayStation. After a discreet start in the Japanese market, the company reduced the launch price to improve results in North America and Europe. The announcement of PlayStation 2 in March 1999 led to stagnant sales and the loss of support from numerous third-party developers. After a change in management, Sega announced the cessation of Dreamcast production as of March 31, 2001 and its restructuring to become an independent developer. A total of 9.13 million consoles were sold worldwide.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/40-sega-dreamcast",
+  "file": "assets/platforms/lbp-40.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Dreamcast_logo_Japan.svg/330px-Dreamcast_logo_Japan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-41",
+  "title": "Sega Game Gear",
+  "aliases": [
+   "Game Gear",
+   "GameGear"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Zilog Z80 @ 3.58 MHz",
+   "Memory": "8 KB RAM, 16 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "160x144",
+   "ReleaseDate": "1990-10-06T00:00:00+00:00"
+  },
+  "overview": "The Game Gear is a handheld video game console created by Sega in response to Nintendo's Game Boy. It is the third portable console with color screen in history, after the Atari Lynx and the Turbo Express.\nThe project began in 1989 under the name “Project Mercury” and was launched in Japan on October 6, 1990. In America and Europe it was released in 1991 and in Australia in 1992. Support for this system was dropped in early 1997.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/41-sega-game-gear",
+  "file": "assets/platforms/lbp-41.webp",
+  "imageSource": "https://assets.pawnamerica.com/ProductImages/40199002954/8e77da7b-bb0b-434f-98bf-9a340b661aea.jpg",
+  "imagePage": "https://www.pawnamerica.com/Product/SEGA_Game_Gear_2110G_Portable_Handheld_Video_Game_System_2954_40199002954"
+ },
+ {
+  "id": "lbp-42",
+  "title": "Sega Genesis",
+  "aliases": [
+   "Sega Mega Drive",
+   "MegaDrive",
+   "Mega Drive",
+   "Sega MegaDrive",
+   "Genesis/Mega Drive",
+   "Genesis"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega Enterprises",
+   "Developer": "Sega Enterprises",
+   "Cpu": "Motorola 68000, Zilog Z80 co-processor",
+   "Memory": "64 KB main RAM and 64 KB video RAM",
+   "Media": "ROM cartridge",
+   "Display": "256x224, 256x448, 320x224, 320x448",
+   "ReleaseDate": "1989-08-14T00:00:00+00:00"
+  },
+  "overview": "The Sega Genesis, known as the Mega Drive in most regions outside North America, is a 16-bit home video game console which was developed and sold by Sega Enterprises, Ltd. The Genesis was Sega's third console and the successor to the Master System. Sega first released the console as the Mega Drive in Japan in 1988, followed by a North American debut under the Genesis moniker in 1989. In 1990, the console was distributed as the Mega Drive by Virgin Mastertronic in Europe, by Ozisoft in Australasia, and by Tec Toy in Brazil. In South Korea, the systems were distributed by Samsung and were known as the Super Gam*Boy, and later the Super Aladdin Boy.\n\nThe main microprocessor of the Genesis is a 16/32-bit Motorola 68000 CPU clocked at 7.6 MHz. The console also includes a Zilog Z80 sub-processor, which was mainly used to control the sound hardware and also provides backwards compatibility with the Master System.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/42-sega-genesis",
+  "file": "assets/platforms/lbp-42.webp",
+  "imageSource": "https://www.gamersgoretro.com/cdn/shop/files/bb6b25047368bc1d797df1f7ef8626a50898549a_1775607689_model1fronttop.webp?v=1775607695&width=1946",
+  "imagePage": "https://www.gamersgoretro.com/products/sega-genesis-console-system-gen-model-1-scratch-scuff-condition"
+ },
+ {
+  "id": "lbp-43",
+  "title": "Sega Master System",
+  "aliases": [
+   "SMS",
+   "Master System"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "SEGA Enterprises Ltd.",
+   "Developer": "SEGA Enterprises Ltd.",
+   "Cpu": "8-bit NEC uPD780C @ 3.58 MHz",
+   "Memory": "8 KB RAM, 16 KB video RAM",
+   "Media": "ROM cartridge, Sega My Card",
+   "Display": "256x224 (NTSC) or 256x240 (PAL)",
+   "ReleaseDate": "1986-09-01T00:00:00+00:00"
+  },
+  "overview": "The Master System (abbreviated to SMS) is a third-generation video game console that was manufactured and released by Sega in 1985 in Japan (as the Sega Mark III), 1986 in North America and 1987 in Europe. The original SMS could play both cartridges and the credit card-sized \"Sega Cards,\" which retailed for cheaper prices than cartridges but had less code. The SMS also featured accessories such as a light gun and 3D glasses which were designed to work with a range of specially coded games. The Master System was released as a direct competitor to the Nintendo Entertainment System in the third videogame generation The SMS was technically superior to the NES, which predated its release significantly, but failed to overturn Nintendo's significant market share advantage in Japan and North America.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/43-sega-master-system",
+  "file": "assets/platforms/lbp-43.webp",
+  "imageSource": "https://cdn.awsli.com.br/2500x2500/17/17021/produto/2257862/photoroom-20251007_171152_8-9zaz9h9fwt.jpg",
+  "imagePage": "https://www.sebodosgames.com/sega-master-system-tectoy"
+ },
+ {
+  "id": "lbp-45",
+  "title": "Sega Saturn",
+  "aliases": [
+   "Saturn"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega, Victor, Samsung, Hitachi",
+   "Developer": "Sega",
+   "Cpu": "2x Hitachi SH-2 @ 28.64 MHz",
+   "Memory": "2 MB RAM, 1,5 MB VRAM",
+   "Media": "CD-ROM",
+   "Display": "320x224, 640x224, 720x576",
+   "ReleaseDate": "1994-11-22T00:00:00+00:00"
+  },
+  "overview": "The Sega Saturn is a 32-bit fifth-generation video game console that was first released by Sega on November 22, 1994 in Japan, May 11, 1995 in North America, and July 8, 1995 in Europe. The system was discontinued in North America and Europe in 1998, and in 2000 in Japan. While it was popular in Japan, the Saturn failed to gain a similar market share in North America and Europe against its main competitors: Sony's PlayStation and the Nintendo 64.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/45-sega-saturn",
+  "file": "assets/platforms/lbp-45.webp",
+  "imageSource": "https://ocremix.org/img-size/500/files/images/systems/sat-221.png",
+  "imagePage": "https://ocremix.org/system/sat"
+ },
+ {
+  "id": "lbp-47",
+  "title": "Sony Playstation",
+  "aliases": [
+   "Sony PS1",
+   "PS",
+   "Playstation",
+   "Sony PSX",
+   "PS1",
+   "Play Station",
+   "Sony PS",
+   "Sony Play Station",
+   "PSX"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sony Computer Entertainment",
+   "Developer": "Sony Computer Entertainment",
+   "Cpu": "LSI MIPS I R3000A @ 33.86 MHz",
+   "Memory": "2 MB RAM, 1 MB video RAM",
+   "Media": "CD-ROM",
+   "Display": "256x224 to 640x480",
+   "ReleaseDate": "1994-12-03T00:00:00+00:00"
+  },
+  "overview": "The Sony PlayStation, or PS for short, is a fifth generation (1993–2005) home video game console developed and distributed by Sony Interactive Entertainment. It was released on December 3, 1994 in Japan at a retail price of ¥37,000. The console was later released in North America (1995), Europe (1995), Australia (1995), and Korea (1996). The PlayStation was known for standardizing disc based games over cartridges, as well as controllers with two analog sticks and vibration feedback.  The console was discontinued on March 23, 2006.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/47-sony-playstation",
+  "file": "assets/platforms/lbp-47.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/IOUAAeSwfJZpsKY-/s-l960.jpg",
+  "imagePage": "https://www.ebay.com/itm/147196589088"
+ },
+ {
+  "id": "lbp-48",
+  "title": "Sony Playstation 2",
+  "aliases": [
+   "Play Station 2",
+   "Sony Play Station 2",
+   "Playstation 2",
+   "PS2"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sony",
+   "Developer": "Sony",
+   "Cpu": "MIPS IV 5900 \"Emotion Engine\" @ 295 MHz",
+   "Memory": "32 MG RDRAM and 4 MB video DRAM",
+   "Media": "CD-ROM, DVD-ROM",
+   "Display": "256x224 up to 1280x1024",
+   "ReleaseDate": "2000-03-04T00:00:00+00:00"
+  },
+  "overview": "The Sony PlayStation 2, or PS2 for short, is a sixth generation (1998–2013) home video game console developed and distributed by Sony Interactive Entertainment. It was released on March 4, 2000 in Japan at a retail price of ¥45,000. The console was later released in North America (2000), Europe (2000), and Australia (2000). The PlayStation 2 was the first PlayStation console to offer backwards compatibility for its predecessor's DualShock controller, as well as for its games. The console was discontinued on January 4, 2013.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/48-sony-playstation-2",
+  "file": "assets/platforms/lbp-48.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/UWMAAeSwy3JpeAQi/s-l1200.jpg",
+  "imagePage": "https://www.ebay.ca/itm/376356603313"
+ },
+ {
+  "id": "lbp-49",
+  "title": "Sony Playstation 3",
+  "aliases": [
+   "Playstation 3",
+   "PS3",
+   "Sony Play Station 3",
+   "Play Station 3"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sony EMCS, Foxconn, ASUSTeK",
+   "Developer": "SCEI",
+   "Cpu": "IBM PowerPC \"Cell/BE\" @ 3.2 GHz",
+   "Memory": "256 MB system and 256 MB video",
+   "Media": "Blu-Ray",
+   "Display": "480p, 720p, 1080i, 1080p",
+   "ReleaseDate": "2006-11-11T00:00:00+00:00"
+  },
+  "overview": "The Sony PlayStation 3, or PS3 for short, is a seventh generation (2005–2017) home video game console developed and distributed by Sony Interactive Entertainment. It was released on November 11, 2006 in Japan at a retail price of ¥59,800. The console was later released in North America (2006), Europe (2007), and Australia (2007). The PlayStation 3 was the first console to use Blu-ray Disc as its primary storage medium. The console was discontinued on May 29, 2017.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/49-sony-playstation-3",
+  "file": "assets/platforms/lbp-49.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/PS3_consoles_montage_HQ.png/330px-PS3_consoles_montage_HQ.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-50",
+  "title": "Sony Playstation 4",
+  "aliases": [
+   "Playstation 4",
+   "Play Station 4",
+   "Sony Play Station 4",
+   "PS4"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sony, Foxconn",
+   "Developer": "Sony",
+   "Cpu": "AMD Jaguar APU @ 1.6 GHz (PS4) / AMD Jaguar APU @ 2.13 GHz (PS4 Pro)",
+   "Memory": "8 GB GDDR5 (unified), 256 MB DDR3 RAM (for background tasks)",
+   "Media": "Blu-Ray",
+   "Display": "HDMI up to 4K",
+   "ReleaseDate": "2013-11-15T00:00:00+00:00"
+  },
+  "overview": "The Sony PlayStation 4, or PS4 for short, is an eighth generation (2012-present) home video game console developed and distributed by Sony Interactive Entertainment. It was released on November 15, 2013 in North America at a retail price of $399.99. The console was later released in Europe (2013), South America (2013), Australia (2013) and Japan (2014). The PlayStation 4 places an increased emphasis on social interaction and integration with other devices and services, including the ability to play games off-console on PlayStation Vita and other supported devices via Remote Play. As of this date, the console is still in production.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/50-sony-playstation-4",
+  "file": "assets/platforms/lbp-50.webp",
+  "imageSource": "https://content.rozetka.com.ua/goods/images/big/273063825.jpg",
+  "imagePage": "https://rozetka.com.ua/ua/345521230/p345521230/"
+ },
+ {
+  "id": "lbp-51",
+  "title": "Sony Playstation Vita",
+  "aliases": [
+   "Playstation Vita",
+   "PSVita",
+   "Vita",
+   "PS Vita"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Sony",
+   "Developer": "Sony",
+   "Cpu": "4 core ARM Cortex-A9 MPCore",
+   "Memory": "512 MB RAM, 128 MB VRAM",
+   "Media": "Cartridge",
+   "Display": "960x544",
+   "ReleaseDate": "2011-12-17T00:00:00+00:00"
+  },
+  "overview": "The PlayStation Vita is a handheld game console manufactured and marketed by Sony Computer Entertainment. It is the successor to the PlayStation Portable.\n\nThe handheld includes two analog sticks, a 5-inch (130 mm) OLED multi-touch capacitive touchscreen, and supports Bluetooth, Wi-Fi and optional 3G.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/51-sony-playstation-vita",
+  "file": "assets/platforms/lbp-51.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/nXEAAeSwJk9qIpTz/s-l960.jpg",
+  "imagePage": "https://www.ebay.com/itm/257547708642"
+ },
+ {
+  "id": "lbp-52",
+  "title": "Sony PSP",
+  "aliases": [
+   "PlayStation Portable",
+   "Sony Playstation Portable",
+   "PSP"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Sony",
+   "Developer": "Sony",
+   "Cpu": "MIPS32 4K \"Allegrex\" @ 333 MHz",
+   "Memory": "32 MB RAM (PSP-1000), 64 MB RAM (PSP-2000), 2 MB VRAM",
+   "Media": "UMD disc",
+   "Display": "480x272",
+   "ReleaseDate": "2004-12-12T00:00:00+00:00"
+  },
+  "overview": "The PlayStation Portable (PSP) is a handheld game console developed by Sony. Development of the handheld was announced during E3 2003, and it was unveiled on May 11, 2004, at a Sony press conference before E3 2004. The system was released in Japan on December 12, 2004, in North America on March 24, 2005, and in the PAL region on September 1, 2005. It primarily competed with the Nintendo DS, as part of the seventh generation of video games.  The PlayStation Portable became the most powerful portable system when launched, just after the Nintendo DS in 2004. It was the first real competitor to Nintendo's handheld domination, where many challengers, such as SNK's Neo Geo Pocket and Nokia's N-Gage, failed. Its GPU encompassed high-end graphics on a handheld, while its 4.3 inch viewing screen and multi-media capabilities, such as its video player and TV tuner, made the PlayStation Portable a major mobile entertainment device at the time. It also features connectivity with the PlayStation 3, other PSPs and the Internet. It is the only handheld console to use an optical disc format, Universal Media Disc (UMD), as its primary storage medium.  The original PSP model (PSP-1000) was replaced by a slimmer model with design changes (PSP-2000/\"Slim & Lite\") in 2007. Another remodeling followed in 2008, PSP-3000, which included a new screen and an inbuilt microphone. A complete redesign, PSP Go, came in 2009, followed by a budget model, PSP-E1000, in 2011. The PSP line was succeeded by the PlayStation Vita, released in December 2011 in Japan, and in February 2012 worldwide. The PlayStation Vita features backward compatibility with many PlayStation Portable games digitally released on the PlayStation Network, via PlayStation Store. Shipments of the PlayStation Portable ended throughout 2014 worldwide, having sold 80 million units in its 10-year lifetime.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/52-sony-psp",
+  "file": "assets/platforms/lbp-52.webp",
+  "imageSource": "https://elmir.ua/img/og-p-181005/0/0/elmir.jpg",
+  "imagePage": "https://elmir.ua/game_consoles/game_console_sony_psp_street_e1008_v_6_60_black.html?srsltid=AfmBOopeBg9PLjE4hrFKXnT3dItLgGbII4TgyLdHMR7A8dhur0HPf17e"
+ },
+ {
+  "id": "lbp-53",
+  "title": "Super Nintendo Entertainment System",
+  "aliases": [
+   "Comboy",
+   "Nintendo Super Famicom",
+   "Super Nintendo (SNES)",
+   "SFC",
+   "Nintendo SNES",
+   "Super Comboy",
+   "Super Nintendo",
+   "Super NES",
+   "Super Famicom",
+   "SNES",
+   "SNES/Super Famicom"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "Ricoh 5A22",
+   "Memory": "Main 128 KB DRAM, Video 64 KB SRAM",
+   "Media": "ROM cartridge",
+   "Display": "512x478 max",
+   "ReleaseDate": "1990-11-21T00:00:00+00:00"
+  },
+  "overview": "The Super Nintendo Entertainment System (also known as the Super NES, SNES or Super Nintendo, as well as the Super Famicom in Japan) is a 16-bit home video game console developed by Nintendo that was released in 1990 in Japan, 1991 in North America, 1992 in Europe and Australasia (Oceania), and 1993 in South America.In Japan, the system is called the Super Famicom, officially adopting the abbreviated name of its predecessor, the Family Computer, or SFC for short.In South Korea, it is known as the Super Comboy and was distributed by Hyundai Electronics.Although each version is essentially the same, several forms of regional lockout prevent the different versions from being compatible with one another.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/53-super-nintendo-entertainment-system",
+  "file": "assets/platforms/lbp-53.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/df24199a-4fae-45cc-8f1b-11c3458d0691.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-54",
+  "title": "NEC TurboGrafx-16",
+  "aliases": [
+   "NEC TurboGrafx 16",
+   "TurboGrafx 16 Entertainment SuperSystem",
+   "NEC PC Engine",
+   "TurboGrafx 16",
+   "PC Engine",
+   "NEC TurboGrafx",
+   "TurboGrafx",
+   "TESS",
+   "PC Engine/TurboGrafx-16",
+   "TurboGrafx-16 Entertainment SuperSystem"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "NEC Corporation, Hudson Soft",
+   "Developer": "NEC Corporation, Hudson Soft",
+   "Cpu": "8-bit Hudson HuC6280 @ 7.16 MHz",
+   "Memory": "8 KB RAM, 64 KB video RAM",
+   "Media": "HuCards (aka Turbo Chips)",
+   "Display": "256x224p, 352x224p, 512x224p, 256x240p, 352x240p, 512x240p, 256x448i, 352x448i, 512x448i, 256x480i, 352x480i, 512x480i",
+   "ReleaseDate": "1989-08-29T00:00:00+00:00"
+  },
+  "overview": "The PC Engine is a video game console that was first released in Japan by NEC and Hudson Soft on October 30, 1987. The system was released in the U.S. market in late August 1989 under the name TurboGrafx-16. It was originally competition for Nintendo's Family Computer console, but ended up competing with SEGA ' s SEGA Genesis / SEGA Mega Drive and later Nintendo's Super Nintendo Entertainment System.\nA PAL version based on the American redesign was also released in some European countries (including Spain) in 1990 under the name Turbografx (without the “16” in the American name and with the “G” of “Grafx” changed to lowercase), but it was very difficult to find the console as very few units were manufactured as European plans for a large-scale release were cancelled. France, on the other hand, received legally imported Japanese consoles.\nThe PC Engine was an 8-bit system with a 16-bit graphics chip, capable of displaying 512 colors on screen. It was discontinued in 1994.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/54-nec-turbografx-16",
+  "file": "assets/platforms/lbp-54.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/RccAAeSwZLZpxdha/s-l1200.jpg",
+  "imagePage": "https://www.ebay.com/p/103158023"
+ },
+ {
+  "id": "lbp-55",
+  "title": "WonderSwan",
+  "aliases": [
+   "Wonder Swan",
+   "Bandai WonderSwan"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Bandai Co., Ltd.",
+   "Developer": "Bandai Co., Ltd.",
+   "Cpu": "NEC V30MZ @ 3 MHz",
+   "Memory": "64 KB",
+   "Media": "Cartridge",
+   "Display": "224 x 144",
+   "ReleaseDate": "1999-03-04T00:00:00+00:00"
+  },
+  "overview": "The Bandai WonderSwan, usually just referred to as WonderSwan, is a fifth generation (1993-2005) handheld video game console developed and distributed by Bandai Co., Ltd. It was released on March 4, 1999 in Japan at a retail price of ¥4,800. The console was not released outside of Japan. The WonderSwan system had a low price point and long battery life which made it a formable competitor to Nintendo in Japan. The console was discontinued in Mid to late 2003.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/55-wonderswan",
+  "file": "assets/platforms/lbp-55.webp",
+  "imageSource": "https://www.video-games-museum.com/screenshots/WonderSwan/systembox_jp_1.jpg",
+  "imagePage": "https://www.video-games-museum.com/en/sys/36-wonderswan"
+ },
+ {
+  "id": "lbp-56",
+  "title": "WonderSwan Color",
+  "aliases": [
+   "Bandai WonderSwan Color",
+   "WonderSwan",
+   "Wonder Swan Color"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Bandai Co., Ltd.",
+   "Developer": "Bandai Co., Ltd.",
+   "Cpu": "NEC V30 MZ 3.072 MHz",
+   "Memory": "512 KB VRAM/WRAM shared",
+   "Media": "Cartridge",
+   "Display": "224 x 144",
+   "ReleaseDate": "2000-12-09T00:00:00+00:00"
+  },
+  "overview": "The Bandai WonderSwan Color, usually just referred to as WonderSwan Color, is a fifth generation (1993-2005) handheld video game console developed and distributed by Bandai Co., Ltd. It was released on December 9, 2000 in Japan at a retail price of ¥6,900. The console was not released outside of Japan. The WonderSwan Color was backwards compatible to the Wonderswan and still held a long lasting battery life. The console was discontinued in mid to late 2003.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/56-wonderswan-color",
+  "file": "assets/platforms/lbp-56.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/Q-8AAeSwF69pEC80/s-l1200.webp",
+  "imagePage": "https://www.ebay.ie/b/bn_7116365184"
+ },
+ {
+  "id": "lbp-57",
+  "title": "Magnavox Odyssey 2",
+  "aliases": [
+   "Odyssey²",
+   "Magnavox Odyssey ²",
+   "Odyssey ²",
+   "Odyssey 2",
+   "Magnavox Odyssey²"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Magnavox / Philips",
+   "Developer": "Magnavox / Philips",
+   "Cpu": "Intel 8048 @ 1.79 MHz",
+   "Memory": "64 bytes RAM, 128 bytes VRAM",
+   "Media": "ROM cartridge",
+   "Display": "160x200",
+   "ReleaseDate": "1978-12-01T00:00:00+00:00"
+  },
+  "overview": "The Magnavox Odyssey 2 is a second generation (1976–1992) home video game console developed and distributed by Magnavox. It was released in February 1979 in North America at a retail price of $179. The console was also released in Europe (1979), and later South America (1983), and Japan (1982). The Odyssey 2 included a full alphanumeric membrane keyboard, which was to be used for educational games, selecting options, or programming. The console was discontinued on March 20, 1984.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/57-magnavox-odyssey-2",
+  "file": "assets/platforms/lbp-57.webp",
+  "imageSource": "https://u-mercari-images.mercdn.net/photos/m65960454216_2.jpg",
+  "imagePage": "https://cardiomed-alster.de/products/magnavox-odyssey-2-console-w-5-games-2-controllers-no-input-partsrepair/27026491/"
+ },
+ {
+  "id": "lbp-58",
+  "title": "Fairchild Channel F",
+  "aliases": [
+   "Video Entertainment System",
+   "VES",
+   "Channel F"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Fairchild Semiconductor",
+   "Developer": "Fairchild Semiconductor",
+   "Cpu": "Fairchild F8 (2-chip cpu)",
+   "Memory": "64 bytes main RAM, 2 KB video RAM",
+   "Media": "ROM cartridge",
+   "Display": "128x64",
+   "ReleaseDate": "1976-11-01T00:00:00+00:00"
+  },
+  "overview": "The Fairchild Channel F is a home video game console released by Fairchild Semiconductor in November 1976.\n\nIt has the distinction of being the first programmable ROM cartridge–based video game console, and the first console to use a microprocessor. It was launched as the Video Entertainment System, or VES, but when Atari released their VCS the next year, Fairchild renamed it's machine.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/58-fairchild-channel-f",
+  "file": "assets/platforms/lbp-58.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/a5f36117-d2f1-4d1c-a8db-005a552e2a53.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-68",
+  "title": "APF Imagination Machine",
+  "aliases": [
+   "APF",
+   "Imagination Machine",
+   "APF-M1000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "APF Electronics",
+   "Developer": "APF Electronics",
+   "Cpu": "Motorola 6800",
+   "Memory": "1 KB expandable to 17 KB",
+   "Media": "ROM cartridge, cassette tapes",
+   "Display": "128x192 and 256x192 (8 and 4 colours)",
+   "ReleaseDate": "1979-11-01T00:00:00+00:00"
+  },
+  "overview": "The APF Imagination Machine is a combination home video game console and computer system released by APF Electronics Inc. in late 1979. It was composed of two separate components, the APF-M1000 game system, and an add on docking bay with full sized typewriter keyboard and tape drive. The APF-M1000 was built specifically to compete with the Atari 2600.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/68-apf-imagination-machine",
+  "file": "assets/platforms/lbp-68.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/d7d07bb8-3467-45e3-8b77-303f404d7e52.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-75",
+  "title": "Tapwave Zodiac",
+  "aliases": [
+   "Tapwave Zodiac 1",
+   "Tapwave Zodiac 2",
+   "Zodiac",
+   "Zodiac 2",
+   "Zodiac 1"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Tapwave",
+   "Developer": "Tapwave",
+   "Cpu": "Motorola i.MX1 ARM9",
+   "Memory": "32 MB (Zodiac 1), 128 MB (Zodiac2 )",
+   "Media": "MMC / SD card",
+   "Display": "480x320 half VGA",
+   "ReleaseDate": "2003-10-01T00:00:00+00:00"
+  },
+  "overview": "Tapwave, founded in May 2001 by former Palm executives, announced the Zodiac mobile entertainment console in May 2003 and began shipping in October 2003. Zodiac was designed to be a high-performance mobile entertainment system centered on games, music, photos, and video.\n\nBy running an enhanced version of the Palm Operating System (5.2T), Zodiac also provided access to Palm’s personal information management software and many other applications from the Palm developer community.  \n\nThe Zodiac console was initially available in two models, Zodiac 1 (32MB), and Zodiac 2 (128MB).\n\nSome of the noteworthy game titles for the product included: Tony Hawk’s Pro Skater 4 (Activision); Mototrax (Activision); Spyhunter (Midway); Madden NFL 2005 – (EA/MDM); DOOM II (id Software); Golden Axe 3 and Altered Beast (Sega); Warfare Incorporated (Handmark); and Duke Nukem Mobile (3D Realms/MachineWorks).",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/75-tapwave-zodiac",
+  "file": "assets/platforms/lbp-75.webp",
+  "imageSource": "https://c1.neweggimages.com/ProductImage/58-117-001-05.jpg",
+  "imagePage": "https://www.newegg.com/tapwave-zodiac1/p/N82E16858117001"
+ },
+ {
+  "id": "lbp-197",
+  "title": "Othello Multivision",
+  "aliases": [
+   "SG-1000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Tsukuda Original",
+   "Developer": "Tsukuda Original",
+   "Cpu": "Zilog Z80 @ 3.58 MHz",
+   "Memory": "1 KB RAM",
+   "Media": "ROM cartridge",
+   "ReleaseDate": "1983-07-15T00:00:00+00:00"
+  },
+  "overview": "A licensed clone of the SG-1000 home video game console capable of running SG-1000 and SC-1000 games, some SC-3000 games could also be played. It had a single, built-in controller. A second model of the Multivision, the FG-2000, was released in 1984 with a built-in directional pad instead of a joystick and a port that allowed a second actual controller.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/197-othello-multivision",
+  "file": "assets/platforms/lbp-197.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sega-SG-1000-Console-Set.jpg/1280px-Sega-SG-1000-Console-Set.jpg",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-77",
+  "title": "Bally Astrocade",
+  "aliases": [
+   "Bally Home Library Computer",
+   "Astrocade",
+   "Professional Arcade",
+   "Bally Professional Arcade"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Bally, Astrovision",
+   "Developer": "Midway",
+   "Cpu": "Zilog Z80 @ 1.789 MHz",
+   "Memory": "4 KB RAM expandable to 64 KB, 8 KB ROM",
+   "Media": "Cartridge",
+   "Display": "160x102 up to 320x204",
+   "ReleaseDate": "1977-12-01T00:00:00+00:00"
+  },
+  "overview": "The Bally Astrocade, originally referred to as the Bally Home Library Computer, is a second generation (1976–1992) home video game console developed by Midway and distributed by Bally Manufacturing. It was released in late 1977 in North America at a retail price of $299. The console was not released outside North America. The Astrocade was known for having the most powerful graphics and sound capabilities for all consoles of it's era. The console was discontinued in mid to late 1983.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/77-bally-astrocade",
+  "file": "assets/platforms/lbp-77.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/d816f050-e72c-4af6-bfe0-3c7e29600a20.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-78",
+  "title": "Magnavox Odyssey",
+  "aliases": [
+   "Odyssey"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Magnavox",
+   "Developer": "Magnavox",
+   "Cpu": "None - discrete components only",
+   "Memory": "None",
+   "Media": "Pin out cards",
+   "Display": "N/A",
+   "ReleaseDate": "1972-05-01T00:00:00+00:00"
+  },
+  "overview": "The Magnavox Odyssey is a first generation (1972–1980) home video game console developed and distributed by Magnavox. It was released in September 1972 in North America at a retail price of $99. The console was later released in Europe (1973). The Odyssey is the known to be the first commercial home video game console. The console was discontinued sometime in 1975.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/78-magnavox-odyssey",
+  "file": "assets/platforms/lbp-78.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/2b6bc00b-edcd-43f1-9c57-df3db0e77d47.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-79",
+  "title": "Emerson Arcadia 2001",
+  "aliases": [
+   "Arcadia 2001",
+   "Arcadia",
+   "Emerson Arcadia"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Emerson Radio",
+   "Developer": "Emerson Radio",
+   "Cpu": "Signetics 2650",
+   "Memory": "1 Kilobyte",
+   "Media": "Cartridge",
+   "Display": "Two modes: 208x108 and 128×104 (8 colors)",
+   "ReleaseDate": "1982-05-01T00:00:00+00:00"
+  },
+  "overview": "Emerson Arcadia 2001 was supposed to be the Atari 2600 killer.  A great console with great games.  Unfortunately they fell prey to complete lack of third party development and the lack of arcade game titles.  Similar to other consoles before it, they were forced to release arcade clones.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/79-emerson-arcadia-2001",
+  "file": "assets/platforms/lbp-79.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5c199325-5613-4576-9f23-51342cde0a97.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-80",
+  "title": "Sega SG-1000",
+  "aliases": [
+   "SG-1000",
+   "SG1000",
+   "Sega SG1000",
+   "Sega Game 1000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "NEC 780C",
+   "Memory": "2 KB RAM, 16 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "256x192",
+   "ReleaseDate": "1983-07-15T00:00:00+00:00"
+  },
+  "overview": "Sega's SG-1000 (Sega Game 1000) (a.k.a Mark I) was the company's first attempt at home consoles.  It was initially test marketed in 1981 and finally released to Japanese consumers in July of 1983.  It was a pretty advanced system for its time and featured impressive technical specifications.  The system would be sold in Japan until 1985 and was released in various markets throughout European and Australasia.\n\nIn 1984, Sega released an updated version of the console called the SG-1000 Mark II.  This remodeled version used gamepads instead of the original joysticks and had mounts to store them on each side.  It also featured a slot which allowed a keyboard attachment called SK-1100 and was compatible with software from the Sega SC-3000 computer.  Sega also sold an optional adaptor called Card Catcher.  This adaptor would allow the SG-1000 to play Sega \"Game Card\" software.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/80-sega-sg-1000",
+  "file": "assets/platforms/lbp-80.webp",
+  "imageSource": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ys0AAeSweGNqF-D5/%24_57.JPG?set_id=880000500F",
+  "imagePage": "https://www.ebay.es/itm/313683205166"
+ },
+ {
+  "id": "lbp-81",
+  "title": "Epoch Super Cassette Vision",
+  "aliases": [
+   "Super Cassette Vision",
+   "SCV"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Epoch",
+   "Developer": "Epoch",
+   "Cpu": "NEC PD7801G",
+   "Memory": "128 bytes RAM plus 4 KB video RAM",
+   "Media": "Cartridge",
+   "Display": "309x246",
+   "ReleaseDate": "1984-07-17T00:00:00+00:00"
+  },
+  "overview": "The Super Cassette Vision was released in 1984 as the successor to Epoch's Cassette Vision.  The system was also manufactured and distributed for Europe (particularly France) by a company called ITMC.  In Europe it was called the Yeno Super Cassette Vision.\n\nIn 1985, Epoch decided to release a limited edition version called Lady Cassette Vision.  The pink colored console came bundled with it's own carrying case and a game called Milky Princess.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/81-epoch-super-cassette-vision",
+  "file": "assets/platforms/lbp-81.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/ff66ee2c-ada0-46ad-8984-a704fce4d0e3.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-153",
+  "title": "Watara Supervision",
+  "aliases": [
+   "Supervision"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Watara",
+   "Developer": "Watara",
+   "Cpu": "65SC02 (8-bit) at 4 Mhz",
+   "Memory": "8 kB RAM , 8 kB VRAM",
+   "Media": "Cartridge",
+   "Display": "160 × 160",
+   "ReleaseDate": "1992-12-31T00:00:00+00:00"
+  },
+  "overview": "The Watara Supervision, usually just referred to as Supervision, is a fourth generation (1987-2004) handheld video game console developed and distributed by Watara. It was released in 1992 in the United States of America at a retail price of $49.95. The console was also released in the United Kingdom (1992) as the QuickShot Supervision. The Supervision was known as a budget friendly cartridge based handheld system that could also be linked to a TV via a link cable. The console was discontinued in early 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/153-watara-supervision",
+  "file": "assets/platforms/lbp-153.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/VLsAAeSw~kpp1rgi/s-l1200.jpg",
+  "imagePage": "https://www.ebay.com/itm/147248634975"
+ },
+ {
+  "id": "lbp-152",
+  "title": "VTech CreatiVision",
+  "aliases": [
+   "CreatiVision"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "VTech",
+   "Developer": "VTech",
+   "Cpu": "Rockwell 6502A (8-bit) 2 MHz",
+   "Memory": "RAM: 1 Kb, Video RAM: 16 KB",
+   "Media": "Cassette Tape, Floppy Disk",
+   "Display": "256 × 192",
+   "ReleaseDate": "1982-12-31T00:00:00+00:00"
+  },
+  "overview": "The VTech CreatiVision, usually referred to simply as the CreatiVision, is a second-generation (1976–1992) video game console developed and distributed by VTech. It was released in early 1982 in Europe at a retail price of £499. The console was also released in Australia (1988) and New Zealand (1988) as the Dick Smith Wizzard. The CreatiVision was a hybrid computer and home video game console. The console was discontinued in early 1986.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/152-vtech-creativision",
+  "file": "assets/platforms/lbp-152.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/VTech-CreatiVision-Console-02.jpg/3840px-VTech-CreatiVision-Console-02.jpg",
+  "imagePage": "https://commons.wikimedia.org/wiki/File%3AVTech-CreatiVision-Console-02.jpg"
+ },
+ {
+  "id": "lbp-105",
+  "title": "Sega Pico",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Motorola 68000 @ 7.6 MHz, Zilog Z80 @ 3.58 MHz",
+   "Memory": "72kB of RAM, as well as 64 kB of video RAM",
+   "Media": "\"Storyware\" (Cartridge)",
+   "Display": "Touchscreen",
+   "ReleaseDate": "1993-06-01T00:00:00+00:00"
+  },
+  "overview": "The Sega Pico, also known as Kids Computer Pico, is an educational video game console by Sega. Marketed as \"edutainment\", the main focus of the Pico was educational video games for children between 3 and 7 years old. The Pico was released in 1993 in Japan and 1994 in North America and Europe, and later reached China. It was later succeeded by the Advanced Pico Beena, which was released in Japan in 2005. Though the Pico was sold continuously in Japan through the release of the Beena, in North America and Europe the Pico was less successful and was discontinued in early 1998, later being re-released by Majesco. Releases for the Pico were focused on education for children and included titles supported by licensed franchised animated characters, including Disney and Sega's own Sonic the Hedgehog series. Overall, Sega claims sales of 3.4 million Pico consoles and 11.2 million game cartridges, and over 350,000 Beena consoles and 800,000 cartridges.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/105-sega-pico",
+  "file": "assets/platforms/lbp-105.webp",
+  "imageSource": "https://retrogamevalencia.com/11232-large_default/consola-sega-pico-japavac.jpg",
+  "imagePage": "https://retrogamevalencia.com/pico/7354-consola-sega-pico-japavac.html"
+ },
+ {
+  "id": "lbp-114",
+  "title": "Casio Loopy",
+  "aliases": [
+   "Loopy"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Casio",
+   "Developer": "Casio",
+   "Cpu": "32-bit RISC SH-1 (SH7021)",
+   "Media": "Cartridge",
+   "ReleaseDate": "1995-10-19T00:00:00+00:00"
+  },
+  "overview": "The Casio Loopy, subtitled My Seal Computer SV-100, is a fifth generation (1993–2005) video game console developed and distributed by Casio. It was released on October 19, 1995 in Japan at a retail price believed to be 25,000¥. The console was not released outside Japan. The Loopy was marketed to a female audience, and included a built-in thermal color printer that could be used to create stickers from game screenshots. The console was discontinued in October 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/114-casio-loopy",
+  "file": "assets/platforms/lbp-114.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/cf04256b-f725-4da4-8e1a-37b621d37f99.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-115",
+  "title": "Casio PV-1000",
+  "aliases": [
+   "PV-1000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Casio",
+   "Developer": "Casio",
+   "Cpu": "Z80A, 3.579 MHz",
+   "Memory": "2KB RAM",
+   "Media": "ROM Cartridge",
+   "Display": "256 x 192",
+   "ReleaseDate": "1983-10-01T00:00:00+00:00"
+  },
+  "overview": "The Casio PV-1000, is a third generation (1983-2003) video game console developed and distributed by Casio. It was released in October 1983 in Japan at a retail price of 14,800¥. The console was not released outside Japan. The PV-1000 failed to achieve a significant market share, and thus only had 13 games released during it's life. The console was discontinued by early 1984.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/115-casio-pv-1000",
+  "file": "assets/platforms/lbp-115.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/6dea6dec-cc18-445a-a09d-ea941c0cf0ed.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-119",
+  "title": "Commodore Amiga CD32",
+  "aliases": [
+   "Amiga CD32"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Commodore International",
+   "Developer": "Commodore International",
+   "Cpu": "Motorola 68EC020, 14.32 MHz(NTSC), 14.16MHz(PAL)",
+   "Memory": "2 MB Amiga Chip RAM",
+   "Media": "CD-ROM",
+   "Display": "320 x 200 (NTSC), 320 x 256 (PAL)",
+   "ReleaseDate": "1993-09-17T00:00:00+00:00"
+  },
+  "overview": "The Amiga CD32, styled \"CD32\" and code-named \"Spellbound\", is the first 32-bit home video game console released in western Europe, Australia, Canada and Brazil. It was first announced at the Science Museum in London on July 16, 1993, and was released in September of the same year. The CD32 uses CD-ROM media, and was developed by Commodore, creator of the Commodore Amiga computer. It was based on Commodore's Advanced Graphics Architecture chipset, and is of similar specification to the Amiga 1200 computer. Using third party devices, it is possible to upgrade the CD32 with keyboard, floppy drive, hard drive, RAM and mouse, turning it into the equivalent of an Amiga 1200 personal computer. A hardware MPEG decompression module for playing Video CD was also released. In the Christmas period following its launch, the CD32 accounted for 38% of all CD-ROM drive sales in the UK, exceeding sales of the Mega-CD; however, it was soon overshadowed by CD-ROM based games consoles from other companies, and was discontinued as Commodore went into bankruptcy.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/119-commodore-amiga-cd32",
+  "file": "assets/platforms/lbp-119.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/38864fcb-f095-4572-ad5f-692ad1a20256.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-137",
+  "title": "Interton VC 4000",
+  "aliases": [
+   "VC 4000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Interton",
+   "Developer": "Interton",
+   "Cpu": "Signetics 2650A, 4.43 MHz",
+   "Memory": "32 KB RAM",
+   "Media": "ROM Cartridge",
+   "Display": "208 x 108",
+   "ReleaseDate": "1978-01-01T00:00:00+00:00"
+  },
+  "overview": "The VC 4000 (short for Video Computer 4000) is an early second generation 8-bit cartridge-based home video game console released in Germany in 1978 by Interton. The console is quite obscure outside Germany, but many software-compatible systems can be found in many European countries.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/137-interton-vc-4000",
+  "file": "assets/platforms/lbp-137.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/b6c1bac3-7db0-4007-b703-f40dd03b81ea.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-125",
+  "title": "GCE Vectrex",
+  "aliases": [
+   "Vectrex"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "General Consumer Electronics, Milton Bradley Company",
+   "Developer": "Western Technologies/Smith Engineering",
+   "Cpu": "Motorola 68A09 @ 1.5 MHz",
+   "Memory": "1 KB RAM",
+   "Media": "ROM Cartridge",
+   "Display": "9\" Monitor",
+   "ReleaseDate": "1982-11-01T00:00:00+00:00"
+  },
+  "overview": "The GCE Vectrex, usually just referred to as Vectrex, is a second generation (1976–1992) home video game console that was developed by Western Technologies/Smith Engineering, and distributed first by General Consumer Electronics (GCE), and later by Milton Bradley Company after its purchase of GCE. It was released in November 1982 in North America at a retail price of $199. The console was later released in Europe (1983) and Japan (1983). The Vectrex had an integrated vector monitor which displayed vector graphics, which set it apart from other consoles that needed a TV to play on, and is the only console ever released that uses vector graphics. The console discontinued in early 1984.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/125-gce-vectrex",
+  "file": "assets/platforms/lbp-125.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/7b474152-29e5-4157-a7ea-5b50e6345776.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-126",
+  "title": "Nuon",
+  "aliases": [
+   "VM Labs Nuon",
+   "Genesis Microchip Nuon"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Motorola, Samsung, Toshiba",
+   "Developer": "VM Labs",
+   "Cpu": "Quad Core VM Labs Nuon MPE (Media Processing Element) 108MHz",
+   "Memory": "RAM: 32 MB 33MHz, Sound RAM: 512 KB, Video RAM: 8MB 66MHz",
+   "Media": "DVD",
+   "Display": "360 x 240",
+   "ReleaseDate": "2000-11-09T00:00:00+00:00"
+  },
+  "overview": "The VM Labs Nuon, usually just referred to as Nuon, is a sixth generation (1998-2013) video game console developed by VM Labs and distributed by Motorola, Samsung, and Toshiba. It was released on November 9th, 2000 in North America at a retail price of $250.00 to $350.00, depending on additional features. The console was also released in Europe and Korea in that same year. The Nuon was actually technology embedded into a DVD player that added features for gaming. The technology was discontinued and phased out of DVD players in mid to late 2003.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/126-nuon",
+  "file": "assets/platforms/lbp-126.webp",
+  "imageSource": "https://images.timeextension.com/46d695f22bf68/nuon-dvd-player.large.jpg",
+  "imagePage": "https://www.timeextension.com/news/2022/12/retro-fan-creates-potential-solution-for-costly-nuon-controllers"
+ },
+ {
+  "id": "lbp-127",
+  "title": "Mega Duck",
+  "aliases": [
+   "Creatronic Mega Duck"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Welback Holdings",
+   "Developer": "Welback Holdings",
+   "Cpu": "Zilog Z80 @ 4.19 MHz",
+   "Memory": "16 KB RAM",
+   "Media": "Cartridge",
+   "Display": "160 × 144",
+   "ReleaseDate": "1993-08-27T00:00:00+00:00"
+  },
+  "overview": "The Welback Holdings Mega Duck, usually just referred to as Mega Duck, is a fourth generation (1987-2004) handheld video game console developed and distributed by Welback Holdings, but marketed under different names like Creatronic, Videojet, Cougar USA, and Hartung. It was released in August 1993 in Netherlands at a retail price of fl 129 as the Creatronic Mega Duck. The console was also released in Germany (1993) distributed by Hartung, France (1993) distributed by Videojet, and Brazil (1993) but as the Cougar USA Cougar Boy. The Mega Duck was an obvious clone of the Game Boy in looks, and it sadly lacked any innovative games to set it apart to become a competitor. The console was discontinued quietly sometime in early 1995.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/127-mega-duck",
+  "file": "assets/platforms/lbp-127.webp",
+  "imageSource": "https://assets.catawiki.nl/assets/2023/6/27/a/a/3/aa317741-51fe-4028-a047-bd6e1f091052.jpg",
+  "imagePage": "https://www.catawiki.com/en/l/72025347-creatonic-mega-duck-cougar-boy-handheld-console-with-2-games-in-original-box"
+ },
+ {
+  "id": "lbp-132",
+  "title": "Epoch Game Pocket Computer",
+  "aliases": [
+   "Epoch Game Pocket"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Epoch Co.",
+   "Developer": "Epoch Co.",
+   "Cpu": "NEC µPD78c06 @ 6 MHz",
+   "Memory": "2 KB",
+   "Media": "Cartridge",
+   "Display": "75 x 64",
+   "ReleaseDate": "1984-11-30T00:00:00+00:00"
+  },
+  "overview": "The Epoch Game Pocket Computer, usually just referred to as Game Pocket Computer, and also known as the Pokekon is a second generation (1976–1992) handheld video game console developed and distributed by Epoch Co. It was released on November 1984 in Japan at a retail price of ¥12,000. The console was not released outside of Japan. The Game Pocket Computer was the first handheld with interchangeable cartridges. The console was discontinued sometime 1985.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/132-epoch-game-pocket-computer",
+  "file": "assets/platforms/lbp-132.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/1f62f85c-c5cc-4b5f-91e0-8ec9a487463c.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-133",
+  "title": "Funtech Super Acan",
+  "aliases": [
+   "Super Acan"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Funtech",
+   "Developer": "Funtech",
+   "Cpu": "Motorola 68000, 10.6 MHz",
+   "Memory": "64KB",
+   "Media": "ROM Cartridge",
+   "Display": "320 x 240",
+   "ReleaseDate": "1995-10-25T00:00:00+00:00"
+  },
+  "overview": "The Super Acan is a home video game console that was released exclusively in Taiwan in 1995 by Funtech. Inside is a Motorola 68000, also used in the Sega Genesis and Neo Geo. Twelve games have been confirmed to exist for the system.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/133-funtech-super-acan",
+  "file": "assets/platforms/lbp-133.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5f283da5-a0ad-4bfb-8ab2-75412c8b4fbe.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-135",
+  "title": "GamePark GP32",
+  "aliases": [
+   "GP32",
+   "GamePark 32"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Game Park",
+   "Developer": "Game Park",
+   "Cpu": "Samsung S3C2400X01",
+   "Memory": "8MB",
+   "Media": "SmartMedia",
+   "Display": "320 x 240",
+   "ReleaseDate": "2001-11-23T00:00:00+00:00"
+  },
+  "overview": "The GP32 (GamePark 32) is a handheld game console developed by the Korean company Game Park. It was released on November 23, 2001, in South Korea only.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/135-gamepark-gp32",
+  "file": "assets/platforms/lbp-135.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/9925f1a5-bb96-4201-8cf5-d5aa164bcf23.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-136",
+  "title": "Hartung Game Master",
+  "aliases": [
+   "Hartung"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Hartung",
+   "Developer": "Hartung",
+   "Cpu": "NEC upd7810",
+   "Media": "Cartridge",
+   "Display": "64 x 64",
+   "ReleaseDate": "1990-01-01T00:00:00+00:00"
+  },
+  "overview": "The Game Master is a handheld game console manufactured by Hartung, and designed to compete with the Nintendo Game Boy. In Germany it was marketed by Hartung itself, while in the UK it was released as the Systema 2000 by already well established maker of cheap LCD games Systema. It was also sold under alternate names in other countries, including Super Game and Game Tronic. The Game Master has a 64 x 64 monochrome LCD screen capable of displaying graphics on par with the Atari 2600.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/136-hartung-game-master",
+  "file": "assets/platforms/lbp-136.webp",
+  "imageSource": "https://www.museodelvideojuego.com/files/galerias/hartung-game-master/vistaposterior3.jpg",
+  "imagePage": "https://www.museodelvideojuego.com/consolas/hartung-game-master"
+ },
+ {
+  "id": "lbp-26",
+  "title": "Nintendo DS",
+  "aliases": [
+   "NDS",
+   "NDSi",
+   "Nintendo DSi",
+   "DS",
+   "DSi"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Foxconn",
+   "Developer": "Nintendo",
+   "Cpu": "ARM946E-S @ 67 MHz, ARM7TDMI @ 33 MHz",
+   "Memory": "4 MB RAM, 656 KB VRAM",
+   "Media": "DS game card, GBA cartridge",
+   "Display": "256x192 (native) and 240x160 (GBA mode)",
+   "ReleaseDate": "2004-11-21T00:00:00+00:00"
+  },
+  "overview": "The Nintendo DS or simply, DS, is a 32-bit dual-screen handheld game console developed and released by Nintendo. The device went on sale in North America on November 21, 2004. The DS, short for \"Developers' System\" or \"Dual Screen\", introduced distinctive new features to handheld gaming: two LCD screens working in tandem (the bottom one featuring a touchscreen), a built-in microphone, and support for wireless connectivity. Both screens are encompassed within a clamshell design similar to the Game Boy Advance SP. The Nintendo DS also features the ability for multiple DS consoles to directly interact with each other over Wi-Fi within a short range without the need to connect to an existing wireless network. Alternatively, they could interact online using the now-closed Nintendo Wi-Fi Connection service. ",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/26-nintendo-ds",
+  "file": "assets/platforms/lbp-26.webp",
+  "imageSource": "https://www.nintendo.co.jp/ds/series/ds/img/ds1.jpg",
+  "imagePage": "https://www.nintendo.co.jp/ds/series/ds/index.html"
+ },
+ {
+  "id": "lbp-142",
+  "title": "RCA Studio II",
+  "aliases": [
+   "Studio II"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "RCA",
+   "Developer": "RCA",
+   "Cpu": "RCA COSMAC 1802 @1.78 MHz",
+   "Memory": "512 bytes",
+   "Media": "Cartridge",
+   "Display": "64 x 32",
+   "ReleaseDate": "1977-01-31T00:00:00+00:00"
+  },
+  "overview": "The RCA Studio II, usually just referred to as the Studio II, is a second generation (1976–1992) home video game console developed and distributed by RCA. It was released in January 1977 at a retail price of $149. The Studio II was released with five built-in games, and was capable of making beep sounds with variations in tone and length. The console was discontinued in February 1984.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/142-rca-studio-ii",
+  "file": "assets/platforms/lbp-142.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a9/RCA_Studio_II_Logo.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-154",
+  "title": "WoW Action Max",
+  "aliases": [
+   "Action Max"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Worlds of Wonder",
+   "Developer": "Worlds of Wonder",
+   "Cpu": "HD401010 (8-bit)",
+   "Memory": "32 bytes",
+   "Media": "VHS Cassette Tape",
+   "Display": "320 x 200 NTSC; 320 x 256 PAL",
+   "ReleaseDate": "1987-01-01T00:00:00+00:00"
+  },
+  "overview": "The WoW Action Max, usually just referred to as Action Max, is a third generation (1983-2003) video game console developed and distributed by Worlds of Wonder. It was released in September 1987 in North America at a retail price of $99.99. The console was also released in Europe (1987) in a limited capacity. The Action Max system required the owner to have a VCR to play it's games which were on VHS tapes. The console was discontinued in early 1988.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/154-wow-action-max",
+  "file": "assets/platforms/lbp-154.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Action_max_logo.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-144",
+  "title": "Sega Dreamcast VMU",
+  "aliases": [
+   "Dreamcast VMU"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Sanyo LC8670 @ 32.768 KHz",
+   "Memory": "128 KB flash memory",
+   "Media": "Dreamcast GD-ROM",
+   "Display": "48×32",
+   "ReleaseDate": "1998-07-30T00:00:00+00:00"
+  },
+  "overview": "The Visual Memory Unit (VMU), also referred to as the Visual Memory (VM) in Japan and Europe, is the primary memory card produced by Sega for the Dreamcast home video game console. The device features a monochrome liquid crystal display (LCD), multi-player gaming capability (via connectors at the top), second screen functionality, a real-time clock, file manager, built-in flash memory, and sound capability. Prior to the launch of the Dreamcast, a special Godzilla edition VMU, preloaded with a virtual pet game, was released on July 30, 1998 in Japan.  While its most basic function is as a removable storage device, the VMU may also serve as an auxiliary display during normal gameplay and, through the use of additional software (distributed as extras on Dreamcast GD-ROMs), acts as a handheld game console. Console-like features of the VMU include a screen, speaker, proper directional pad, four action buttons, the ability to connect and interact with other VMUs, and the ability to download additional games. While the standard VMU is white, colors were expanded to include many variations. Japan even saw the release of branded VMUs, such as those by Sonic Team, Capcom and Hello Kitty.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/144-sega-dreamcast-vmu",
+  "file": "assets/platforms/lbp-144.webp",
+  "imageSource": "https://www.sega-dreamcast.com/hardware/SEGA_VMU_Clear_Red_USA.jpg",
+  "imagePage": "https://sega-dreamcast.com/dcvmu.htm"
+ },
+ {
+  "id": "lbp-167",
+  "title": "SNK Neo Geo CD",
+  "aliases": [
+   "Neo Geo CD",
+   "NGCD",
+   "SNK NeoGeo CD",
+   "NeoGeo CD",
+   "Neo-Geo CD",
+   "SNK Neo-Geo CD"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "SNK",
+   "Developer": "SNK",
+   "Cpu": "Motorola 68000 @ 12 MHz, Zilog Z80 @ 4 MHz",
+   "Memory": "2 MB RAM, 4,5 MB VRAM",
+   "Media": "CD-ROM",
+   "Display": "304 x 224",
+   "ReleaseDate": "1994-09-09T00:00:00+00:00"
+  },
+  "overview": "The Neo Geo CD, released in 1994, was initially an upgrade from the original AES. This console uses CDs instead of ROM cartridges like the AES. The unit's (approximately) 1X CD-ROM drive was slow, making loading times very long with the system loading up to 56 Mbits of data between loads. Neo Geo CD game prices were low at US$50, in contrast to Neo Geo AES game cartridges which cost as much as US$300. The system could also play Audio CDs. All three versions of the system have no region-lock.  The Neo Geo CD was bundled with a control pad instead of a joystick like the AES. However, the original AES joystick can be used with all 3 Neo Geo CD models (top loader, front loader and CDZ, an upgraded version of the CD console, that was only released in Japan), instead of the included control pads.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/167-snk-neo-geo-cd",
+  "file": "assets/platforms/lbp-167.webp",
+  "imageSource": "https://www.tradergames.fr/883941-large_default/console-neo-geo-cd-sd-loader-install-occasion.jpg",
+  "imagePage": "https://www.tradergames.fr/en/neogeo-cd/327142-console-neo-geo-cd-sd-loader-install-occasion.html"
+ },
+ {
+  "id": "lbp-157",
+  "title": "Nintendo Famicom Disk System",
+  "aliases": [
+   "NES/Famicom",
+   "Nintendo Famicon Disk System",
+   "Famicom Disk System",
+   "Famicon Disk System"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Mitsumi",
+   "Developer": "Nintendo",
+   "Cpu": "Famicom CPU",
+   "Memory": "32 KB RAM, 8 KB VRAM",
+   "Media": "Mitsumi Quick Disk ",
+   "Display": "256x240",
+   "ReleaseDate": "1986-02-21T00:00:00+00:00"
+  },
+  "overview": "The Family Computer Disk System, sometimes shortened as the Famicom Disk System or simply the Disk System, and abbreviated as the FDS or FCD, is a peripheral for Nintendo's Family Computer home video game console, released in Japan on February 21, 1986. It uses proprietary floppy disks called \"Disk Cards\" for data storage. Through its entire production span, 1986–2003, 4.44 million units were sold.  The device is connected to the Famicom deck by plugging a special cartridge known as the RAM Adapter into the system's cartridge port, and attaching that cartridge's cable to the disk drive. The RAM adapter contains 32 kilobytes (KB) of RAM for temporary program storage, 8 KB of RAM for tile and sprite data storage, and an ASIC known as the 2C33. The ASIC acts as a disk controller for the floppy drive, and also includes additional sound hardware featuring a single-cycle wavetable-lookup synthesizer. Finally, embedded in the 2C33 is an 8KB BIOS ROM. The Disk Cards used are double-sided, with a total capacity of 112 KB per disk. Many games span both sides of a disk, requiring the user to switch sides at some point during gameplay. A few games use two full disks, totaling four sides. The Disk System is capable of running on six C-cell batteries or the supplied AC adapter. Batteries usually last five months with daily game play. The battery option is due to the likelihood of a standard set of AC plugs already being occupied by a Famicom and a television.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/157-nintendo-famicom-disk-system",
+  "file": "assets/platforms/lbp-157.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/8bad3aa9-d08c-4591-850e-d620107ce48c.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-161",
+  "title": "NEC PC-FX",
+  "aliases": [
+   "PC-FX"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "NEC Home Electronics",
+   "Developer": "NEC Home Electronics",
+   "Cpu": "32-Bit NEC V810",
+   "Memory": "2 MB main RAM, 1 MB shared RAM, 32 KB back-up RAM",
+   "Media": "CD-ROM",
+   "Display": "256x240p, 341x240p, 256x480i, 341x480i",
+   "ReleaseDate": "1994-12-23T00:00:00+00:00"
+  },
+  "overview": "The PC-FX is a 32-bit home video game console made by NEC Home Electronics. It was released in Japan on December 23, 1994, just weeks after Sony's PlayStation and a month after the Sega Saturn. It is the successor to the PC Engine (and its many add-ons), known as TurboGrafx-16 in North America.  Unlike its predecessors the PC-FX was only released in Japan. The console is shaped like a tower PC and was meant to be similarly upgradeable. However the PC-FX lacked a 3D polygon-based graphics chip that rendered the system underpowered in comparison to its competitors. It was also expensive and lacked developer support, and as a result it was unable to compete effectively with its fifth generation peers. The PC-FX was NEC's last home video game console, and was discontinued in February 1998.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/161-nec-pc-fx",
+  "file": "assets/platforms/lbp-161.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/nE8AAOSwI8RkxZqE/s-l1600.jpg",
+  "imagePage": "https://www.ebay.com/itm/166831082175"
+ },
+ {
+  "id": "lbp-162",
+  "title": "PC Engine SuperGrafx",
+  "aliases": [
+   "NEC SuperGrafx",
+   "SuperGrafx"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "NEC Home Electronics",
+   "Developer": "NEC Home Electronics",
+   "Cpu": "8-bit Hudson HuC6280 @ 7.16 MHz",
+   "Memory": "32 KB RAM, 128 KB video RAM",
+   "Media": "HuCard",
+   "Display": "256x224p, 352x224p, 512x224p, 256x240p, 352x240p, 512x240p, 256x448i, 352x448i, 512x448i, 256x480i, 352x480i, 512x480i",
+   "ReleaseDate": "1989-12-08T00:00:00+00:00"
+  },
+  "overview": "The PC Engine SuperGrafx, also shortened as the SuperGrafx or PC Engine SG, is a video game console by NEC Home Electronics, released exclusively in Japan. It is an upgraded version of the PC Engine, released two years prior. Like the PC Engine, the SuperGrafx was also imported and sold in France.  Originally announced as the PC Engine 2, the machine was purported to be a true 16-bit system with improved graphics and audio capabilities over the original PC Engine. Expected to be released in 1990, the SuperGrafx was rushed to market, debuting several months earlier in late 1989 with only modest improvements over the original PC Engine.  Only seven games were produced which took advantage of the improved SuperGrafx hardware, and two of those could be played on a regular PC Engine. However, the SuperGrafx is backwards compatible with all PC Engine software in both, HuCard and CD-ROM format, bringing the compatible software total up to nearly 700. The system was not widely adopted and is largely seen as a commercial failure.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/162-pc-engine-supergrafx",
+  "file": "assets/platforms/lbp-162.webp",
+  "imageSource": "https://images.igdb.com/igdb/image/upload/t_screenshot_huge_2x/pigl.jpg",
+  "imagePage": "https://www.igdb.com/platforms/supergrafx"
+ },
+ {
+  "id": "lbp-163",
+  "title": "NEC TurboGrafx-CD",
+  "aliases": [
+   "TurboGrafx CD",
+   "NEC PC Engine CD",
+   "NEC TurboGrafx CD",
+   "PC Engine CD/TurboGrafx-CD",
+   "NEC PC Engine-CD",
+   "PC Engine CD"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "NEC Corporation, Hudson Soft",
+   "Developer": "NEC Corporation, Hudson Soft",
+   "Cpu": "Uses the TurboGrafx-16 CPU",
+   "Memory": "64 KB (system), 64 KB (sound), plus TurboGrafx-16 Video RAM",
+   "Media": "CD-ROM",
+   "Display": "256x224p, 352x224p, 512x224p, 256x240p, 352x240p, 512x240p, 256x448i, 352x448i, 512x448i, 256x480i, 352x480i, 512x480i",
+   "ReleaseDate": "1989-11-01T00:00:00+00:00"
+  },
+  "overview": "In 1988, the first peripheral for the console appeared, a CD reader called CD-ROM². The reader was connected to the interface unit, which powered both the console and the reader itself. Competing companies such as SEGA or Sony would create the reader and the console, respectively.\n\nWith the first accessory, the CD-ROM² System, it was the first console that had the option of a CD add-on allowing to obtain the improvements for using a CD-based system: 64 kB of memory, cheaper costs, improved sound based on Dolby Surround in some games like Super Darius and compatibility with Red Book. Super CD-ROM² System increases to 256 kB of memory and is a requirement for games created on Super CD-ROM², but requires the Super System Card 3.0 to play on the original CD-ROM².\n\nThe PC Engine was a popular system in Japan, outselling Nintendo's Famicom in the early stages since its release, something quite difficult considering that between 1987 and 1993 a total of 17 variants were released worldwide, including its PC Engine CoreGrafx variant, 3 portable models, 2 models supporting only HuCards and 4 models incorporating both HuCard and CD-ROM²/Super CD-ROM² readers in a single console.\n\nDespite the system's success, it began to lose steam when SEGA's SEGA Mega Drive (SEGA Genesis in America) in 1989, and then Nintendo's Super Nintendo Entertainment System in 1990, both consoles with 16-bit central processors, unlike the PC Engine whose central processor is 8-bit, and only the video processor is 16-bit.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/163-nec-turbografx-cd",
+  "file": "assets/platforms/lbp-163.webp",
+  "imageSource": "https://now.estarland.com/images/products/67/73067/Turbografx-Turbo-Grafx-CD-System-Refurbished---Grade-B-large-image.jpg",
+  "imagePage": "https://www.estarland.com/product-description/TurboGrafx/Turbo-Grafx-CD-System-Refurbished---Grade-B/73067"
+ },
+ {
+  "id": "lbp-166",
+  "title": "Nintendo Game & Watch",
+  "aliases": [
+   "Game and Watch",
+   "Game & Watch",
+   "Nintendo Game and Watch",
+   "Tricotronic"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Media": "Pre-installed software",
+   "Display": "LCD",
+   "ReleaseDate": "1980-04-28T00:00:00+00:00"
+  },
+  "overview": "The Game & Watch series are a total of 60 handheld electronic games produced by Nintendo from 1980 to 1991. Created by game designer Gunpei Yokoi, each Game & Watch features a single game to be played on an LCD screen in addition to a clock, an alarm, or both. This console inspired Nintendo to make the Game Boy. It was the earliest Nintendo product to gain major success.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/166-nintendo-game-watch",
+  "file": "assets/platforms/lbp-166.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/8TcAAOSwSP9kF79n/s-l1200.jpg",
+  "imagePage": "https://www.ebay.com/itm/364188173275"
+ },
+ {
+  "id": "lbp-170",
+  "title": "XaviXPORT",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "SSD COMPANY LIMITED",
+   "Developer": "SSD COMPANY LIMITED",
+   "Cpu": "6502 CPU (8-bit) 21.0 MHz",
+   "Memory": "1 KB High Speed",
+   "Media": "Cartridge",
+   "Display": "640 x 480",
+   "ReleaseDate": "2004-08-31T00:00:00+00:00"
+  },
+  "overview": "The SSD Company XaviXPORT, usually just referred to as XaviXPORT, is a sixth generation (1998-2013) video game console developed and distributed by SSD Company. It was released in August 2004 in North America at a retail price of $79.99. The console was also released in Japan (2004), Russia (2004) and Europe (2004) as the Domyos Interactive System. The XaviXPORT was a cartridge based game system where the games were sold with wireless controllers shaped like sports equipment. The console was discontinued in early 2017.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/170-xavixport",
+  "file": "assets/platforms/lbp-170.webp",
+  "imageSource": "https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/252997/image/312dfc3ee82d5f5b3659fe2a4b436639",
+  "imagePage": "https://www.timetoast.com/timelines/26700"
+ },
+ {
+  "id": "lbp-171",
+  "title": "Mattel HyperScan",
+  "aliases": [
+   "HyperScan"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Mattel",
+   "Cpu": "Sunplus SPG290 SoC",
+   "Memory": "16 MB SDRAM system RAM",
+   "Media": "CD-ROM, RFID cards",
+   "Display": "640×480 native resolution",
+   "ReleaseDate": "2006-10-23T00:00:00+00:00"
+  },
+  "overview": "The HyperScan is a video game console from Mattel. It uses radio frequency identification (RFID) along with traditional video game technology. It was marketed toward boys between the ages of five and nine who were not ready for high-end video games in terms of maturity or expense, though the included game was rated \"T\" by the ESRB, and the remaining titles were \"E10+\". The console used UDF format CD-ROMs. The HyperScan has two controller ports, as well as a 13.56 MHz RFID scanner that reads and writes to the \"cards\" which, in turn, activate features in and save data from the game. Players are able to enhance the abilities of their characters by scanning cards. Games retailed for $19.99 and the console itself for $69.99 at launch, but at the end of its very short lifespan, prices of the system were down to $9.99, the games $1.99, and booster packs $0.99.  The system was sold in two varieties, a cube, and a 2-player value pack. The cube box version was the version sold in stores. It included the system, controller, an X-Men game disc, and 6 X-Men cards. Two player value packs were sold online (but may have been liquidated in stores) and included an extra controller and 12 additional X-Men cards.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/171-mattel-hyperscan",
+  "file": "assets/platforms/lbp-171.webp",
+  "imageSource": "https://multiplayer.net-cdn.it/thumbs/images/2022/01/10/061012_hyperscan_hmed2p_jpeg_800x0_crop_upscale_q85.jpg",
+  "imagePage": "https://multiplayer.it/articoli/10-console-di-cui-non-avete-mai-sentito-parlare.html"
+ },
+ {
+  "id": "lbp-172",
+  "title": "Game Wave Family Entertainment System",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "ZAPiT Games",
+   "Developer": "ZAPiT Games",
+   "Cpu": "Mediamatics 8611",
+   "Memory": "16 MB SRAM",
+   "Media": "DVD",
+   "Display": "480p,480i,720p,720i,1080i",
+   "ReleaseDate": "2005-10-31T00:00:00+00:00"
+  },
+  "overview": " The ZAPiT Game Wave Family Entertainment System, usually just referred to as the Game Wave, is a seventh generation (2005-2017) video game console developed and distributed by ZAPiT Games. It was released in October 2005 in North America, starting in Canada, at a retail price of $99.99. The Game Wave was a hybrid DVD player and home console, mostly focused on trivia based games. The console was discontinued in sometime in 2009.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/172-game-wave-family-entertainment-system",
+  "file": "assets/platforms/lbp-172.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/965cddd6-15dd-4707-9cae-52fda8191bb5.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-173",
+  "title": "Sega CD 32X",
+  "aliases": [
+   "Mega CD 32X",
+   "Sega Mega CD 32X"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sega",
+   "Developer": "Sega",
+   "Cpu": "Motorola 68000 @ 7.67 MHz (Genesis/Mega Drive) + Motorola 68000 @ 12.5 MHz (Sega CD) + 2x Hitachi SH-2 @ 23 MHz (32X)",
+   "Memory": "832 KB RAM (64 KB Genesis/Mega Drive, 512 KB Sega CD, 256 KB (32X), 576 KB VRAM (64 KB Genesis/Mega Drive, 256 KB Sega CD, 256 KB 32X)",
+   "Media": "ROM cartridge, CD-ROM (with Sega CD)",
+   "Display": "320 × 240",
+   "ReleaseDate": "1994-11-21T00:00:00+00:00"
+  },
+  "overview": "The Sega Mega Drive console received two add-on hardware upgrades during its life time: the Sega Mega-CD and Sega 32X. It is possible to install both of these on the same base console, creating a system called the Sega Mega-CD 32X (PAL region) or Sega CD 32X (USA). This opens the possibility of software that can utilise both the Mega-CD's enhanced storage capacity and ability to play Red Book CD audio, and the 32X's enhancements in graphics and sound capabilities.  Six games were released that require both add-on units in order to be played. All of these titles are full motion video based games, which were previously available as standalone Mega-CD games, and later had their FMV assets upgraded to take advantage of the 32X's improved graphics. As such, all six were released on CDs, with the cart slot of the 32X being unused during gameplay.  Japan did not receive any Mega-CD 32X games, however North America received five while Europe recieved four of those five. Surgical Strike, once bound for a North American release, ended up being an exclusive title in Brazil (and curiously wound up being the only Mega-CD 32X game to reach this region). A further half-dozen titles were in development for the Mega-CD 32X at one stage, but were all cancelled, some merely appearing in Mega-CD form and some being moved to the Sega Saturn.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/173-sega-cd-32x",
+  "file": "assets/platforms/lbp-173.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sega-Genesis-Model2-32X.jpg",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-168",
+  "title": "Nintendo Satellaview",
+  "aliases": [
+   "SNES/Super Famicom",
+   "Satellaview"
+  ],
+  "category": "Consoles",
+  "specs": {},
+  "overview": "The Satellaview is a satellite receiver peripheral for Nintendo's Super Famicom system that was released in Japan in 1995. Available for pre-release orders beginning February 13, 1995, the Satellaview retailed for between ¥14,000 and 18,000 (at the time between USD$141 and 182) and came bundled with the BS-X Game Pak and an 8M Memory Pak.  The Satellaview system was developed and released by Nintendo and satellite TV station WOWOW's satellite radio subsidiary, St.GIGA, to receive signals. St.GIGA was responsible for file server management, maintenance, and vocalization for \"SoundLink\" games. Nintendo data broadcasts were given a fixed time slot known as the Super Famicom Hour during which Satellaview-related data were unscrambled and streamed via radio waves. As a subscription-based station for ambient and New Age music, St.GIGA listeners were already equipped with \"BS tuners\" prior to St.GIGA's contract with Nintendo. Satellaview owners who lacked a \"BS tuner\" had to purchase one separately from St.GIGA at a price of ¥33,000, though the service was free of charge. Alternatively, users could rent \"BS tuners\" from St.GIGA for a 6-month period at a price of ¥5,400. Even at this premium price, St.GIGA reported peaking at 116,378 households by March 1997, and dropping to around 46,000 by June 2001.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/168-nintendo-satellaview",
+  "file": "assets/platforms/lbp-168.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/4/49/Satellaview_with_Super_Famicom.jpg",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-67",
+  "title": "Entex Adventure Vision",
+  "aliases": [
+   "Adventure Vision"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Entex Industries",
+   "Developer": "Entex Industries",
+   "Cpu": "Intel 8048",
+   "Memory": "64 bytes (internal to 8048), 1K (on PCB)",
+   "Media": "ROM cartridge",
+   "Display": "150x40",
+   "ReleaseDate": "1982-08-01T00:00:00+00:00"
+  },
+  "overview": "The Adventure Vision is a cartridge based tabletop video game system produced by Entex in 1982. The system has a rather unique built in LED display composed of a column of 40 LEDs and a spinning mirror that produced a display with a resolution of 150x40 pixels. Another product using this technique was produced by Nintendo in the mid 1990s–the Virtual Boy. Control is through a single multi-position joystick and two sets of four buttons, one on each side of the joystick, for ease of play by both left- and right-handed players. Four game cartridges can be stored in bays on top of the case. With hindsight this seems inspired, as ultimately only four games were released. Three were arcade ports, Defender, Super Cobra and Turtles and the fourth was an Asteroids clone called Space Force. It's a very rare system (only 10,000 units were made, and only 1000 each of the 3 separate games), and due to its fragile nature and moving parts not many have survived. Boxed systems can sell for around 20 times the original retail price.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/67-entex-adventure-vision",
+  "file": "assets/platforms/lbp-67.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5bccdd34-7b39-4adc-868d-aeadebb96f48.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-194",
+  "title": "Nintendo 64DD",
+  "aliases": [
+   "Nintendo 64"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Alps Electric",
+   "Developer": "Nintendo, Alps Electric",
+   "Media": "Magnetic disk (64 MB)",
+   "ReleaseDate": "1999-12-01T00:00:00+00:00"
+  },
+  "overview": "The 64DD, colloquially referred to as the Nintendo 64DD, is a magnetic disk drive peripheral for the Nintendo 64 game console developed by Nintendo. It was originally announced in 1995, prior to the Nintendo 64's 1996 launch, and after numerous delays was finally released only in Japan on December 1, 1999. Only ten software titles were released until the unit was discontinued in February 2001. It was a commercial failure, with at least 15,000 total units sold and another 85,000 units unsold.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/194-nintendo-64dd",
+  "file": "assets/platforms/lbp-194.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/5d9ec7ee-af5d-47e5-8bb6-be4b09effcb7.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-195",
+  "title": "Nintendo Pokemon Mini",
+  "aliases": [
+   "Pokemon Mini"
+  ],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nintendo",
+   "Developer": "Nintendo",
+   "Cpu": "Timex S1C88",
+   "Memory": "4 KB RAM",
+   "Media": "ROM cartridge",
+   "Display": "Monochrome LCD, 96 × 64 pixels",
+   "ReleaseDate": "2001-11-16T00:00:00+00:00"
+  },
+  "overview": "The Pokémon Mini is a handheld game console that was designed and manufactured by Nintendo and themed around the Pokémon media franchise. It is the smallest game system with interchangeable cartridges ever produced by Nintendo, weighing just under two and a half ounces (70 grams). It was first released in North America on November 16, 2001, then in Japan on December 14, 2001, and in Europe on March 15, 2002. The systems were released in three colors: Wooper Blue, Chikorita Green, and Smoochum Purple.  Features of the Pokémon mini include an internal real-time clock, an infrared port used to facilitate multiplayer gaming, a reed switch for detecting shakes, and a motor used to implement force feedback. The GameCube game Pokémon Channel features playable demo versions of several Pokémon mini games via console emulation. Also included in the game is Snorlax's Lunch Time, a Pokémon Channel exclusive. Some games were only released in Japan, such as Togepi's Adventure.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/195-nintendo-pokemon-mini",
+  "file": "assets/platforms/lbp-195.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/wcwAAeSwgUlo5ovf/s-l1200.jpg",
+  "imagePage": "https://www.ebay.com/p/2254501840"
+ },
+ {
+  "id": "lbp-198",
+  "title": "VTech Socrates",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "VTech",
+   "Developer": "VTech",
+   "Cpu": "Zilog Z80A 3.58Mhz",
+   "Memory": "64 KB",
+   "Media": "Cartridge",
+   "Display": "256 x 228",
+   "ReleaseDate": "1988-07-11T00:00:00+00:00"
+  },
+  "overview": "The VTech Socrates, usually just referred to as Socrates, is a third generation (1983-2003) video game console developed and distributed by VTech. It was released in July 1988 in North America at a retail price of $129.99. The console was also released in Germany (1988) as the Prof. Weiss-Alle and France (1988) as the Professeur Saitout. The Socrates was an educational machine that featured standard wireless controllers which communicated via infrared reception. The console was discontinued quietly in the early 1990's.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/198-vtech-socrates",
+  "file": "assets/platforms/lbp-198.webp",
+  "imageSource": "https://i.ebayimg.com/images/g/b2wAAeSwsfZoqjBp/s-l1200.jpg",
+  "imagePage": "https://www.ebay.com/p/1008790444"
+ },
+ {
+  "id": "lbp-203",
+  "title": "Sony PocketStation",
+  "aliases": [],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Sony",
+   "Developer": "Sony Computer Entertainment",
+   "Cpu": "ARM7TDMI @ 2 MHz",
+   "Memory": "2 KB",
+   "Media": "PlayStation CD-ROM (used for content transfer)",
+   "Display": "32×32 dot monochrome LCD",
+   "ReleaseDate": "1999-01-23T00:00:00+00:00"
+  },
+  "overview": "The PocketStation is a Memory Card peripheral by Sony Computer Entertainment for the PlayStation home video game console. Categorized by Sony as a combination of a Memory Card and a miniature personal digital assistant, the device features a monochrome liquid crystal display (LCD), infrared communication capability, a real-time clock, built-in flash memory, and sound capability. To use the device's memory card functionality, it must be connected to a PlayStation through a memory card slot. It was released exclusively in Japan on January 23, 1999.  Software for the PocketStation was typically distributed as extras for PlayStation games, included in the CD-ROM, enhancing the games with added features. Stand-alone software could also be downloaded through the PlayStation console. The software is then transferred to the PocketStation for use. A built-in infrared data interface allows direct transfer of data such as game saves between PocketStation units, as well as multiplayer gaming.  The original Japanese ship date for the PocketStation was set for December 23, 1998, but it was delayed a full month. Sony only shipped an initial 60,000 units of the peripheral when it was released on January 23, 1999. It was initially available in two case colors: white and clear. It proved extremely popular, selling out all over the region. Sony planned to release the PocketStation outside Japan, engaging in promotional activity in Europe and North America, but the release did not occur. SCEA cited an inability meeting Japanese demand as the reason for the PocketStation's absence. A few games, such as Final Fantasy VIII and SaGa Frontier 2, retained PocketStation functionality in their localized versions.  The PocketStation's most popular game was Dokodemo Issho, which sold over 1.5 million copies in Japan and is the first game to star Sony's mascot Toro. The PocketStation was discontinued in July 2002 after having shipped nearly five million units.  On November 5, 2013, it was announced that the PocketStation would be revived as an application for the PlayStation Vita, allowing users to play PocketStation format minigames for any classic PlayStation games that they own. Originally it was only available to PlayStation Plus members, it was later released to the general public. It remains an exclusive to the Japanese PlayStation Vitas.  The PocketStation also shares similarities with Sega's VMU for the Dreamcast.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/203-sony-pocketstation",
+  "file": "assets/platforms/lbp-203.webp",
+  "imageSource": "https://i.etsystatic.com/28416524/r/il/35d1eb/7041488389/il_fullxfull.7041488389_hb6b.jpg",
+  "imagePage": "https://www.etsy.com/market/sony_pocketstation"
+ },
+ {
+  "id": "lbp-213",
+  "title": "Nokia N-Gage",
+  "aliases": [],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Nokia",
+   "Developer": "Nokia",
+   "Cpu": "ARM920T @ 104 MHz",
+   "Memory": "3.4 MB internal memory",
+   "Media": "MultiMediaCard (MMC)",
+   "Display": "TFT, 4096 colors, 35 x 41 mm, 176 x 208 pixels",
+   "ReleaseDate": "2003-10-07T00:00:00+00:00"
+  },
+  "overview": "The N-Gage is a PDA combining features of a telephone and a handheld game system from Nokia, released on 7 October 2003. It runs the original Series 60 platform on Symbian OS v6.1, and it's able to run all Series 60 software as well as Java MIDP apps. Multiplayer gaming was accomplished with Bluetooth or the Internet (via the N-Gage Arena service). The N-Gage also included MP3 and Real Audio/Video playback. While the N-Gage did not have any significant financial successes, it did have a handful of critical successes.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/213-nokia-n-gage",
+  "file": "assets/platforms/lbp-213.webp",
+  "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Nokia-NGage-LL.png/1280px-Nokia-NGage-LL.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-219",
+  "title": "Sony Playstation 5",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Sony",
+   "Developer": "Sony",
+   "Cpu": "AMD Zen 2 APU @ 3.5 GHz",
+   "Memory": "16 GB GDDR6 SDRAM + 512 MB DDR4 RAM (for background tasks)",
+   "Media": "Ultra HD Blu-ray, Blu-ray, DVD, Digital distribution",
+   "Display": "Video output formats: HDMI: 720p, 1080i, 1080p, 4K UHD, 8K UHD",
+   "ReleaseDate": "2020-11-12T00:00:00+00:00"
+  },
+  "overview": "The PlayStation 5 (PS5) is a home video game console developed by Sony Interactive Entertainment. Announced in 2019 as the successor to the PlayStation 4, the PS5 was released on November 12, 2020, in Australia, Japan, New Zealand, North America, and South Korea, with worldwide release following a week later. The PS5, along with Microsoft's Xbox Series X and Series S consoles were released in the same month, is part of the ninth generation of video game consoles.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/219-sony-playstation-5",
+  "file": "assets/platforms/lbp-219.webp",
+  "imageSource": "https://www.addon.mv/cdn/shop/products/01-min_3bf591e3-9222-4759-b123-8ab81c235f6e.png?v=1670242191",
+  "imagePage": "https://www.addon.mv/products/12033?srsltid=AfmBOormu3xLcMx33T0UybnZ28Bec9hjN0QAqhzygl2AixFXY2nMWAdR"
+ },
+ {
+  "id": "lbp-221",
+  "title": "VTech V.Smile",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "VTech",
+   "Developer": "VTech",
+   "Cpu": "Sinplus SPG2xx",
+   "Media": "ROM Cartridge",
+   "ReleaseDate": "2004-08-04T00:00:00+00:00"
+  },
+  "overview": "The V.Smile is an educational game system by VTech. It is designed for children ages 3 to 6, but offers software designed for several age groups between 3-9. Titles are available on ROM cartridges called \"Smartridges\", to play off the system's educational nature. The graphics are primarily sprite-based. The console is often sold bundled with a particular game. With most of them having a game called \"Alphabet Park Adventure.\" Several variants of the V.Smile console are sold including handheld versions, or models with added functionality such as touch tablet integrated controllers or microphones.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/221-vtech-vsmile",
+  "file": "assets/platforms/lbp-221.webp",
+  "imageSource": "https://media.karousell.com/media/photos/products/2022/7/14/vtech_learning_system_1657772824_f369eacd_progressive.jpg",
+  "imagePage": "https://www.carousell.sg/p/vtech-learning-system-1172440483/"
+ },
+ {
+  "id": "lbp-222",
+  "title": "Microsoft Xbox Series X/S",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Flex, Foxconn",
+   "Developer": "Microsoft Gaming",
+   "Cpu": "Custom AMD 8-Core Zen 2",
+   "Memory": "GDDR6 SDRAM 8+2 (S) 10+6 (X)",
+   "Media": "CD, DVD, Blu-Ray, Ultra HD Blu-Ray (X)",
+   "Display": "Up to 8K",
+   "ReleaseDate": "2020-11-10T00:00:00+00:00"
+  },
+  "overview": "The Xbox Series X, and the Xbox Series S are ninth generation (2020-) video game consoles that were released on November 10, 2020. The Xbox Series S was a lower cost variant of the Xbox Series X, lacking a disk drive and some higher end features of the Series X. Both consoles use a new storage solution called the velocity architecture which allows for more efficent data transfer between the console, internal PCIE 4 M.2, and external PCIE 4 Storage Expansion card. They also support USB storage devices which can be used for screen capture, sideloaded apps, and Xbox One games.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/222-microsoft-xbox-series-xs",
+  "file": "assets/platforms/lbp-222.webp",
+  "imageSource": "https://static.loombard.pl/library/2025/9/24/14/oemxvZ93H53QjxEY4mDrBQzm6Z17HirS0dhY8dSu.webp/konsola-xbox-series-s-512gb-2-pady-gwarancja-bdb-stan-kod-producenta-ep2-10061",
+  "imagePage": "https://www.loombard.pl/products/konsola-xbox-series-s-512gb-2-pady-bdb-stan-tplv"
+ },
+ {
+  "id": "lbp-223",
+  "title": "Bandai Super Vision 8000",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Bandai",
+   "Developer": "Bandai",
+   "Cpu": "8-bit NEC D780C-1",
+   "Memory": "1KB RAM, 3KB VRAM",
+   "Media": "ROM Cartridge",
+   "Display": "256x192",
+   "ReleaseDate": "1979-12-01T00:00:00+00:00"
+  },
+  "overview": "The Bandai Super Vision 8000, also known as the TV Jack 8000, is a home video game console released by Bandai in 1979 belonging to the second generation. The console can be directly connected to a TV.\n\nThis console was the last of the Bandai TV Jack console series but was completely different from the other consoles of the series. The Super Vision 8000 had a central CPU. The other consoles belonged to the first generation: they didn't feature a microprocessor, and were based on custom codeless state machine computers consisting of discrete logic circuits comprising each element of the game itself (Pong-style console).",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/223-bandai-super-vision-8000",
+  "file": "assets/platforms/lbp-223.webp",
+  "imageSource": "https://i.imgur.com/zsT5otA.jpeg",
+  "imagePage": "https://imgur.com/gallery/brief-history-of-bandai-consoles-Xu6oB"
+ },
+ {
+  "id": "lbp-227",
+  "title": "Uzebox",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Developer": "Belogic Software",
+   "Cpu": "ATmega644 microcontroller",
+   "Memory": "4KB RAM, 64KB Storage",
+   "ReleaseDate": "2008-08-24T00:00:00+00:00"
+  },
+  "overview": "The Uzebox is an open-source, DIY game console developed by Belogic Software and released in 2008. Powered by an ATmega644 microcontroller and designed with no dedicated graphics or sound chips, the Uzebox generates video and audio entirely in software, making it a unique challenge for low-level developers. Games are written in C and loaded via SD card, with a growing library of homebrew titles created by a passionate community. With support for NES/SNES controllers and retro-style video output, the Uzebox blends classic console charm with homebrew creativity.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/227-uzebox",
+  "file": "assets/platforms/lbp-227.webp",
+  "imageSource": "https://www.pakronics.com.au/cdn/shop/products/1291-08_800x.jpg?v=1632017720",
+  "imagePage": "https://www.pakronics.com.au/products/uzebox-starter-kit-ada1291"
+ },
+ {
+  "id": "lbp-211",
+  "title": "Nintendo Switch",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Nintendo PTD",
+   "Developer": "Nintendo",
+   "Cpu": "Nvidia Tegra X1 T210 SoC: ARM Cortex-A57 + ARM Cortex-A53 (Unused) @ 1.02 GHz (1.785 GHz in \"boost mode\")",
+   "Memory": "4 GB LPDDR4",
+   "Media": "Nintendo Switch Game Card",
+   "Display": "6.2-inch, 1280 × 720 LCD @ 237 ppi Up to 1080p via HDMI while docked, 7 inch 280 × 720 OLED @ 210 PPi, ",
+   "ReleaseDate": "2017-03-03T00:00:00+00:00"
+  },
+  "overview": "The Nintendo Switch is an eighth generation (2012-present) home video game console developed and distributed by Nintendo. It was released on March 3, 2017 in North America at a retail price of $299.99. The console was simultaneously released in Japan (2017), Europe (2017), South America (2017), Australia (2017) and other World Wide Markets (2017). The Switch is designed to be a hybrid console, allowing games to be played at a TV via an included dock, and then on the go by undocking the system and playing from the handheld unit itself (typically with it's two \"Joy-Con\" controllers attached to the system, or with the system being stood up with it's included stand and two individual Joy-Cons being used sideways for two players). The console has since been considered one of the best selling game consoles at more than 159 million units sold. As of this date, the console is still in production, but now succeeded by the Switch 2. Nintendo has discontinued the original model in Europe, and has announced the gradual discontinuation of the console in other regions.\nAn additional version called the Swich Lite was later created, with a smaller form factor and lacking the ability to connect to a dock. The OLED model was then created later, sporting a brighter OLED screen.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/211-nintendo-switch",
+  "file": "assets/platforms/lbp-211.webp",
+  "imageSource": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg/960px-Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg"
+ },
+ {
+  "id": "lbp-226",
+  "title": "Arduboy",
+  "aliases": [],
+  "category": "Handhelds",
+  "specs": {
+   "Manufacturer": "Bateske",
+   "Developer": "Kevin Bates",
+   "Cpu": "ATMega32u4",
+   "Memory": "2.5KB RAM, 32KB Flash",
+   "Display": "1.3\" 128x64px 1-bit OLED",
+   "ReleaseDate": "2016-05-01T00:00:00+00:00"
+  },
+  "overview": "The Arduboy is a credit card-sized, open-source handheld game console launched in 2016 by Kevin Bates. Powered by an ATmega32u4 microcontroller and featuring a monochrome OLED screen, the Arduboy was designed to bring accessible game development and retro-inspired gameplay to hobbyists and indie creators. With a focus on simplicity and creativity, games for the platform are written in Arduino C++, and users can upload new titles via USB. Despite its minimalist hardware, the Arduboy community has produced a wide range of homebrew games, from arcade classics to puzzle and RPG experiences.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/226-arduboy",
+  "file": "assets/platforms/lbp-226.webp",
+  "imageSource": "https://images.squarespace-cdn.com/content/v1/6168c17121323e3baa39fcc1/1634278075784-14RGXWXU6IA4ZDISD8YJ/Arduboy-fx.png?format=2500w",
+  "imagePage": "https://www.arduboy.com/shop"
+ },
+ {
+  "id": "lbp-109",
+  "title": "Amstrad GX4000",
+  "aliases": [
+   "GX4000"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Amstrad",
+   "Developer": "Amstrad",
+   "Cpu": "8/16-bit Zilog Z80A @ 4MHz",
+   "Memory": "64 kb RAM, 16 kb VRAM, 32 kb ROM",
+   "Media": "ROM Cartridge",
+   "Display": "160x200 pixels with 16 colors, 320x200 pixels with 4 colors,  or 640x200 pixels with 2 colors",
+   "ReleaseDate": "1990-09-01T00:00:00+00:00"
+  },
+  "overview": "The Amstrad GX4000, commonly known as the GX4000, is a third generation (1983-2003) video game console developed and distributed by Amstrad. It was released in September of 1990 in Europe at a retail price of £99.99. The console was not released outside Europe. The GX4000 was Amstrad's short-lived attempt to enter the games console market, being primarily a home computer manufacturer. The console was discontinued in late 1991.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/109-amstrad-gx4000",
+  "file": "assets/platforms/lbp-109.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/f3dbdb5f-de9a-4b95-b401-e992a46ef84e.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-141",
+  "title": "Philips Videopac+",
+  "aliases": [
+   "Videopac+"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Philips",
+   "Developer": "Philips",
+   "Cpu": "8-bit Intel microcontroller 8048 @ 5.91MHz",
+   "Memory": "6 KB + 192 Byte RAM / 1 KB Rom",
+   "Media": "ROM cartridge",
+   "Display": "320×238, 128x64",
+   "ReleaseDate": "1983-08-01T00:00:00+00:00"
+  },
+  "overview": "The Phillips Videopac+ G7400 was released as a successor to Phillips Videopac G7000, which was known as the Magnovox Oddysey 2 in the North America, the Philips Odyssey in Brazil and Peru, and the Odyssey2 in Japan. \n\nThe Phillips Videopac+ G7400 was only released in Europe in limited quantities in 1983. There was a plan to release the system in the US as the Magnovox Odyssey 3 and later as the Magnavox Odyssey 3 Command Center, but this never occured, mostly because company executives concluded it was not commercially feasible due to the video game crash of 1983.\n\nThe Videopac+ G7400 was backwards compatible with all Videopac G7000 games, and some late Videopac G7000 releases had additional high-res background graphics that would only appear when played on the Videopac+ G7400. Additionally several games were released that could only be played on the G7400.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/141-philips-videopac",
+  "file": "assets/platforms/lbp-141.webp",
+  "imageSource": "https://www.computinghistory.org.uk/userdata/images/large/27/7/product-122707.jpg",
+  "imagePage": "https://www.computinghistory.org.uk/det/61004/Philips-Videopac-G7400/"
+ },
+ {
+  "id": "lbp-10",
+  "title": "Atari Jaguar CD",
+  "aliases": [
+   "Jaguar CD",
+   "Jag CD"
+  ],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Atari Corporation",
+   "Developer": "Atari Corporation",
+   "Cpu": "\"Tom\" (26.6 MHz), \"Jerry\" (26.6 MHz) and a Motorola 68000 (13.3 MHz)",
+   "Memory": "2 MB of fast page mode DRAM",
+   "Media": "Custom CD-ROM (2x speed)",
+   "Display": "800 x 576 (max)",
+   "ReleaseDate": "1995-09-21T00:00:00+00:00"
+  },
+  "overview": "The Atari Jaguar CD is a fifth generation (1993–2005) CD-ROM peripheral for the Atari Jaguar video game console developed and distributed by Atari Corporation. It was released in September 1995 in North America at a retail price of $149.95. The peripheral was also released in Europe (1995). The Jaguar CD unit featured a double-speed (2×) drive and its own cartridge slot to allow cartridge games to be played without removing the CD drive. The peripheral was discontinued in early 1996, possibly at the time of the company's sale on April 8, 1996.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/10-atari-jaguar-cd",
+  "file": "assets/platforms/lbp-10.webp",
+  "imageSource": "https://images.launchbox-app.com/platforms/a4fa40f2-64ef-4631-951c-4490e4e4546d.png",
+  "imagePage": null
+ },
+ {
+  "id": "lbp-224",
+  "title": "Nintendo Switch 2",
+  "aliases": [],
+  "category": "Consoles",
+  "specs": {
+   "Manufacturer": "Foxconn",
+   "Developer": "Nintendo TDD",
+   "Cpu": "Octa-core ARM Cortex-A78C",
+   "Memory": "12 GB",
+   "Media": "Switch and Switch 2 game cards from 8 to 512MB, MicroSD up to 2TB",
+   "Display": "7.9-in LCD screen (279 ppi), 1080p up to 120 Hz with HDR10 and VRR     Docked: 720p/1080p/1440p up to 120 Hz, 4K at 60 Hz via HDMI with HDR10 and VRR",
+   "ReleaseDate": "2025-06-05T00:00:00+00:00"
+  },
+  "overview": "The Nintendo Switch 2 is a video game console developed by Nintendo and released in most regions on June 5, 2025. Like the original Nintendo Switch, it can be used as a handheld, as a tablet, or connected via the dock to an external display. The Joy-Con 2 controllers can be used while magnetically attached or detached from the console. Compared to the original Switch, the Switch 2 has a larger liquid-crystal display (LCD), more internal storage, and updated graphics, controllers, and social features. It supports 1080p resolution (Full HD) and a 120 Hz refresh rate in handheld or tabletop mode, and 4K resolution with a 60 Hz refresh rate when docked, as well as HDR support on both the tablet and compatible external displays.",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/224-nintendo-switch-2",
+  "file": "assets/platforms/lbp-224.webp",
+  "imageSource": "https://www.8thavemobile.sg/cdn/shop/files/nintendo-switch-2.jpg?v=1770797658&width=1946",
+  "imagePage": "https://www.8thavemobile.sg/products/nintendo-switch-2-price-in-singapore-key-spec"
+ }
+]

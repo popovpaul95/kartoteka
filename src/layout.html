@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru" data-theme="dark" data-hosting="@@HOSTING@@">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#111415">
+<title>Картотека — Коллекция игр и консолей</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<a class="skipLink" href="#mainContent">К содержимому</a>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">@@ICONS@@</svg>
+<header class="top"><div class="shell topinner"><a class="brand" href="#home" data-nav="home" aria-label="Картотека — главная"><span class="logo"><svg aria-hidden="true" viewBox="0 0 32 32"><path fill="currentColor" d="M7 4h15l4 4v19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path fill="#ff5a49" d="M9 8h10v6H9zm1 13h2v5h-2zm4 0h2v5h-2zm4 0h2v5h-2z"/></svg></span>Картотека<span class="branddot">.</span></a>
+<nav aria-label="Разделы"><a href="#allgames" data-nav="allgames">Все игры</a><a href="#exclusives" data-nav="exclusives">Эксклюзивы</a><a href="#best" data-nav="best">Лучшие</a><a href="#calendar" data-nav="calendar">Календарь</a><a href="#consoles" data-nav="consoles">Каталог консолей</a><a href="#collection" data-nav="collection">Моя коллекция</a><a href="#hardware" data-nav="hardware">Техника</a></nav>
+<button id="theme" class="iconbutton" title="Сменить тему" aria-label="Сменить тему"><svg aria-hidden="true"><use href="#i-theme"/></svg></button></div></header>
+<main class="shell" id="mainContent" tabindex="-1">
+<section id="homeView" aria-labelledby="homeTitle">
+<div class="homeHero">
+  <div class="homeIntro">
+    <h1 id="homeTitle">Каталог игр <br>и консолей</h1>
+    <p>Найди игру для своей платформы и добавь её в коллекцию.</p>
+    <form id="homeSearch" class="homeSearch jsOnly" role="search" aria-label="Поиск игр по всем платформам">
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" name="q" id="homeQuery" aria-label="Название игры" placeholder="Название игры" maxlength="300" autocomplete="off">
+      <button type="submit">Найти</button>
+    </form>
+  </div>
+  <div class="homeShelf" role="group" aria-label="Игры на витрине">@@HOMEGAMES@@</div>
+</div>
+<section class="homePlatforms" aria-labelledby="homePlatformsTitle">
+  <div class="homeHeading"><h2 id="homePlatformsTitle">Игры по платформам</h2><button type="button" class="homeMore" id="openPlatforms">Все платформы <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+  <div class="platformTiles">@@HOMEPLATFORMS@@</div>
+</section>
+<div class="homeLower">
+  <section aria-labelledby="homeLibraryTitle"><h2 id="homeLibraryTitle">Моя коллекция</h2>
+    <a class="homeRow" href="#collection"><span>Игры в коллекции</span><span id="homeOwned" class="homeTotal"></span><svg aria-hidden="true"><use href="#i-right"/></svg></a>
+    <a class="homeRow" href="#hardware"><span>Моя техника</span><span id="homeDevices" class="homeTotal"></span><svg aria-hidden="true"><use href="#i-right"/></svg></a>
+  </section>
+  <section aria-labelledby="homePicksTitle"><h2 id="homePicksTitle">Подборки</h2>
+    <a class="homeRow" href="#calendar">Календарь релизов<svg aria-hidden="true"><use href="#i-right"/></svg></a>
+    <a class="homeRow" href="#best">Лучшие игры<svg aria-hidden="true"><use href="#i-right"/></svg></a>
+    <a class="homeRow" href="#exclusives">Эксклюзивы по платформам<svg aria-hidden="true"><use href="#i-right"/></svg></a>
+    <a class="homeRow" href="#catalog">Nintendo Switch и Switch 2<svg aria-hidden="true"><use href="#i-right"/></svg></a>
+  </section>
+</div>
+</section>
+<noscript><style>#libraryView[hidden]{display:block!important}.platformTiles,.homePlatforms,.homeLower{display:none}</style><p class="notice">Для поиска и ведения коллекции включите JavaScript. Ниже доступна <a href="#grid">подборка Nintendo с обложками</a>.</p></noscript>
+<section id="libraryView" hidden><span id="catalog"></span>
+<div class="hero" id="hero" style="--hero:url('@@HERO@@')">
+<div class="heroCopy"><div class="kicker"><i></i>Игра в фокусе</div><div class="heroSeries" id="hSeries">THE LEGEND OF ZELDA</div>
+<h1 id="hTitle">Tears of the Kingdom</h1><p id="hLead">Собирай машины, исследуй небесные острова и спускайся в глубины Хайрула.</p>
+<a id="hOpen" href="#game/@@HEROID@@" class="primary">Об игре <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div id="hRail" class="heroRail"><span id="hNumber">01 / 03</span><button id="hPrev" aria-label="Предыдущая игра в фокусе"><svg aria-hidden="true"><use href="#i-left"/></svg></button><button id="hNext" aria-label="Следующая игра в фокусе"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<section id="collectionSummary" hidden></section>
+<div class="heading"><div><h2 class="listHeading"><span id="sectionTitle">Каталог игр</span> <span id="count" class="count">@@COUNT@@</span></h2></div><label class="search jsOnly"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="search" name="q" type="search" autocomplete="off" placeholder="Найти игру" aria-label="Поиск по названию"><kbd>/</kbd></label></div>
+<section class="directoryTools" id="exclusiveTools" hidden><label>Платформа <select id="exclusivePlatform"></select></label><span id="exclusiveSource"></span></section>
+<section id="bestTools" hidden aria-label="Настройки рейтинга">
+<div class="directoryTools rankFilters">
+<label>Платформа<select id="bestPlatform"></select></label>
+<label>Источник оценок<select id="bestSource"><option value="community">Игроки LaunchBox</option><option value="press">Критики Metacritic</option></select></label>
+<label>Минимум голосов<select id="bestVotes"><option value="1">1 голос</option><option value="5" selected>5 голосов</option><option value="20">20 голосов</option></select></label>
+<label>Порядок<select id="bestOrder"><option value="weighted">По рейтингу</option><option value="score">По оценке</option><option value="votes">По голосам</option></select></label></div>
+<p id="bestRule"></p><details id="rankMethod"><summary>Как считается место</summary><p>К голосам игроков добавляем десять условных оценок по 4 балла. Это даёт больший вес играм, чью высокую оценку подтвердили многие игроки. В таблице показана исходная средняя оценка.</p></details>
+</section>
+<section id="calendarTools" class="directoryTools" hidden aria-label="Настройки календаря">
+ <label>Месяц<input type="month" id="calMonth"></label><label>Платформа<select id="calPlatform"></select></label>
+ <div class="calendarSteps"><button class="smallbtn" type="button" id="calPrev" aria-label="Предыдущий месяц">←</button><button class="smallbtn" type="button" id="calNow">Текущий месяц</button><button class="smallbtn" type="button" id="calNext" aria-label="Следующий месяц">→</button></div>
+ <p class="quiet" id="calStamp"></p></section>
+<section id="equipment" hidden></section><section id="lookup" hidden class="panel"><h2>Добавить покупку</h2><label>Платформа <select id="lookupPlatform"><option value="">Все платформы</option></select></label><p id="lookupStatus" role="status"></p><div id="libraryMatches"></div><details><summary>Создать карточку вручную</summary><form id="manualPurchase" class="editor"><label>Название<input id="manualTitle" maxlength="300" required></label><label>Платформа<input id="manualPlatform" maxlength="100" required placeholder="Например, PlayStation 5"></label><button class="smallbtn" type="submit">Добавить в купленные</button></form></details></section>
+<section class="tools jsOnly" aria-label="Настройки каталога"><div id="chips" class="chips"></div><div class="toolright"><button aria-controls="filters" aria-expanded="false" id="filterToggle" class="toolbutton"><svg aria-hidden="true"><use href="#i-sliders"/></svg>Фильтры<span id="filterCount"></span></button><label class="sort"><svg aria-hidden="true"><use href="#i-sort"/></svg><select id="sort" aria-label="Сортировка"><option value="featured">Выбор редакции</option><option value="critic">Рейтинг критиков ↓</option><option value="user">Рейтинг игроков ↓</option><option value="recent">Сначала новые</option><option value="old">Сначала ранние</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option><option value="name">Название А–Я</option></select></label></div></section>
+<div id="filters" class="filters" hidden></div><div id="applied" class="applied" hidden></div>
+<section id="directory" hidden></section>
+<noscript><p class="notice">В режиме предпросмотра доступны обложки и сведения об играх. Для поиска и ведения коллекции откройте HTML в браузере или просмотрщике с поддержкой JavaScript.</p></noscript>
+<div id="grid" class="grid">@@CARDS@@</div><div id="empty" hidden class="empty"></div><button id="more" class="more" hidden>Показать ещё</button>
+</section>
+<section id="detail" hidden></section>
+<noscript>@@STATIC@@</noscript>
+<div id="feedback" role="status" aria-live="polite"></div>
+<footer><div><b>Картотека.</b><span>Коллекция игр и консолей</span></div><span>Данные на 29 ноября 2026</span></footer>
+</main>
+<dialog id="platformPicker" aria-labelledby="pickerTitle"><div class="pickerHead"><h2 id="pickerTitle">Все платформы</h2><button class="smallbtn" type="button" id="closePlatforms">Закрыть</button></div>
+<label class="search pickerSearch"><svg aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="platformQuery" aria-label="Найти консоль" placeholder="Найти консоль" autocomplete="off"></label><div id="platformLinks"></div></dialog>
+<dialog id="lightbox" aria-label="Просмотр изображения"><div class="lightbar"><span id="lightTitle"></span><button class="iconbutton" id="lightClose" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div><img id="lightImage" alt=""><div class="lightcontrols"><button id="lightPrev" aria-label="Предыдущее изображение">←</button><span id="lightIndex"></span><button id="lightNext" aria-label="Следующее изображение">→</button></div></dialog>
+<script type="application/json" id="hardwareCorrections">@@CORRECTIONS@@</script>
+<script id="editionFacts" type="application/json">@@EDITIONFACTS@@</script><script id="pressData" type="application/json">@@PRESS@@</script><script id="snapshotVersions" type="application/json">@@VERSIONS@@</script><script id="ratingData" type="application/json">@@RATINGS@@</script><script id="exclusiveData" type="application/json">@@EXCLUSIVES@@</script><script id="catalogData" type="application/json">@@DATA@@</script><script id="assetData" type="application/json">@@ASSETS@@</script><script id="initialCollection" type="application/json">@@INITIAL@@</script><script id="libraryData" type="application/octet-stream">@@LIBRARY@@</script><script id="hardwareArt" type="application/json">@@EQUIPMENTART@@</script><script id="directoryData" type="application/json">@@DIRECTORY@@</script><script id="collectionArt" type="application/json">@@ART@@</script><script id="libraryCovers" type="application/json">@@COVERS@@</script><script>@@TRANSLATOR@@</script><script>@@JS@@</script>
+</body></html>

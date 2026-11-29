@@ -1,0 +1,207 @@
+{
+ "hw-model-sega-dreamcast": {
+  "kind": "Упаковка модели",
+  "source": "https://retromania-shop.com/en-nl/products/console-sega-dreamcast-hkt-3030",
+  "file": "assets/models/hw-model-sega-dreamcast.webp"
+ },
+ "hw-model-nintendo-ds-lite": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-ds-lite-ice-blue-console-jp",
+  "file": "assets/models/hw-model-nintendo-ds-lite.webp"
+ },
+ "hw-model-xbox-360-s-slim": {
+  "kind": "Упаковка Xbox 360 S · вариант 250 ГБ",
+  "source": "https://collectorscrossroads.com/products/xbox-360-s-console-gloss-250-gb",
+  "file": "assets/models/hw-model-xbox-360-s-slim.webp"
+ },
+ "hw-model-super-famicom": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-super-famicom-console",
+  "file": "assets/models/hw-model-super-famicom.webp"
+ },
+ "hw-model-bandai-swancrystal": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/bandai-swancrystal-violet-blue-console",
+  "file": "assets/models/hw-model-bandai-swancrystal.webp"
+ },
+ "hw-model-game-boy-color": {
+  "kind": "Упаковка модели",
+  "source": "https://item.rakuten.co.jp/clothoid/20160719-54/",
+  "file": "assets/models/hw-model-game-boy-color.webp"
+ },
+ "hw-model-game-boy": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-off-white-console-jp",
+  "file": "assets/models/hw-model-game-boy.webp"
+ },
+ "hw-model-game-boy-pocket": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-pocket-red-console-jp",
+  "file": "assets/models/hw-model-game-boy-pocket.webp"
+ },
+ "hw-model-nintendo-switch-fifa": {
+  "kind": "Nintendo Switch с синим и красным Joy-Con · фото модели",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+  "file": "assets/models/hw-model-nintendo-switch-fifa.webp"
+ },
+ "hw-model-bandai-wonderswan": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/bandai-wonderswan-pearl-white-console",
+  "file": "assets/models/hw-model-bandai-wonderswan.webp"
+ },
+ "hw-model-modretro-chromatic": {
+  "kind": "Упаковка модели",
+  "source": "https://www.ebay.com/itm/296945978230",
+  "file": "assets/models/hw-model-modretro-chromatic.webp"
+ },
+ "hw-model-playstation-3": {
+  "kind": "Упаковка PS3 Slim · вариант издания",
+  "source": "https://www.nin-nin-game.com/en/japanese-import-sony-playstation-3-softs-and-systems/29048-playstation-3-slim-250gb-charcoal-black-cech-2000b-used-good-condition-en.html",
+  "file": "assets/models/hw-model-playstation-3.webp"
+ },
+ "hw-model-stadia-controller": {
+  "kind": "Упаковка модели",
+  "source": "https://www.ebay.de/p/15037149591",
+  "file": "assets/models/hw-model-stadia-controller.webp"
+ },
+ "hw-model-meta-quest-3": {
+  "kind": "Упаковка модели",
+  "source": "https://www.rentio.jp/matome/2024/02/meta-quest-3-how-to-use/",
+  "file": "assets/models/hw-model-meta-quest-3.webp"
+ },
+ "hw-model-playstation-portal": {
+  "kind": "Упаковка модели",
+  "source": "https://www.moyo.ua/ua/ustroystvo_dlya_distantsionnoy_igry_playstation_portal_midnight_black_1000045051_/628982.html",
+  "file": "assets/models/hw-model-playstation-portal.webp"
+ },
+ "hw-model-playdate": {
+  "kind": "Упаковка модели",
+  "source": "https://stockx.com/panic-playdate-handheld-console",
+  "file": "assets/models/hw-model-playdate.webp"
+ },
+ "hw-model-av-famicom": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-famicom-toploader-console",
+  "file": "assets/models/hw-model-av-famicom.webp"
+ },
+ "hw-model-wonderswan-color-pearl-pink": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/bandai-wonderswan-color-pearl-pink-console",
+  "file": "assets/models/hw-model-wonderswan-color-pearl-pink.webp"
+ },
+ "hw-model-game-watch-the-legend-of-zelda": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-and-watch-the-legend-of-zelda-35th-anniversary-eu",
+  "file": "assets/models/hw-model-game-watch-the-legend-of-zelda.webp"
+ },
+ "hw-model-game-gear-micro-yellow": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/sega-game-gear-micro-yellow-console",
+  "file": "assets/models/hw-model-game-gear-micro-yellow.webp"
+ },
+ "hw-model-anbernic-rg406h": {
+  "kind": "Упаковка модели",
+  "source": "https://www.mercari.com/us/item/m90255174241/",
+  "file": "assets/models/hw-model-anbernic-rg406h.webp"
+ },
+ "hw-model-playstation-classic": {
+  "kind": "Упаковка модели",
+  "source": "https://chromabox.fr/blog/unboxing-playstation-classic-et-comparaison-visuelle.html",
+  "file": "assets/models/hw-model-playstation-classic.webp"
+ },
+ "hw-model-sup": {
+  "kind": "Упаковка SUP · вариант 400 в 1",
+  "source": "https://shop.pinknblu.com/products/1829/400-in-1-sup-game-box",
+  "file": "assets/models/hw-model-sup.webp"
+ },
+ "hw-model-dc8d88f41e": {
+  "kind": "Упаковка модели",
+  "source": "https://www.sima-land.ru/9333229/elektronnaya-logicheskaya-igra-siniy-traktor/",
+  "file": "assets/models/hw-model-dc8d88f41e.webp"
+ },
+ "hw-model-sony-ps-one": {
+  "kind": "Упаковка модели",
+  "source": "https://www.ebay.co.uk/itm/126499144328",
+  "file": "assets/models/hw-model-sony-ps-one.webp"
+ },
+ "hw-model-playstation-4-pro": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-4-pro-console",
+  "file": "assets/models/hw-model-playstation-4-pro.webp"
+ },
+ "hw-model-dualsense": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-5-dualsense-controller-eu",
+  "file": "assets/models/hw-model-dualsense.webp"
+ },
+ "hw-model-xbox-series-x": {
+  "kind": "Упаковка модели",
+  "source": "https://www.1a.lv/p/spelu-konsole-microsoft-xbox-series-x-1-tb/9lsz",
+  "file": "assets/models/hw-model-xbox-series-x.webp"
+ },
+ "hw-model-playstation-vr-vr-worlds": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/sony-playstation-4-playstation-vr-worlds-bundle",
+  "file": "assets/models/hw-model-playstation-vr-vr-worlds.webp"
+ },
+ "hw-model-game-boy-advance-sp": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/nintendo-game-boy-advance-sp-cobalt-console-jp",
+  "file": "assets/models/hw-model-game-boy-advance-sp.webp"
+ },
+ "hw-model-md-max": {
+  "kind": "Упаковка модели",
+  "source": "https://www.oocities.org/pocketarcade/md_max",
+  "file": "assets/models/hw-model-md-max.webp"
+ },
+ "hw-model-sega-game-gear": {
+  "kind": "Упаковка модели",
+  "source": "https://consolevariations.com/collectibles/sega-game-gear-console-jp",
+  "file": "assets/models/hw-model-sega-game-gear.webp"
+ },
+ "hw-model-steam-deck": {
+  "kind": "Изображение модели Steam Deck LCD от Valve",
+  "source": "https://www.steamdeck.com/ru/lcd",
+  "file": "assets/models/hw-model-steam-deck.webp"
+ },
+ "hw-model-nintendo-dsi": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/ds/series/dsi/color/index.html",
+  "file": "assets/models/hw-model-nintendo-dsi.webp"
+ },
+ "hw-model-nintendo-dsi-xl": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/ds/dsiLL/color.html",
+  "file": "assets/models/hw-model-nintendo-dsi-xl.webp"
+ },
+ "hw-model-nintendo-3ds-xl": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/index.html",
+  "file": "assets/models/hw-model-nintendo-3ds-xl.webp"
+ },
+ "hw-model-nintendo-2ds": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/index.html",
+  "file": "assets/models/hw-model-nintendo-2ds.webp"
+ },
+ "hw-model-new-nintendo-3ds": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/index.html",
+  "file": "assets/models/hw-model-new-nintendo-3ds.webp"
+ },
+ "hw-model-new-nintendo-3ds-xl": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/index.html",
+  "file": "assets/models/hw-model-new-nintendo-3ds-xl.webp"
+ },
+ "hw-model-new-nintendo-2ds-xl": {
+  "kind": "Изображение модели Nintendo",
+  "source": "https://www.nintendo.co.jp/hardware/3dsseries/index.html",
+  "file": "assets/models/hw-model-new-nintendo-2ds-xl.webp"
+ },
+ "hw-model-xbox-360-fat": {
+  "kind": "Изображение модели Xbox 360 первого поколения",
+  "source": "https://gamesdb.launchbox-app.com/platforms/details/19-microsoft-xbox-360",
+  "file": "assets/models/hw-model-xbox-360-fat.webp"
+ }
+}
